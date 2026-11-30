@@ -1,9 +1,9 @@
 {
   "total": {
     "word_count_formatted": "30.0",
-    "word_count_raw": 299963,
-    "chinese_chars": 291185,
-    "english_words": 8778,
+    "word_count_raw": 299965,
+    "chinese_chars": 291173,
+    "english_words": 8792,
     "posts_count": 170,
     "thoughts_count": 40
   },
@@ -18,9 +18,9 @@
   "posts": {
     "count": 170,
     "word_count_formatted": "28.5",
-    "word_count_raw": 285268,
-    "chinese_chars": 277003,
-    "english_words": 8265
+    "word_count_raw": 285270,
+    "chinese_chars": 276991,
+    "english_words": 8279
   },
   "thoughts": {
     "count": 40,

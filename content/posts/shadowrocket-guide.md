@@ -39,11 +39,27 @@ author: "Joe"
 
 软件只是代理工具，真正使用还搭配线路。
 
-最强保险是买两家线路，或者一家机场，但有很多地区的线路节点那种，分摊风险，可以搜一搜，一大堆，以下是我自己用了好几年的两家：
-- 稳定且速度快的一家 [https://invite.wgetcloud.ltd/auth/register?code=X2ysYn](https://invite.wgetcloud.ltd/auth/register?code=X2ysYn)
-  - 注意：这一家已经取消了月付套餐
-- 性价比较高的一家 [https://renzhe.cloud/auth/register?code=ciDE](https://renzhe.cloud/auth/register?code=ciDE)
-  - 不过，这一家需要自己国外 IP 才可以访问购买，国内无法直接访问
+最强保险是买两家线路，或者一家机场，但有很多地区的线路节点那种，分摊风险，可以搜一搜，一大堆。下面推荐三家，其中 WgetCloud 和 RenzheCloud 我自己用了好几年。
+
+<table style="display: table; width: 100%; table-layout: fixed; overflow-wrap: anywhere;">
+  <thead>
+    <tr><th scope="col" style="width: 7em;">服务</th><th scope="col">特点和邀请链接</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>WgetCloud</td>
+      <td>稳定、速度快，价格更贵。<br><a href="https://invite.wgetcloud.ltd/auth/register?code=X2ysYn" target="_blank" rel="noopener noreferrer">https://invite.wgetcloud.ltd/auth/register?code=X2ysYn</a></td>
+    </tr>
+    <tr>
+      <td>AgentNEO</td>
+      <td>中间档位，线路质量和性价比都还可以。<br><a href="https://niceneo.com/?rc=epng2diu" target="_blank" rel="noopener noreferrer">https://niceneo.com/?rc=epng2diu</a></td>
+    </tr>
+    <tr>
+      <td>RenzheCloud</td>
+      <td>性价比较高，需要国外 IP 才能访问购买。<br><a href="https://renzhe.cloud/auth/register?code=ciDE" target="_blank" rel="noopener noreferrer">https://renzhe.cloud/auth/register?code=ciDE</a></td>
+    </tr>
+  </tbody>
+</table>
 
 整体而言，一般建议买一个月试一试，亲身体验一下，网上也有其他的很多，可以都找一找。
 
@@ -53,7 +69,7 @@ author: "Joe"
 
 ### （1）添加节点订阅
 
-一般各大机场都会针对 Shadowrocket 出单独的订阅链接，比如我上面提到的两家都有，登录至直接导入到 Shadowrocket 就可以的。
+一般各大机场都会针对 Shadowrocket 出单独的订阅链接。上面提到的 WgetCloud 和 RenzheCloud 都有，登录后就可以直接导入到 Shadowrocket。
 
 ![添加订阅](/images/posts/shadowrocket-guide/image2.webp)
 
