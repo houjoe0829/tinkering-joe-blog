@@ -491,6 +491,17 @@ Hi，我是 Joe，一个不知名的产品经理，暂居武汉。主业与兴�
       <p>一款 Obsidian 日记插件。你只管拍照，插件会自动读出照片里的时间和地点，还原成当时的想法，最后汇聚成一张属于你的足迹地图。</p>
     </div>
   </a>
+
+  <a href="https://community.obsidian.md/plugins/gameeer" class="bento-card software">
+    <div class="card-content">
+      <div class="card-header">
+        <div class="card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg></div>
+        <h3>Gameeer</h3>
+        <span class="card-arrow">→</span>
+      </div>
+      <p>一款 Obsidian 游戏库插件。自动同步 Switch、PlayStation、Xbox 和 Steam 的游玩记录，不用手动维护，下次不知道玩什么，直接让 Agent 读这份记录来推荐。</p>
+    </div>
+  </a>
 </div>
 
 ## 🔧 我的日常工具包
