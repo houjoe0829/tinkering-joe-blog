@@ -70,7 +70,14 @@ html:lang(ja) {
 
 html:lang(en) body,
 html:lang(en) {
-    font-family: "Noto Serif", "Georgia", "Times New Roman", serif;
+    font-family: "Newsreader", "Georgia", "Times New Roman", serif;
+    font-weight: 400;
+}
+
+html:lang(en) .post-content,
+html:lang(en) .post-content p {
+    font-size: 17px;
+    line-height: 1.75;
 }
 
 /* 标题沿用宋体，恢复原先的字重 */
