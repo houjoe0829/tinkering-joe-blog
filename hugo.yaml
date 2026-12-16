@@ -38,7 +38,7 @@ languages:
     languageCode: "ja"
     languageName: "日本語"
     weight: 3
-    title: "Joe の試行錯誤日記"
+    title: "Joe のあれこれ日記"
     params:
       langShortName: "日本語"
       description: "プロダクト作り、AI ツール、ものづくりと日々の記録。"
