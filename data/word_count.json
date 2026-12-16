@@ -1,19 +1,19 @@
 {
   "total": {
     "word_count_formatted": "30.0",
-    "word_count_raw": 299965,
-    "chinese_chars": 291173,
-    "english_words": 8792,
+    "word_count_raw": 300313,
+    "chinese_chars": 291513,
+    "english_words": 8800,
     "posts_count": 170,
-    "thoughts_count": 40
+    "thoughts_count": 41
   },
   "this_year": {
-    "word_count_formatted": "6.4",
-    "word_count_raw": 64371,
-    "chinese_chars": 62868,
-    "english_words": 1503,
+    "word_count_formatted": "6.5",
+    "word_count_raw": 64719,
+    "chinese_chars": 63208,
+    "english_words": 1511,
     "posts_count": 35,
-    "thoughts_count": 11
+    "thoughts_count": 12
   },
   "posts": {
     "count": 170,
@@ -23,11 +23,11 @@
     "english_words": 8279
   },
   "thoughts": {
-    "count": 40,
+    "count": 41,
     "word_count_formatted": "1.5",
-    "word_count_raw": 14695,
-    "chinese_chars": 14182,
-    "english_words": 513
+    "word_count_raw": 15043,
+    "chinese_chars": 14522,
+    "english_words": 521
   },
   "generated_at": "",
   "last_updated": "2025-05-26"
