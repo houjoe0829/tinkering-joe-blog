@@ -124,3 +124,54 @@
 
 - id: code_copied
   translation: "已复制！"
+
+- id: load_more_loading
+  translation: "加载中..."
+
+- id: load_more_error
+  translation: "加载失败，请重试"
+
+- id: load_more_done_mixed
+  translation: "☕️ 你已成功解锁全部 {posts} 篇博文，{thoughts} 条想法！"
+
+- id: load_more_done_posts
+  translation: "☕️ 你已成功解锁全部 {count} 篇博文！"
+
+- id: load_more_done_thoughts
+  translation: "☕️ 你已成功解锁全部 {count} 条想法！"
+
+- id: load_more_done_items
+  translation: "☕️ 你已成功解锁全部 {count} 篇内容！"
+
+- id: load_more_done_panoramas
+  translation: "☕️ 你已成功解锁全部 {count} 张全景照片！"
+
+- id: relative_today
+  translation: "今天"
+
+- id: relative_yesterday
+  translation: "昨天"
+
+- id: relative_day_before
+  translation: "前天"
+
+- id: sky_eye_total_places
+  translation: "目前可以分享的总共 {{ .Count }} 个地方。"
+
+- id: sky_eye_drone_alt
+  translation: "无人机"
+
+- id: sky_eye_embed_prompt
+  translation: "查看 360° 全景图片"
+
+- id: post_count_summary
+  translation: "☕️ 当前总共 {{ .posts }} 篇博文，{{ .thoughts }} 条想法，以及 {{ .skyEye }} 张无人机全景图片！"
+
+- id: video_fallback_prefix
+  translation: "您的浏览器不支持视频播放。请更新您的浏览器或"
+
+- id: video_fallback_link
+  translation: "点击这里下载视频"
+
+- id: video_fallback_suffix
+  translation: "。"

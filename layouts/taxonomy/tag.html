@@ -40,7 +40,7 @@
         <h2 class="sky-eye-home-card-title">
           <a class="sky-eye-home-card-title-link" href="{{ .Permalink }}">
             {{- .Title -}}
-            <img src="/images/sky-eye/drone.svg" alt="无人机" class="sky-eye-home-card-title-icon"/>
+            <img src="/images/sky-eye/drone.svg" alt="{{ i18n "sky_eye_drone_alt" | default "无人机" }}" class="sky-eye-home-card-title-icon"/>
           </a>
           {{- if .Draft }}<sup><span class="entry-isdraft">&nbsp;&nbsp;[draft]</span></sup>{{- end }}
         </h2>
@@ -110,7 +110,11 @@
 
 {{- if gt $paginator.TotalPages 1 }}
 <footer class="page-footer" id="load-more-container">
-  <button id="load-more" class="next" data-total-posts="{{ len $pages }}">
+  <button id="load-more" class="next"
+    data-total-posts="{{ len $pages }}"
+    data-done-posts="{{ i18n "load_more_done_posts" | default "☕️ 你已成功解锁全部 {count} 篇博文！" }}"
+    data-done-thoughts="{{ i18n "load_more_done_thoughts" | default "☕️ 你已成功解锁全部 {count} 条想法！" }}"
+    data-done-items="{{ i18n "load_more_done_items" | default "☕️ 你已成功解锁全部 {count} 篇内容！" }}">
     {{ i18n "load_more" | default "查看更多" }}
   </button>
 </footer>

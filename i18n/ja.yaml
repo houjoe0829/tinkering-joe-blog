@@ -124,3 +124,54 @@
 
 - id: code_copied
   translation: "コピーしました！"
+
+- id: load_more_loading
+  translation: "読み込み中..."
+
+- id: load_more_error
+  translation: "読み込みに失敗しました。再試行"
+
+- id: load_more_done_mixed
+  translation: "☕️ 全 {posts} 件の記事と {thoughts} 件のつぶやきをすべて読み込みました！"
+
+- id: load_more_done_posts
+  translation: "☕️ 全 {count} 件の記事をすべて読み込みました！"
+
+- id: load_more_done_thoughts
+  translation: "☕️ 全 {count} 件のつぶやきをすべて読み込みました！"
+
+- id: load_more_done_items
+  translation: "☕️ 全 {count} 件のコンテンツをすべて読み込みました！"
+
+- id: load_more_done_panoramas
+  translation: "☕️ 全 {count} 枚のパノラマ写真をすべて読み込みました！"
+
+- id: relative_today
+  translation: "今日"
+
+- id: relative_yesterday
+  translation: "昨日"
+
+- id: relative_day_before
+  translation: "一昨日"
+
+- id: sky_eye_total_places
+  translation: "現在、合計 {{ .Count }} か所を共有しています。"
+
+- id: sky_eye_drone_alt
+  translation: "ドローン"
+
+- id: sky_eye_embed_prompt
+  translation: "360°パノラマを見る"
+
+- id: post_count_summary
+  translation: "☕️ 現在、記事 {{ .posts }} 件、つぶやき {{ .thoughts }} 件、空撮パノラマ {{ .skyEye }} 枚を公開しています！"
+
+- id: video_fallback_prefix
+  translation: "お使いのブラウザは動画再生に対応していません。ブラウザを更新するか、"
+
+- id: video_fallback_link
+  translation: "こちらから動画をダウンロードしてください"
+
+- id: video_fallback_suffix
+  translation: "。"

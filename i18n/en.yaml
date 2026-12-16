@@ -124,3 +124,56 @@
 
 - id: code_copied
   translation: "copied!"
+
+- id: load_more_loading
+  translation: "Loading..."
+
+- id: load_more_error
+  translation: "Failed to load, tap to retry"
+
+- id: load_more_done_mixed
+  translation: "☕️ You've reached the end: all {posts} posts and {thoughts} thoughts!"
+
+- id: load_more_done_posts
+  translation: "☕️ You've reached the end: all {count} posts!"
+
+- id: load_more_done_thoughts
+  translation: "☕️ You've reached the end: all {count} thoughts!"
+
+- id: load_more_done_items
+  translation: "☕️ You've reached the end: all {count} items!"
+
+- id: load_more_done_panoramas
+  translation: "☕️ You've reached the end: all {count} panoramas!"
+
+- id: relative_today
+  translation: "Today"
+
+- id: relative_yesterday
+  translation: "Yesterday"
+
+- id: relative_day_before
+  translation: "2 days ago"
+
+- id: sky_eye_total_places
+  translation:
+    one: " Currently sharing 1 place in total."
+    other: " Currently sharing {{ .Count }} places in total."
+
+- id: sky_eye_drone_alt
+  translation: "Drone"
+
+- id: sky_eye_embed_prompt
+  translation: "View 360° panorama"
+
+- id: post_count_summary
+  translation: "☕️ {{ .posts }} posts, {{ .thoughts }} thoughts, and {{ .skyEye }} aerial panoramas so far!"
+
+- id: video_fallback_prefix
+  translation: "Your browser does not support video playback. Please update your browser or "
+
+- id: video_fallback_link
+  translation: "download the video here"
+
+- id: video_fallback_suffix
+  translation: "."

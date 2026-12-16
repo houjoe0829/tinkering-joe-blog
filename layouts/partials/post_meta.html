@@ -41,11 +41,11 @@ document.addEventListener('DOMContentLoaded', function() {
       
       let displayText = dateStr;
       if (diffDays === 0) {
-        displayText = '今天';
+        displayText = {{ i18n "relative_today" | default "今天" }};
       } else if (diffDays === 1) {
-        displayText = '昨天';
+        displayText = {{ i18n "relative_yesterday" | default "昨天" }};
       } else if (diffDays === 2) {
-        displayText = '前天';
+        displayText = {{ i18n "relative_day_before" | default "前天" }};
       }
       
       span.textContent = displayText;

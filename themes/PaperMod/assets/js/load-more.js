@@ -43,21 +43,47 @@ function initLoadMore() {
 function showCompletionMessage() {
     const loadMoreContainer = document.getElementById('load-more-container');
     if (!loadMoreContainer) return;
-    
-    // 获取想法的数量
+
     const loadMoreBtn = document.getElementById('load-more');
     const totalThoughts = loadMoreBtn ? loadMoreBtn.getAttribute('data-total-thoughts') : null;
+    const lang = (document.documentElement.lang || '').toLowerCase();
 
-    let completionText = `☕️ 你已成功解锁全部 ${totalPosts} 篇博文，${totalThoughts || 0} 条想法！`;
+    const fallbackTemplates = lang.startsWith('ja')
+        ? {
+            mixed: '☕️ 全 {posts} 件の記事と {thoughts} 件のつぶやきをすべて読み込みました！',
+            thoughts: '☕️ 全 {count} 件のつぶやきをすべて読み込みました！',
+            posts: '☕️ 全 {count} 件の記事をすべて読み込みました！',
+            items: '☕️ 全 {count} 件のコンテンツをすべて読み込みました！'
+        }
+        : lang.startsWith('en')
+            ? {
+                mixed: "☕️ You've reached the end: all {posts} posts and {thoughts} thoughts!",
+                thoughts: "☕️ You've reached the end: all {count} thoughts!",
+                posts: "☕️ You've reached the end: all {count} posts!",
+                items: "☕️ You've reached the end: all {count} items!"
+            }
+            : {
+                mixed: '☕️ 你已成功解锁全部 {posts} 篇博文，{thoughts} 条想法！',
+                thoughts: '☕️ 你已成功解锁全部 {count} 条想法！',
+                posts: '☕️ 你已成功解锁全部 {count} 篇博文！',
+                items: '☕️ 你已成功解锁全部 {count} 篇内容！'
+            };
 
+    const getTemplate = (attr, key) => (loadMoreBtn && loadMoreBtn.getAttribute(attr)) || fallbackTemplates[key];
+
+    let completionText;
     if (listType === 'thoughts') {
-        completionText = `☕️ 你已成功解锁全部 ${totalPosts} 条想法！`;
+        completionText = getTemplate('data-done-thoughts', 'thoughts').replace('{count}', totalPosts);
     } else if (listType === 'posts') {
-        completionText = `☕️ 你已成功解锁全部 ${totalPosts} 篇博文！`;
+        completionText = getTemplate('data-done-posts', 'posts').replace('{count}', totalPosts);
     } else if (totalThoughts === null) {
-        completionText = `☕️ 你已成功解锁全部 ${totalPosts} 篇内容！`;
+        completionText = getTemplate('data-done-items', 'items').replace('{count}', totalPosts);
+    } else {
+        completionText = getTemplate('data-done-mixed', 'mixed')
+            .replace('{posts}', totalPosts)
+            .replace('{thoughts}', totalThoughts || 0);
     }
-    
+
     // 显示完成消息
     loadMoreContainer.innerHTML = `<p class="no-more">${completionText}</p>`;
 }

@@ -5,9 +5,9 @@
 <header class="page-header">
   {{/* Enable breadcrumbs for consistency */}}
   {{- partial "breadcrumbs.html" . }}
-  <h1>{{ .Title }}<span style="display: inline-block; margin-left: 4px;"><img src="/images/sky-eye/drone.svg" alt="无人机" class="title-drone-icon" style="height: 30px; width: auto; vertical-align: middle;"/></span></h1>
+  <h1>{{ .Title }}<span style="display: inline-block; margin-left: 4px;"><img src="/images/sky-eye/drone.svg" alt="{{ i18n "sky_eye_drone_alt" | default "无人机" }}" class="title-drone-icon" style="height: 30px; width: auto; vertical-align: middle;"/></span></h1>
   <div class="post-description">
-    {{ .Description }}目前可以分享的总共 {{ len (where site.RegularPages "Section" "sky-eye") }} 个地方。
+    {{ .Description }}{{ i18n "sky_eye_total_places" (dict "Count" (len (where site.RegularPages "Section" "sky-eye"))) | default (printf "目前可以分享的总共 %d 个地方。" (len (where site.RegularPages "Section" "sky-eye"))) }}
   </div>
 </header>
 
@@ -87,7 +87,7 @@
 {{- if gt $paginator.TotalPages 1 }}
 <footer class="page-footer" id="load-more-container">
   <button id="load-more" class="next" data-total-pages="{{ $paginator.TotalPages }}" data-total-items="{{ len $pages }}">
-    加载更多
+    {{ i18n "load_more" | default "查看更多" }}
   </button>
 </footer>
 
@@ -132,6 +132,13 @@
         return;
       }
       
+      const skyEyeI18n = {
+        loadMore: {{ i18n "load_more" | default "查看更多" }},
+        loading: {{ i18n "load_more_loading" | default "加载中..." }},
+        error: {{ i18n "load_more_error" | default "加载失败，请重试" }},
+        doneTemplate: {{ i18n "load_more_done_panoramas" | default "☕️ 你已成功解锁全部 {count} 张全景照片！" }}
+      };
+
       // 创建一个函数来完全重置按钮状态
       function resetButtonState(state) {
         // 完全重新创建按钮元素
@@ -150,20 +157,20 @@
         newBtn.className = 'button';
         
         if (state === 'loading') {
-          newBtn.textContent = '加载中...';
+          newBtn.textContent = skyEyeI18n.loading;
           newBtn.disabled = true;
         } else if (state === 'error') {
-          newBtn.textContent = '加载失败，请重试';
+          newBtn.textContent = skyEyeI18n.error;
           newBtn.disabled = false;
         } else if (state === 'done') {
           // 全部加载完成的提示
           const doneMsg = document.createElement('p');
           doneMsg.className = 'no-more';
-          doneMsg.textContent = `☕️ 你已成功解锁全部 ${loadedItems} 张全景照片！`;
+          doneMsg.textContent = skyEyeI18n.doneTemplate.replace('{count}', loadedItems);
           loadMoreContainer.appendChild(doneMsg);
           return; // 不需要创建按钮
         } else {
-          newBtn.textContent = '加载更多';
+          newBtn.textContent = skyEyeI18n.loadMore;
           newBtn.disabled = false;
         }
         
@@ -280,7 +287,7 @@
               console.log(`[完成提示] 已加载全部${loadedItems}张全景照片`);
               // 显示加载完成提示
               const loadMoreContainer = document.getElementById('load-more-container');
-              loadMoreContainer.innerHTML = `<p class="no-more">☕️ 你已成功解锁全部 ${loadedItems} 张全景照片！</p>`;
+              loadMoreContainer.innerHTML = `<p class="no-more">${skyEyeI18n.doneTemplate.replace('{count}', loadedItems)}</p>`;
             } else {
               // 其他错误，显示重试按钮
               console.log(`[其他错误] 显示重试按钮`);
@@ -325,11 +332,11 @@ document.addEventListener('DOMContentLoaded', function() {
       
       let displayText = dateStr;
       if (diffDays === 0) {
-        displayText = '今天';
+        displayText = {{ i18n "relative_today" | default "今天" }};
       } else if (diffDays === 1) {
-        displayText = '昨天';
+        displayText = {{ i18n "relative_yesterday" | default "昨天" }};
       } else if (diffDays === 2) {
-        displayText = '前天';
+        displayText = {{ i18n "relative_day_before" | default "前天" }};
       }
       
       span.textContent = displayText;

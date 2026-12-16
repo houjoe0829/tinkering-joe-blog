@@ -17,7 +17,7 @@
     style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"
   >
     <source src="{{ $src }}" type="video/mp4">
-    您的浏览器不支持视频播放。请更新您的浏览器或<a href="{{ $src }}" target="_blank">点击这里下载视频</a>。
+    {{ i18n "video_fallback_prefix" | default "您的浏览器不支持视频播放。请更新您的浏览器或" }}<a href="{{ $src }}" target="_blank">{{ i18n "video_fallback_link" | default "点击这里下载视频" }}</a>{{ i18n "video_fallback_suffix" | default "。" }}
   </video>
 </div>
 

@@ -19,7 +19,10 @@
 
 {{- if gt $paginator.TotalPages 1 }}
 <footer class="page-footer" id="load-more-container">
-  <button id="load-more" class="next" data-total-posts="{{ len $pages }}">
+  <button id="load-more" class="next"
+    data-total-posts="{{ len $pages }}"
+    data-done-thoughts="{{ i18n "load_more_done_thoughts" | default "☕️ 你已成功解锁全部 {count} 条想法！" }}"
+    data-done-items="{{ i18n "load_more_done_items" | default "☕️ 你已成功解锁全部 {count} 篇内容！" }}">
     {{ i18n "load_more" | default "查看更多" }}
   </button>
 </footer>

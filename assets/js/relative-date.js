@@ -14,13 +14,20 @@ document.addEventListener('DOMContentLoaded', function() {
       const diffTime = Math.abs(today - postDateOnly);
       const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
       
+      const lang = (document.documentElement.lang || '').toLowerCase();
+      const labels = lang.startsWith('ja')
+        ? { today: '今日', yesterday: '昨日', dayBefore: '一昨日' }
+        : lang.startsWith('en')
+          ? { today: 'Today', yesterday: 'Yesterday', dayBefore: '2 days ago' }
+          : { today: '今天', yesterday: '昨天', dayBefore: '前天' };
+
       let displayText = dateStr;
       if (diffDays === 0) {
-        displayText = '今天';
+        displayText = labels.today;
       } else if (diffDays === 1) {
-        displayText = '昨天';
+        displayText = labels.yesterday;
       } else if (diffDays === 2) {
-        displayText = '前天';
+        displayText = labels.dayBefore;
       }
       
       span.textContent = displayText;
