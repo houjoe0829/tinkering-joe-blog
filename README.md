@@ -12,12 +12,19 @@ discovery-log/
 ├── archetypes/          # Hugo 文章模板
 │   └── sky-eye.md      # 天空之眼文章模板
 ├── assets/              # 自定义样式和资源文件
-│   └── css/
-│       └── extended/
-│           └── custom.css
-├── content/             # 博客文章内容
+│   ├── css/
+│   │   └── extended/
+│   │       ├── custom.css
+│   │       ├── extended.css
+│   │       └── z-about.css
+│   └── js/
+│       └── menu.js     # 导航菜单与语言切换脚本
+├── content/             # 中文博客内容（默认语言，保持原有路径）
 │   ├── posts/          # 普通博客文章
+│   ├── thoughts/       # 随思录内容
 │   └── sky-eye/        # 天空之眼全景照片文章
+├── content-en/          # 英文博客内容（/en/）
+├── content-ja/          # 日文博客内容（/ja/）
 ├── data/               # Hugo 数据文件
 ├── docs/               # 项目文档管理
 │   ├── specs/          # 已固化的需求与技术实现规范
@@ -39,11 +46,10 @@ discovery-log/
 ├── static/             # 静态资源文件
 │   ├── conf/           # 配置文件
 │   ├── downloads/      # 下载资源
-│   ├── images/         # 图片资源
-│   │   ├── posts/      # 文章图片
-│   │   └── sky-eye/    # 天空之眼图片
-│   │       └── optimized/ # 优化后的全景照片
-│   └── js/             # JavaScript 文件
+│   └── images/         # 图片资源（中英日三语共用单份图片）
+│       ├── posts/      # 文章图片
+│       └── sky-eye/    # 天空之眼图片
+│           └── optimized/ # 优化后的全景照片
 ├── temp_files/         # 临时文件目录（处理全景照片）
 ├── themes/             # Hugo 主题
 │   └── PaperMod/       # 当前使用的主题

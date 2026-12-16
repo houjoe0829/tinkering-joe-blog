@@ -1057,12 +1057,6 @@ body.dark .nav #menu .more-menu .sub-menu {
         font-size: 18px;
     }
 
-    .logo a .site-favicon {
-        width: 16px;
-        height: 16px;
-        margin-left: 6px;
-    }
-
     .nav #menu .lang-current-label {
         display: none;
     }
