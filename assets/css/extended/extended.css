@@ -897,6 +897,91 @@
 }
 
 /* Desktop & Mobile Language Switcher & More Menu */
+.lang-suggest-banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 7px 40px;
+    background: var(--code-bg);
+    border-bottom: 1px solid var(--border);
+    color: var(--secondary);
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.lang-suggest-banner[hidden] {
+    display: none;
+}
+
+body.dark .lang-suggest-banner {
+    background: var(--entry);
+}
+
+.lang-suggest-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px 12px;
+    text-align: center;
+}
+
+.lang-suggest-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    white-space: nowrap;
+}
+
+.lang-suggest-link:hover {
+    opacity: 0.78;
+}
+
+.lang-suggest-close {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--secondary);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.lang-suggest-close:hover {
+    color: var(--primary);
+    background-color: var(--border);
+}
+
+@media screen and (max-width: 640px) {
+    .lang-suggest-banner {
+        padding: 8px 36px 8px 14px;
+        font-size: 12.5px;
+    }
+
+    .lang-suggest-inner {
+        justify-content: flex-start;
+        text-align: left;
+    }
+
+    .lang-suggest-close {
+        right: 6px;
+    }
+}
+
 .nav #menu .lang-menu,
 .nav #menu .more-menu {
     position: relative;
@@ -917,23 +1002,13 @@
 .nav #menu .more-icon {
     display: inline-flex;
     align-items: center;
-    gap: 5px;
     cursor: pointer;
 }
 
-.nav #menu .lang-current-label {
-    font-size: 14px;
-    line-height: 1;
-}
-
-.nav #menu .dropdown-arrow {
-    width: 12px;
-    height: 12px;
-    transition: transform 0.2s ease;
-}
-
-.nav #menu li.active .dropdown-arrow {
-    transform: rotate(180deg);
+.nav #menu .lang-icon svg {
+    width: 18px;
+    height: 18px;
+    display: block;
 }
 
 .nav #menu .lang-menu .sub-menu,
@@ -1055,10 +1130,6 @@ body.dark .nav #menu .more-menu .sub-menu {
 @media screen and (max-width: 480px) {
     .logo a {
         font-size: 18px;
-    }
-
-    .nav #menu .lang-current-label {
-        display: none;
     }
 }
 
