@@ -1,6 +1,6 @@
 baseURL: 'https://houjoe.me/'
-languageCode: 'zh-cn'
 defaultContentLanguage: 'zh-cn'
+defaultContentLanguageInSubdir: false
 hasCJKLanguage: true
 theme: 'PaperMod'
 enableEmoji: true
@@ -10,12 +10,41 @@ timeZone: "Asia/Shanghai"  # 设置时区为北京时间
 # 语言配置
 languages:
   zh-cn:
+    contentDir: content
+    languageCode: "zh-cn"
     languageName: "中文"
     weight: 1
     title: "Joe 的折腾日记"
     params:
+      langShortName: "中文"
       description: "记录学习、思考和生活感悟"
       mainSections: ["posts", "thoughts", "sky-eye"]
+      giscus:
+        lang: "zh-CN"
+  en:
+    contentDir: content-en
+    languageCode: "en"
+    languageName: "English"
+    weight: 2
+    title: "Joe's Tinkering Log"
+    params:
+      langShortName: "EN"
+      description: "Notes on product design, AI tools, building apps, and life."
+      mainSections: ["posts", "thoughts", "sky-eye"]
+      giscus:
+        lang: "en"
+  ja:
+    contentDir: content-ja
+    languageCode: "ja"
+    languageName: "日本語"
+    weight: 3
+    title: "Joe の試行錯誤日記"
+    params:
+      langShortName: "日本語"
+      description: "プロダクト作り、AI ツール、ものづくりと日々の記録。"
+      mainSections: ["posts", "thoughts", "sky-eye"]
+      giscus:
+        lang: "ja"
 
 # Markdown 渲染配置
 markup:
@@ -70,7 +99,7 @@ params:
     repoId: "R_kgDON2_r4w"
     category: "Comments"
     categoryId: "DIC_kwDON2_r484Cm4_k"
-    mapping: "pathname"
+    mapping: "specific"
     reactionsEnabled: "1"
     emitMetadata: "0"
     inputPosition: "bottom"

@@ -7,18 +7,34 @@
     {{- /* 本地预览直接传入压缩主题，避免跨域读取本机文件和异步主题切换。 */}}
     {{- $themeURL = printf "data:text/css;base64,%s" (($theme | resources.Minify).Content | base64Encode) }}
   {{- end }}
+  {{- /* 统一移除语言前缀与开头斜杠，让多语言版本的同一篇文章共享一个 Giscus 讨论帖并兼容旧中文评论。 */}}
+  {{- $giscusTerm := strings.TrimPrefix "/" .RelPermalink -}}
+  {{- $hasDefault := false -}}
+  {{- range .AllTranslations -}}
+    {{- if eq .Lang "zh-cn" -}}
+      {{- $giscusTerm = strings.TrimPrefix "/" .RelPermalink -}}
+      {{- $hasDefault = true -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if and (not $hasDefault) (ne .Lang "zh-cn") -}}
+    {{- $giscusTerm = strings.TrimPrefix (printf "%s/" .Lang) $giscusTerm -}}
+  {{- end -}}
+  {{- if eq $giscusTerm "" -}}
+    {{- $giscusTerm = "index" -}}
+  {{- end -}}
   <script src="https://giscus.app/client.js"
           data-repo="{{ .Site.Params.giscus.repo }}"
           data-repo-id="{{ .Site.Params.giscus.repoId }}"
           data-category="{{ .Site.Params.giscus.category }}"
           data-category-id="{{ .Site.Params.giscus.categoryId }}"
           data-mapping="{{ .Site.Params.giscus.mapping }}"
+          data-term="{{ $giscusTerm }}"
           data-strict="0"
           data-reactions-enabled="{{ .Site.Params.giscus.reactionsEnabled }}"
           data-emit-metadata="{{ .Site.Params.giscus.emitMetadata }}"
           data-input-position="{{ .Site.Params.giscus.inputPosition }}"
           data-theme="{{ $themeURL }}"
-          data-lang="{{ .Site.Params.giscus.lang }}"
+          data-lang="{{ .Site.Params.giscus.lang | default "zh-CN" }}"
           crossorigin="anonymous"
           async>
   </script>

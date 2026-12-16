@@ -10,7 +10,7 @@
     <!-- 摘要版本（默认显示） -->
     <div class="content-preview">
       <p>{{ $summary }}...</p>
-      <button class="expand-btn" aria-expanded="false" aria-label="展开想法内容">展开想法 ↓</button>
+      <button class="expand-btn" aria-expanded="false" aria-label="{{ i18n "expand_thought" | default "展开想法 ↓" }}">{{ i18n "expand_thought" | default "展开想法 ↓" }}</button>
     </div>
     
     <!-- 完整版本（默认隐藏） -->
@@ -19,7 +19,7 @@
         {{ .Content }}
       </div>
       <div class="thought-actions">
-        <a href="{{ .Permalink }}" class="expand-btn detail-link-btn" aria-label="进入想法详情页">进入详情页 →</a>
+        <a href="{{ .Permalink }}" class="expand-btn detail-link-btn" aria-label="{{ i18n "enter_detail" | default "进入详情页 →" }}">{{ i18n "enter_detail" | default "进入详情页 →" }}</a>
       </div>
     </div>
     {{- else -}}
@@ -47,7 +47,7 @@
     <span class="meta-item thought-tags-list" style="float: right;">
         {{- range $i, $tag := .Params.tags -}}
           {{- if $i -}}&nbsp;{{- end -}}
-          <a href="/tags/{{ $tag | urlize }}/" class="thought-tag">{{ $tag }}</a>
+          <a href="{{ printf "tags/%s/" ($tag | urlize) | relLangURL }}" class="thought-tag">{{ $tag }}</a>
         {{- end -}}
     </span>
     {{- end }}

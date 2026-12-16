@@ -15,7 +15,6 @@
         {{- delimit . "&nbsp;·&nbsp;" | safeHTML -}}
       </span>
       {{- end }}
-      {{- partial "translation_list.html" . -}}
       {{- partial "edit_post.html" . -}}
       {{- partial "post_canonical.html" . -}}
     </div>
@@ -40,7 +39,7 @@
           {{- $tagCount = add $tagCount 1 }}
         {{- end }}
       {{- end }}
-      <a href="/tags/{{ $tag | urlize }}/" class="tag-link">
+      <a href="{{ printf "tags/%s/" ($tag | urlize) | relLangURL }}" class="tag-link">
         <span class="tag-name">{{ $tag }}</span>
         <span class="tag-count">{{ $tagCount }}</span>
       </a>

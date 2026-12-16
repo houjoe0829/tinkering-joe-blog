@@ -14,11 +14,6 @@
         {{ .Description }}
     </div>
     {{- end }}
-    {{- if not (.Param "hideMeta") }}
-    <div class="post-meta">
-        {{- partial "translation_list.html" . -}}
-    </div>
-    {{- end }}
 </header>
 
 <div id="searchbox">
@@ -48,13 +43,14 @@
     
     {{- $sortedTags := sort (sort $tags "name") "count" "desc" }}
     {{- range $tagInfo := $sortedTags }}
-    <a href="/tags/{{ $tagInfo.name | urlize }}/" class="tag-link">
+    <a href="{{ printf "tags/%s/" ($tagInfo.name | urlize) | relLangURL }}" class="tag-link">
         <span class="tag-name">{{ $tagInfo.name }}</span>
         <span class="tag-count">{{ $tagInfo.count }}</span>
     </a>
     {{- end }}
 </div>
 
+{{- if eq .Lang "zh-cn" }}
 <!-- 字数统计 -->
 <div id="contentStats" class="dashboard-container">
     {{- /* 读取字数统计数据 */ -}}
@@ -157,6 +153,7 @@
         </div>
     </div>
 </div>
+{{- end }}
 
 <script>
 // 当搜索框有输入时隐藏标签和统计信息
@@ -164,11 +161,11 @@ document.getElementById('searchInput').addEventListener('input', function() {
     const tagCloud = document.getElementById('tagCloud');
     const contentStats = document.getElementById('contentStats');
     if (this.value.length > 0) {
-        tagCloud.style.display = 'none';
-        contentStats.style.display = 'none';
+        if (tagCloud) tagCloud.style.display = 'none';
+        if (contentStats) contentStats.style.display = 'none';
     } else {
-        tagCloud.style.display = 'flex';
-        contentStats.style.display = 'block';
+        if (tagCloud) tagCloud.style.display = 'flex';
+        if (contentStats) contentStats.style.display = 'block';
     }
 });
 </script>

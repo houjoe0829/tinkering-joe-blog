@@ -1,8 +1,26 @@
 - id: toc
   translation: "Table of Contents"
 
+- id: home
+  translation: "Home"
+
+- id: search
+  translation: "Search"
+
+- id: random_post
+  translation: "Random Post"
+
+- id: content_heading
+  translation: "Content"
+
+- id: subscribe_and_contact
+  translation: "Subscribe & Contact"
+
 - id: thoughts
   translation: "Thoughts"
+
+- id: thoughts_desc
+  translation: "Fleeting notes and passing thoughts."
 
 - id: posts
   translation: "Posts"
@@ -17,7 +35,92 @@
   translation: "WeChat"
 
 - id: chinese
-  translation: "Chinese"
+  translation: "中文"
 
 - id: english
   translation: "English"
+
+- id: japanese
+  translation: "日本語"
+
+- id: switch_language
+  translation: "Switch language"
+
+- id: lang_fallback_home
+  translation: "Home"
+
+- id: home_intro
+  translation: "Hi, I'm Joe, a product manager in Wuhan working remotely on AI productivity tools and building my own apps. This is my corner for writing. "
+
+- id: learn_more
+  translation: "Learn more →"
+
+- id: load_more
+  translation: "Load more"
+
+- id: prev_post
+  translation: "← Previous"
+
+- id: next_post
+  translation: "Next →"
+
+- id: prev_next_nav
+  translation: "Post navigation"
+
+- id: backlinks
+  translation: "Backlinks"
+
+- id: related_posts
+  translation: "Related Posts"
+
+- id: subscribe
+  translation: "Subscribe"
+
+- id: support_author
+  translation: "Support"
+
+- id: subscribe_and_support
+  translation: "Subscribe & Support"
+
+- id: expand_thought
+  translation: "Expand ↓"
+
+- id: enter_detail
+  translation: "View details →"
+
+- id: rss_read_full
+  translation: "Read full post"
+
+- id: rss_view_panorama
+  translation: "Click to view 360° panorama"
+
+- id: rss_recent_content
+  translation: "Recent content"
+
+- id: sky_eye_view_prompt
+  translation: "Click for 360° immersive view"
+
+- id: sky_eye_shot_time
+  translation: "Captured At"
+
+- id: sky_eye_shot_location
+  translation: "Location"
+
+- id: sky_eye_open_gmaps
+  translation: "Open in Google Maps"
+
+- id: read_time
+  translation:
+    one: "1 min"
+    other: "{{ .Count }} min"
+
+- id: words
+  translation:
+    one: "1 word"
+    other: "{{ .Count }} words"
+
+- id: code_copy
+  translation: "copy"
+
+- id: code_copied
+  translation: "copied!"

@@ -29,16 +29,16 @@
         {{- if $outerClass }}
           {{- $navClass = printf "%s %s" $navClass $outerClass }}
         {{- end }}
-        <nav class="{{ $navClass }}" aria-label="前后导航">
+        <nav class="{{ $navClass }}" aria-label="{{ i18n "prev_next_nav" | default "前后导航" }}">
           {{- with $prev }}
           <a class="content-nav-link prev" href="{{ .RelPermalink }}">
-            <span class="content-nav-label">← 上一个</span>
+            <span class="content-nav-label">{{ i18n "prev_post" | default "← 上一个" }}</span>
             <span class="content-nav-title">{{ .Title }}</span>
           </a>
           {{- end }}
           {{- with $next }}
           <a class="content-nav-link next" href="{{ .RelPermalink }}">
-            <span class="content-nav-label">下一个 →</span>
+            <span class="content-nav-label">{{ i18n "next_post" | default "下一个 →" }}</span>
             <span class="content-nav-title">{{ .Title }}</span>
           </a>
           {{- end }}

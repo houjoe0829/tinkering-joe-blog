@@ -2,9 +2,9 @@
 
 <header class="page-header">
   {{- partial "breadcrumbs.html" . }}
-  <h1>随思录</h1>
+  <h1>{{ i18n "thoughts" | default "随思录" }}</h1>
   <div class="post-description">
-    记录那些没用的念想。
+    {{ i18n "thoughts_desc" | default "记录那些没用的念想。" }}
   </div>
 </header>
 
@@ -20,7 +20,7 @@
 {{- if gt $paginator.TotalPages 1 }}
 <footer class="page-footer" id="load-more-container">
   <button id="load-more" class="next" data-total-posts="{{ len $pages }}">
-    查看更多
+    {{ i18n "load_more" | default "查看更多" }}
   </button>
 </footer>
 {{- end }}

@@ -10,7 +10,7 @@
         {{- $pages = $pages | append . -}}
     {{- end -}}
 
-    {{- $crumbs := slice (dict "title" "首页" "url" ("" | absLangURL) "current" false) -}}
+    {{- $crumbs := slice (dict "title" (i18n "home" | default "首页") "url" ("" | absLangURL) "current" false) -}}
     {{- $lastIndex := sub (len $pages) 1 -}}
     {{- range $index, $page := $pages -}}
         {{- $isLast := eq $index $lastIndex -}}
@@ -29,11 +29,11 @@
 
         {{- if eq $page.Kind "section" -}}
             {{- if eq $page.Section "thoughts" -}}
-                {{- $label = "随思录" -}}
+                {{- $label = i18n "thoughts" | default "随思录" -}}
             {{- else if eq $page.Section "posts" -}}
-                {{- $label = "博文" -}}
+                {{- $label = i18n "posts" | default "博文" -}}
             {{- else if eq $page.Section "sky-eye" -}}
-                {{- $label = "天空之眼" -}}
+                {{- $label = i18n "sky_eye" | default "天空之眼" -}}
             {{- end -}}
         {{- else if and $isLast (eq $page.Section "thoughts") -}}
             {{- if not (strings.TrimSpace $label) -}}

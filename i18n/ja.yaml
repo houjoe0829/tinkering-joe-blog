@@ -1,0 +1,126 @@
+- id: toc
+  translation: "目次"
+
+- id: home
+  translation: "ホーム"
+
+- id: search
+  translation: "検索"
+
+- id: random_post
+  translation: "ランダム記事"
+
+- id: content_heading
+  translation: "コンテンツ"
+
+- id: subscribe_and_contact
+  translation: "購読・連絡先"
+
+- id: thoughts
+  translation: "つぶやき"
+
+- id: thoughts_desc
+  translation: "ふと思い浮かんだ日々のメモ。"
+
+- id: posts
+  translation: "記事"
+
+- id: sky_eye
+  translation: "空の瞳"
+
+- id: about
+  translation: "プロフィール"
+
+- id: wechat
+  translation: "WeChat"
+
+- id: chinese
+  translation: "中文"
+
+- id: english
+  translation: "English"
+
+- id: japanese
+  translation: "日本語"
+
+- id: switch_language
+  translation: "言語を切り替え"
+
+- id: lang_fallback_home
+  translation: "ホーム"
+
+- id: home_intro
+  translation: "こんにちは、Joe です。武漢を拠点にリモートで AI 生産性ツールを設計しつつ、個人アプリも作っているプロダクトマネージャーです。ここは文章を書くための場所です。"
+
+- id: learn_more
+  translation: "もっと詳しく →"
+
+- id: load_more
+  translation: "もっと見る"
+
+- id: prev_post
+  translation: "← 前へ"
+
+- id: next_post
+  translation: "次へ →"
+
+- id: prev_next_nav
+  translation: "前後の記事"
+
+- id: backlinks
+  translation: "バックリンク"
+
+- id: related_posts
+  translation: "関連記事"
+
+- id: subscribe
+  translation: "購読"
+
+- id: support_author
+  translation: "応援する"
+
+- id: subscribe_and_support
+  translation: "購読とサポート"
+
+- id: expand_thought
+  translation: "続きを読む ↓"
+
+- id: enter_detail
+  translation: "詳細を見る →"
+
+- id: rss_read_full
+  translation: "全文を読む"
+
+- id: rss_view_panorama
+  translation: "360°パノラマを見る"
+
+- id: rss_recent_content
+  translation: "最新の記事"
+
+- id: sky_eye_view_prompt
+  translation: "360°パノラマで見る"
+
+- id: sky_eye_shot_time
+  translation: "撮影日時"
+
+- id: sky_eye_shot_location
+  translation: "撮影場所"
+
+- id: sky_eye_open_gmaps
+  translation: "Google マップで開く"
+
+- id: read_time
+  translation:
+    one: "1 分"
+    other: "{{ .Count }} 分"
+
+- id: words
+  translation:
+    one: "1 文字"
+    other: "{{ .Count }} 文字"
+
+- id: code_copy
+  translation: "コピー"
+
+- id: code_copied
+  translation: "コピーしました！"

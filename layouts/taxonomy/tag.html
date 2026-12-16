@@ -111,7 +111,7 @@
 {{- if gt $paginator.TotalPages 1 }}
 <footer class="page-footer" id="load-more-container">
   <button id="load-more" class="next" data-total-posts="{{ len $pages }}">
-    查看更多
+    {{ i18n "load_more" | default "查看更多" }}
   </button>
 </footer>
 {{- end }}

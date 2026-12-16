@@ -20,7 +20,7 @@
   <channel>
     <title>{{ if eq  .Title  .Site.Title }}{{ .Site.Title }}{{ else }}{{ with .Title }}{{.}} on {{ end }}{{ .Site.Title }}{{ end }}</title>
     <link>{{ .Permalink }}</link>
-    <description>Recent content {{ if ne  .Title  .Site.Title }}{{ with .Title }}in {{.}} {{ end }}{{ end }}on {{ .Site.Title }}</description>
+    <description>{{ with .Site.Params.description }}{{ . }}{{ else }}{{ i18n "rss_recent_content" | default "Recent content" }} on {{ .Site.Title }}{{ end }}</description>
     {{- with .Site.Params.images }}
     <image>
       <title>{{ $.Site.Title }}</title>
@@ -28,7 +28,7 @@
       <link>{{ $.Permalink }}</link>
     </image>
     {{- end }}
-    <generator>Hugo -- gohugo.io</generator>{{ with .Site.LanguageCode }}
+    <generator>Hugo -- gohugo.io</generator>{{ with (.Site.Language.LanguageCode | default .Site.LanguageCode) }}
     <language>{{.}}</language>{{end}}{{ with .Site.Params.author.email }}
     <managingEditor>{{.}}{{ with $.Site.Params.author.name }} ({{.}}){{end}}</managingEditor>{{end}}{{ with .Site.Params.author.email }}
     <webMaster>{{.}}{{ with $.Site.Params.author.name }} ({{.}}){{end}}</webMaster>{{end}}{{ with .Site.Copyright }}
@@ -37,10 +37,12 @@
     {{- with .OutputFormats.Get "RSS" -}}
     {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}
     {{- end -}}
+    {{- if eq .Site.Language.Lang "zh-cn" }}
     <follow_challenge>
       <feedId>112075982108837888</feedId>
       <userId>62349361101350912</userId>
     </follow_challenge>
+    {{- end }}
     {{ range $pages }}
     <item>
       <title>{{ .Title }}</title>
@@ -55,9 +57,9 @@
             {{ . | html }}
           {{- end -}}
           {{- with .Params.thumbnail -}}
-            &lt;br/&gt;&lt;img src="{{ $.Site.BaseURL }}{{ . }}" alt="{{ $.Title }}" style="max-width: 100%; height: auto;"/&gt;
+            &lt;br/&gt;&lt;img src="{{ . | absURL }}" alt="{{ $.Title }}" style="max-width: 100%; height: auto;"/&gt;
           {{- end -}}
-          &lt;br/&gt;&lt;a href="{{ .Permalink }}" target="_blank"&gt;点击可沉浸式查看全景图片&lt;/a&gt;
+          &lt;br/&gt;&lt;a href="{{ .Permalink }}" target="_blank"&gt;{{ i18n "rss_view_panorama" | default "点击可沉浸式查看全景图片" }}&lt;/a&gt;
         {{- else -}}
           {{- /* 其他内容类型（posts 和 thoughts）的处理 */ -}}
           {{- /* 使用 .Plain 获得纯文本内容，避免处理复杂的 shortcode */ -}}
@@ -70,7 +72,7 @@
           {{- $truncatedContent := $plainContent | truncate 200 -}}
           {{- $isContentTruncated := gt (len $plainContent) 200 -}}
           {{- if $isContentTruncated -}}
-            {{ $truncatedContent }}… &lt;a href="{{ .Permalink }}" target="_blank"&gt;查看全文&lt;/a&gt;
+            {{ $truncatedContent }}… &lt;a href="{{ .Permalink }}" target="_blank"&gt;{{ i18n "rss_read_full" | default "查看全文" }}&lt;/a&gt;
           {{- else -}}
             {{ $plainContent | html }}
           {{- end -}}
@@ -79,4 +81,4 @@
     </item>
     {{ end }}
   </channel>
-</rss> 
+</rss>

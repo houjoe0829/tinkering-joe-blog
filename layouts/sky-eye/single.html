@@ -21,13 +21,13 @@
       <div class="sky-eye-thumbnail-container">
         <div class="sky-eye-thumbnail">
           <!-- 点击跳转到全景查看页面 -->
-          <a href="{{ printf "/sky-eye-viewer.html?%s" (querify "p" .File.ContentBaseName) | safeURL }}" title="点击进入沉浸式360度查看">
+          <a href="{{ printf "/sky-eye-viewer.html?%s" (querify "p" .File.ContentBaseName) | safeURL }}" title="{{ i18n "sky_eye_view_prompt" | default "点击进入沉浸式360度查看" }}">
             <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}" loading="lazy" class="no-zoom">
             <div class="sky-eye-thumbnail-prompt">
               <div class="prompt-icon">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle></svg>
               </div>
-              <span>点击进入沉浸式360度查看</span>
+              <span>{{ i18n "sky_eye_view_prompt" | default "点击进入沉浸式360度查看" }}</span>
             </div>
           </a>
         </div>
@@ -41,9 +41,9 @@
         <div class="sky-eye-info-item sky-eye-date">
           <h3>
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-            拍摄时间
+            {{ i18n "sky_eye_shot_time" | default "拍摄时间" }}
           </h3>
-          <p>{{ .Date.Format "2006年01月02日 15:04:05" }}</p>
+          <p>{{ if eq .Lang "zh-cn" }}{{ .Date.Format "2006年01月02日 15:04:05" }}{{ else }}{{ .Date.Format "2006-01-02 15:04:05" }}{{ end }}</p>
         </div>
         {{- end }}
 
@@ -52,13 +52,13 @@
         <div class="sky-eye-info-item sky-eye-location">
           <h3>
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            拍摄地点
+            {{ i18n "sky_eye_shot_location" | default "拍摄地点" }}
           </h3>
           <p>{{ .Params.location }}</p>
           {{- if .Params.coordinates }}
           <a href="https://maps.google.com/?q={{ .Params.coordinates }}" target="_blank" rel="noopener noreferrer" class="sky-eye-map-link">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
-            在 Google Map 查看
+            {{ i18n "sky_eye_open_gmaps" | default "在 Google Map 查看" }}
           </a>
           {{- end }}
         </div>
@@ -79,7 +79,7 @@
             {{- $tagCount = add $tagCount 1 }}
           {{- end }}
         {{- end }}
-        <a href="/tags/{{ $tag | urlize }}/" class="tag-link">
+        <a href="{{ printf "tags/%s/" ($tag | urlize) | relLangURL }}" class="tag-link">
           <span class="tag-name">{{ $tag }}</span>
           <span class="tag-count">{{ $tagCount }}</span>
         </a>
@@ -112,7 +112,7 @@
 
   {{- if gt (len $references) 0 }}
   <div class="post-references">
-    <h2>相关文章 <span class="reference-count">{{ len $references }}</span></h2>
+    <h2>{{ i18n "related_posts" | default "相关文章" }} <span class="reference-count">{{ len $references }}</span></h2>
     <div class="post-references-list">
       {{- range sort $references "Date" "desc" }}
       <article class="post-entry">

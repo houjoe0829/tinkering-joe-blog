@@ -42,7 +42,7 @@
 {{- end }}
 
 {{- if .IsHome }}
-<blockquote class="home-intro">Hi，我是 Joe，一个不知名的产品经理，暂居武汉。主业与兴趣都是设计各类 ToC / ToB 的生产力工具，灵活就业中，以远程办公为主，长期深耕 AI 生产力工具方向，也做自己的 App。这里是我专门码字的地方。<a href="{{ "about/" | relLangURL }}" class="home-intro-link">了解更多 →</a></blockquote>
+<blockquote class="home-intro">{{ i18n "home_intro" }}<a href="{{ "about/" | relLangURL }}" class="home-intro-link">{{ i18n "learn_more" }}</a></blockquote>
 {{- end }}
 
 <div class="posts">
@@ -142,7 +142,7 @@
 {{- if gt $paginator.TotalPages 1 }}
 <footer class="page-footer" id="load-more-container">
   <button id="load-more" class="next" data-total-posts="{{ len $pages }}" data-total-thoughts="{{ len (where .Site.RegularPages "Section" "thoughts") }}">
-    查看更多
+    {{ i18n "load_more" | default "查看更多" }}
   </button>
 </footer>
 {{- end }}

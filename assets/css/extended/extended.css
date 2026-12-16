@@ -549,6 +549,9 @@
     align-items: center;
     height: 100%;
     padding: 0 0.5rem;
+    background: none;
+    border: none;
+    font: inherit;
     color: var(--secondary);
     font-size: 16px;
     cursor: pointer;
@@ -653,8 +656,33 @@
         overflow-x: hidden;
     }
 
+    .nav {
+        flex-wrap: nowrap;
+        align-items: center;
+    }
+
+    .logo {
+        min-width: 0;
+        margin-inline-end: 8px;
+    }
+
+    .logo a {
+        font-size: 20px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
     .nav #menu {
-        gap: 0.5rem;
+        gap: 0.15rem;
+        margin-inline-start: 0;
+        margin-inline-end: 6px;
+        flex-shrink: 0;
+    }
+
+    .nav #menu li a,
+    .nav #menu .menu-trigger {
+        padding: 0 0.35rem;
     }
 
     /* 默认隐藏所有主菜单项 */
@@ -665,7 +693,6 @@
     /* More 菜单样式 */
     .nav #menu .more-menu {
         display: block;
-        margin-left: auto;
     }
 
     .nav #menu .more-menu .menu-trigger {
@@ -869,18 +896,34 @@
     margin: 2rem 0;
 }
 
-/* Desktop Language Switcher & More Menu */
+/* Desktop & Mobile Language Switcher & More Menu */
 .nav #menu .lang-menu,
 .nav #menu .more-menu {
     position: relative;
 }
 
+/* Override PaperMod's #menu .active bottom border on dropdown containers */
+.nav #menu .lang-menu.active,
+.nav #menu .more-menu.active {
+    font-weight: normal;
+    border-bottom: none;
+}
+
+.nav #menu .lang-trigger {
+    color: var(--content);
+}
+
 .nav #menu .lang-icon,
 .nav #menu .more-icon {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 4px;
+    gap: 5px;
     cursor: pointer;
+}
+
+.nav #menu .lang-current-label {
+    font-size: 14px;
+    line-height: 1;
 }
 
 .nav #menu .dropdown-arrow {
@@ -899,12 +942,26 @@
     position: absolute;
     top: 100%;
     right: 0;
-    background: var(--entry);
+    left: auto;
+    transform: none;
+    background: var(--theme);
     border: 1px solid var(--border);
     border-radius: 8px;
     padding: 6px 0;
     min-width: 160px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     z-index: 100;
+}
+
+.nav #menu .lang-menu .sub-menu.lang-sub-menu {
+    min-width: 148px;
+    width: max-content;
+}
+
+body.dark .nav #menu .lang-menu .sub-menu,
+body.dark .nav #menu .more-menu .sub-menu {
+    background: var(--entry);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
 }
 
 .nav #menu .lang-menu.active .sub-menu,
@@ -926,9 +983,42 @@
     gap: 8px;
     padding: 6px 12px;
     color: var(--primary);
+    font-size: 14px;
+    line-height: 1.5;
     text-decoration: none;
     transition: background 0.2s;
     white-space: nowrap;
+}
+
+.nav #menu .lang-menu .sub-menu a.lang-option {
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.nav #menu .lang-menu .sub-menu a.lang-option.is-active {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.nav #menu .lang-menu .sub-menu a.lang-option.is-fallback {
+    color: var(--secondary);
+}
+
+.nav #menu .lang-menu .sub-menu .lang-check-icon {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    color: var(--primary);
+}
+
+.nav #menu .lang-menu .sub-menu .lang-fallback-badge {
+    font-size: 11px;
+    line-height: 1;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: var(--code-bg);
+    color: var(--secondary);
+    opacity: 0.85;
 }
 
 .nav #menu .more-menu .sub-menu a svg {
@@ -945,45 +1035,37 @@
 
 .nav #menu .lang-menu .sub-menu a:hover,
 .nav #menu .more-menu .sub-menu a:hover {
-    background: var(--theme);
+    background: var(--code-bg);
 }
 
-/* Language switcher item (inside More menu) */
-.nav #menu .more-menu .sub-menu li.lang-switcher-item {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding: 6px 12px;
-    border-top: 1px solid var(--border);
-    margin-top: 6px;
-    white-space: nowrap;
-    font-size: 14px;
-    line-height: 1.6;
+@media screen and (max-width: 768px) {
+    .nav #menu .lang-menu .sub-menu.lang-sub-menu {
+        top: calc(100% + 0.5rem);
+        right: 0;
+        left: auto;
+        transform: none;
+    }
+
+    .nav #menu .lang-menu .sub-menu a.lang-option {
+        padding: 10px 14px;
+        font-size: 15px;
+    }
 }
 
-.lang-switcher-item svg {
-    width: 16px;
-    height: 16px;
-    flex-shrink: 0;
-}
+@media screen and (max-width: 480px) {
+    .logo a {
+        font-size: 18px;
+    }
 
-.lang-switcher-item a {
-    padding: 0 !important;
-    background: none !important;
-    color: var(--primary);
-    text-decoration: none;
-}
+    .logo a .site-favicon {
+        width: 16px;
+        height: 16px;
+        margin-left: 6px;
+    }
 
-.lang-switcher-item a:hover {
-    text-decoration: underline;
-}
-
-.lang-switcher-item a.lang-active {
-    color: var(--content);
-    font-weight: 600;
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 3px;
+    .nav #menu .lang-current-label {
+        display: none;
+    }
 }
 
 /* Responsive visibility classes */

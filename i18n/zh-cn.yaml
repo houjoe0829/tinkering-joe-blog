@@ -1,8 +1,26 @@
 - id: toc
   translation: "目录"
 
+- id: home
+  translation: "首页"
+
+- id: search
+  translation: "搜索"
+
+- id: random_post
+  translation: "随机读一篇"
+
+- id: content_heading
+  translation: "内容"
+
+- id: subscribe_and_contact
+  translation: "订阅与联系"
+
 - id: thoughts
   translation: "随思录"
+
+- id: thoughts_desc
+  translation: "记录那些没用的念想。"
 
 - id: posts
   translation: "博文"
@@ -21,3 +39,88 @@
 
 - id: english
   translation: "English"
+
+- id: japanese
+  translation: "日本語"
+
+- id: switch_language
+  translation: "切换语言"
+
+- id: lang_fallback_home
+  translation: "首页"
+
+- id: home_intro
+  translation: "Hi，我是 Joe，一个不知名的产品经理，暂居武汉。主业与兴趣都是设计各类 ToC / ToB 的生产力工具，灵活就业中，以远程办公为主，长期深耕 AI 生产力工具方向，也做自己的 App。这里是我专门码字的地方。"
+
+- id: learn_more
+  translation: "了解更多 →"
+
+- id: load_more
+  translation: "查看更多"
+
+- id: prev_post
+  translation: "← 上一个"
+
+- id: next_post
+  translation: "下一个 →"
+
+- id: prev_next_nav
+  translation: "前后导航"
+
+- id: backlinks
+  translation: "反向引用"
+
+- id: related_posts
+  translation: "相关文章"
+
+- id: subscribe
+  translation: "订阅"
+
+- id: support_author
+  translation: "支持作者"
+
+- id: subscribe_and_support
+  translation: "订阅与支持"
+
+- id: expand_thought
+  translation: "展开想法 ↓"
+
+- id: enter_detail
+  translation: "进入详情页 →"
+
+- id: rss_read_full
+  translation: "查看全文"
+
+- id: rss_view_panorama
+  translation: "点击可沉浸式查看全景图片"
+
+- id: rss_recent_content
+  translation: "最新内容"
+
+- id: sky_eye_view_prompt
+  translation: "点击进入沉浸式360度查看"
+
+- id: sky_eye_shot_time
+  translation: "拍摄时间"
+
+- id: sky_eye_shot_location
+  translation: "拍摄地点"
+
+- id: sky_eye_open_gmaps
+  translation: "在 Google Map 查看"
+
+- id: read_time
+  translation:
+    one: "1 分钟"
+    other: "{{ .Count }} 分钟"
+
+- id: words
+  translation:
+    one: "1 字"
+    other: "{{ .Count }} 字"
+
+- id: code_copy
+  translation: "复制"
+
+- id: code_copied
+  translation: "已复制！"

@@ -1,0 +1,508 @@
+/* ========================================
+   关于页面共享样式（Bento 卡片、个人标签、工具表）
+   ======================================== */
+
+:root {
+  --card-background: #fff;
+  --border-color: #eaeaea;
+  --text-color: #333;
+  --shadow-color: rgba(0, 0, 0, 0.04);
+  --shadow-hover-color: rgba(0, 0, 0, 0.08);
+  --primary-color: #0066cc;
+  --software-gradient: linear-gradient(135deg, rgba(224, 247, 250, 0.4), rgba(187, 222, 251, 0.4));
+  --hardware-gradient: linear-gradient(135deg, rgba(243, 229, 245, 0.4), rgba(225, 190, 231, 0.4));
+  --audio-gradient: linear-gradient(135deg, rgba(255, 248, 225, 0.4), rgba(255, 236, 179, 0.4));
+  --ai-gradient: linear-gradient(135deg, rgba(232, 245, 233, 0.4), rgba(200, 230, 201, 0.4));
+  --software-dark-gradient: linear-gradient(135deg, rgba(13, 75, 99, 0.4), rgba(10, 61, 98, 0.4));
+  --hardware-dark-gradient: linear-gradient(135deg, rgba(74, 35, 90, 0.4), rgba(81, 46, 95, 0.4));
+  --audio-dark-gradient: linear-gradient(135deg, rgba(93, 64, 55, 0.4), rgba(109, 76, 65, 0.4));
+  --ai-dark-gradient: linear-gradient(135deg, rgba(27, 94, 32, 0.4), rgba(46, 125, 50, 0.4));
+
+  /* 标签颜色变量 */
+  --tag-blue: #2196f3;
+  --tag-purple: #9c27b0;
+  --tag-green: #4caf50;
+  --tag-orange: #ff9800;
+  --tag-red: #f44336;
+
+  /* 暗色模式标签颜色 */
+  --tag-blue-dark: #1976d2;
+  --tag-purple-dark: #7b1fa2;
+  --tag-green-dark: #388e3c;
+  --tag-orange-dark: #f57c00;
+  --tag-red-dark: #d32f2f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --card-background: #1f1f1f;
+    --border-color: #333;
+    --text-color: #e0e0e0;
+    --shadow-color: rgba(0, 0, 0, 0.2);
+    --shadow-hover-color: rgba(0, 0, 0, 0.3);
+    --primary-color: #5c9eff;
+  }
+}
+
+body.dark {
+  --card-background: #1f1f1f;
+  --border-color: #333;
+  --text-color: #e0e0e0;
+  --shadow-color: rgba(0, 0, 0, 0.2);
+  --shadow-hover-color: rgba(0, 0, 0, 0.3);
+  --primary-color: #5c9eff;
+}
+
+/* Bento 网格与卡片 */
+.bento-container,
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin: 30px 0;
+}
+
+.post-content .bento-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: visible;
+  box-shadow: 0 4px 20px var(--shadow-color);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  text-decoration: none;
+  color: #333;
+  background: var(--card-background);
+  border: none;
+  box-sizing: border-box;
+  padding-bottom: 1px;
+}
+
+.post-content .bento-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 16px;
+  z-index: 0;
+}
+
+.post-content .bento-card.software::before {
+  background: var(--software-gradient);
+}
+
+.post-content .bento-card.hardware::before {
+  background: var(--hardware-gradient);
+}
+
+.post-content .bento-card.audio-project::before {
+  background: var(--audio-gradient);
+}
+
+.post-content .bento-card.ai-project::before {
+  background: var(--ai-gradient);
+}
+
+.post-content .bento-card:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: 0 8px 20px var(--shadow-hover-color);
+}
+
+.post-content .bento-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  background: transparent;
+  z-index: -1;
+}
+
+.bento-card .card-content {
+  padding: 16px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+  text-align: left;
+}
+
+.bento-card .card-icon {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.bento-card .card-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.bento-card .card-header .card-icon {
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+/* 压过 custom.css 的 .main .post-content h3（margin 左右 auto 在 flex 中会挤走图标） */
+.main .post-content .bento-card .card-content h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.main .post-content .projects-container .card-header h3 {
+  margin: 0;
+  flex: 0 0 auto;
+  width: auto;
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.projects-container .card-arrow {
+  flex: 0 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.projects-container .bento-card:hover .card-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.projects-container .card-header .card-icon svg,
+.projects-container .card-header .card-icon img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.bento-card .card-icon svg,
+.bento-card .card-icon img {
+  width: 1.8rem;
+  height: 1.8rem;
+  display: block;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.bento-card .card-content p {
+  margin-bottom: 12px;
+  line-height: 1.4;
+  font-size: 0.95rem;
+  flex-grow: 1;
+}
+
+.bento-card .read-more {
+  display: inline-block;
+  font-weight: 500;
+  margin-top: auto;
+  padding: 6px 0;
+  position: relative;
+}
+
+.bento-card .read-more:after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: currentColor;
+  transition: width 0.3s ease;
+}
+
+.bento-card:hover .read-more:after {
+  width: 100%;
+}
+
+/* 工具包卡片微调 */
+.post-content .toolkit-cards .toolkit-card::before {
+  opacity: 0.25 !important;
+}
+
+.post-content .toolkit-cards .toolkit-card {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03) !important;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  max-height: 220px;
+}
+
+.post-content .toolkit-cards .toolkit-card:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
+}
+
+.toolkit-cards .card-content {
+  padding: 12px !important;
+}
+
+.toolkit-cards .card-icon {
+  font-size: 1.5rem !important;
+  margin-bottom: 8px !important;
+}
+
+.main .post-content .toolkit-cards .card-content h3 {
+  font-size: 1.1rem !important;
+  margin-bottom: 6px !important;
+}
+
+.toolkit-cards .card-content p {
+  font-size: 0.9rem !important;
+  line-height: 1.3 !important;
+  margin-bottom: 8px !important;
+}
+
+/* 个人标签 */
+.tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.tags-container .tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.tags-container .tag:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.tags-container .tag[data-color="blue"] {
+  background-color: var(--tag-blue);
+}
+
+.tags-container .tag[data-color="purple"] {
+  background-color: var(--tag-purple);
+}
+
+.tags-container .tag[data-color="green"] {
+  background-color: var(--tag-green);
+}
+
+.tags-container .tag[data-color="orange"] {
+  background-color: var(--tag-orange);
+}
+
+.tags-container .tag[data-color="red"] {
+  background-color: var(--tag-red);
+}
+
+.tags-container .tag-icon {
+  margin-right: 6px;
+  font-style: normal;
+}
+
+/* 联系与工具表格 */
+.toolkit-table {
+  width: fit-content;
+  max-width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #e1e5e9;
+  margin: 20px 0;
+  box-sizing: border-box;
+}
+
+.toolkit-table th {
+  padding: 12px;
+  border: 1px solid #e1e5e9;
+  background-color: #f1f3f4;
+  font-weight: bold;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.toolkit-table td {
+  padding: 10px;
+  border: 1px solid #e1e5e9;
+  vertical-align: top;
+  box-sizing: border-box;
+}
+
+.toolkit-table td:first-child {
+  background-color: #f8f9fa;
+  font-weight: 500;
+}
+
+.toolkit-table tr:hover {
+  background-color: #f5f5f5;
+}
+
+.toolkit-table tr:hover td:first-child {
+  background-color: #e8f0fe;
+}
+
+/* 暗色模式（同时适配系统偏好与 body.dark） */
+@media (prefers-color-scheme: dark) {
+  .post-content .bento-card {
+    color: #fff;
+  }
+
+  .post-content .bento-card.software::before {
+    background: var(--software-dark-gradient);
+  }
+
+  .post-content .bento-card.hardware::before {
+    background: var(--hardware-dark-gradient);
+  }
+
+  .post-content .bento-card.audio-project::before {
+    background: var(--audio-dark-gradient);
+  }
+
+  .post-content .bento-card.ai-project::before {
+    background: var(--ai-dark-gradient);
+  }
+
+  .post-content .toolkit-cards .toolkit-card {
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .tags-container .tag[data-color="blue"] {
+    background-color: var(--tag-blue-dark);
+  }
+
+  .tags-container .tag[data-color="purple"] {
+    background-color: var(--tag-purple-dark);
+  }
+
+  .tags-container .tag[data-color="green"] {
+    background-color: var(--tag-green-dark);
+  }
+
+  .tags-container .tag[data-color="orange"] {
+    background-color: var(--tag-orange-dark);
+  }
+
+  .tags-container .tag[data-color="red"] {
+    background-color: var(--tag-red-dark);
+  }
+
+  .toolkit-table {
+    border-color: #333;
+  }
+
+  .toolkit-table th {
+    background-color: #2c2c2c;
+    border-color: #333;
+  }
+
+  .toolkit-table td {
+    border-color: #333;
+  }
+
+  .toolkit-table td:first-child {
+    background-color: #252525;
+  }
+
+  .toolkit-table tr:hover {
+    background-color: #2a2a2a;
+  }
+
+  .toolkit-table tr:hover td:first-child {
+    background-color: #1c3a5e;
+  }
+}
+
+body.dark .post-content .bento-card {
+  color: #fff;
+}
+
+body.dark .post-content .bento-card.software::before {
+  background: var(--software-dark-gradient);
+}
+
+body.dark .post-content .bento-card.hardware::before {
+  background: var(--hardware-dark-gradient);
+}
+
+body.dark .post-content .bento-card.audio-project::before {
+  background: var(--audio-dark-gradient);
+}
+
+body.dark .post-content .bento-card.ai-project::before {
+  background: var(--ai-dark-gradient);
+}
+
+body.dark .post-content .toolkit-cards .toolkit-card {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+body.dark .tags-container .tag[data-color="blue"] {
+  background-color: var(--tag-blue-dark);
+}
+
+body.dark .tags-container .tag[data-color="purple"] {
+  background-color: var(--tag-purple-dark);
+}
+
+body.dark .tags-container .tag[data-color="green"] {
+  background-color: var(--tag-green-dark);
+}
+
+body.dark .tags-container .tag[data-color="orange"] {
+  background-color: var(--tag-orange-dark);
+}
+
+body.dark .tags-container .tag[data-color="red"] {
+  background-color: var(--tag-red-dark);
+}
+
+body.dark .toolkit-table {
+  border-color: #333;
+}
+
+body.dark .toolkit-table th {
+  background-color: #2c2c2c;
+  border-color: #333;
+}
+
+body.dark .toolkit-table td {
+  border-color: #333;
+}
+
+body.dark .toolkit-table td:first-child {
+  background-color: #252525;
+}
+
+body.dark .toolkit-table tr:hover {
+  background-color: #2a2a2a;
+}
+
+body.dark .toolkit-table tr:hover td:first-child {
+  background-color: #1c3a5e;
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+  .bento-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .tags-container {
+    gap: 8px;
+  }
+
+  .tags-container .tag {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+}
