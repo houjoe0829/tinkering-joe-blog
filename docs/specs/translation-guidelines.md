@@ -8,7 +8,7 @@
 ### 1.2 双语整体基调
 - 英文：定位为轻松的个人专栏与博客随笔（接近 Substack 个人专栏感），自然使用缩写（`I'm`、`didn't`、`can't`）、短句和口语插入语（`honestly`、`the thing is`、`well`），避免公文体或学术腔；禁止滥用长破折号（em-dash `—`），优先用逗号、冒号或短句切分，减少英文 AI 味。
 - 日文：按内容类型区分文体。
-  - 正式博文（`posts`）：使用温和克制的「です・ます体」，接近个人 note 专栏风格，用选词保留温度和判断，不写得过于生硬。
+  - 正式博文（`posts`）与天空之眼（`sky-eye`）：使用温和克制的「です・ます体」，接近个人 note 专栏风格，用选词保留温度和判断，不写得过于生硬。
   - 随思录（`thoughts`）：使用更口语、更贴近自言自语的常体（「だ・である」或自然口语收尾），保住吐槽、碎碎念和即时感受的劲头。
 ### 1.3 技术术语处理
 技术与互联网词汇优先使用目标语境下的通行说法，不生硬直译：
@@ -48,10 +48,12 @@
 中文主站、英文站与日文站保持相同的 slug 与相对路径，图片共用 `static/images/`：
 - 英文博文：`content-en/posts/<slug>.md`
 - 英文随想：`content-en/thoughts/<slug>.md`
+- 英文天空之眼：`content-en/sky-eye/<slug>.md`
 - 日文博文：`content-ja/posts/<slug>.md`
 - 日文随想：`content-ja/thoughts/<slug>.md`
+- 日文天空之眼：`content-ja/sky-eye/<slug>.md`
 ### 3.2 Front Matter 约定
-保持与中文版相同的 `author`、`date`、`draft` 字段，仅翻译 `title`、`description` 和 `tags`（Thought 的 `title` 保持 `""`）：
+保持与中文版相同的 `author`、`date`、`draft` 字段，仅翻译 `title`、`description` 和 `tags`（Thought 的 `title` 保持 `""`）；对于 `sky-eye`，同时原样保留 `thumbnail`、`panorama_image`、`coordinates` 并翻译 `location`（YAML 双引号内嵌引号用 `\"` 转义，多段换行保留 `\n\n`，原文无 `tags` 时不擅自新增）：
 
 ```yaml
 ---
