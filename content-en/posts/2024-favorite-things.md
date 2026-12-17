@@ -109,7 +109,7 @@ Maybe it's the jump in image quality on the iPhone 16 Pro, or maybe it's the new
 
 ### 6️⃣ Ola Friend earbuds: an AI assistant on standby
 
-I already wrote a whole recommendation post dedicated to the Ola Friend earbuds. After using them for over half a month, my take hasn't changed a bit. You can check it out here: [A New Companion for Road Trips and Cycling: AI Earbuds](/posts/ola-friend-ai-earphone/).
+I already wrote a whole recommendation post dedicated to the Ola Friend earbuds. After using them for over half a month, my take hasn't changed a bit. You can check it out here: [A New Companion for Road Trips and Cycling: AI Earbuds](/en/posts/ola-friend-ai-earphone/).
 
 ### 7️⃣ Honorable mentions
 
@@ -123,21 +123,21 @@ Honestly, it felt like 2024 had fewer standout shows than previous years. Even m
 - *The Pig, the Snake and the Pigeon*: The biggest breakout hit of the year, probably needs no introduction.
 - *Parasyte: The Grey*: As a fan of the *Parasyte* series, I went in expecting a lazy remake and was blown away by how strong the Korean adaptation turned out to be.
 - *Fallout* Season 1: Even as someone who's never played the games, this show immediately landed *Fallout* on my gaming wishlist. Its dark humor and wasteland vibe are completely one of a kind.
-- [*The Day of the Jackal*](/posts/masters-of-the-air-tv-series-review) Season 1: A wildly satisfying thriller with sleek, high-end assassin craft that has you holding your breath alongside the lead. If he can pull the trigger, he pulls the trigger, zero unnecessary chatter.
+- [*The Day of the Jackal*](/en/posts/masters-of-the-air-tv-series-review) Season 1: A wildly satisfying thriller with sleek, high-end assassin craft that has you holding your breath alongside the lead. If he can pull the trigger, he pulls the trigger, zero unnecessary chatter.
 
 ## Games of the year
 
 I didn't get to play all that many games this year. Since I sold my PS5, I also missed out on *Astro Bot*, this year's Game of the Year.
 
-- *Black Myth: Wukong*: Needs no introduction. An adventure that left me wanting more, and I'm genuinely excited for the DLC. [Black Myth: Wukong: A Journey to the West I Loved and Cursed](/posts/black-myth-wukong-review/)
+- *Black Myth: Wukong*: Needs no introduction. An adventure that left me wanting more, and I'm genuinely excited for the DLC. [Black Myth: Wukong: A Journey to the West I Loved and Cursed](/en/posts/black-myth-wukong-review/)
 - *No Man's Sky*: Just wrapped up this 100-plus-hour space adventure. Every time a fleet of starships cruised across the sky of some alien planet, it hit me hard: this is literally my childhood daydream come true. The early game has a bit of a learning curve and the late game gets a little repetitive, yet hopping back in every now and then just to fly my ship around still feels great. I'll write a separate post later to properly document the experience.
-- *Cyberpunk 2077*: Started playing this one recently and have already sunk over 25 hours into it. At first I worried the first-person perspective would throw me off, but once I adjusted, a vivid, living Night City slowly unfolded in front of me. Every side quest is packed with carefully crafted detail, and even the constant swearing ends up being part of its charm. It brings back the rich storytelling I loved in *The Witcher 3*. Classic CD Projekt Red. [Full Playthrough Notes](/posts/cyberpunk-2077-hundred-hours-dream/)
+- *Cyberpunk 2077*: Started playing this one recently and have already sunk over 25 hours into it. At first I worried the first-person perspective would throw me off, but once I adjusted, a vivid, living Night City slowly unfolded in front of me. Every side quest is packed with carefully crafted detail, and even the constant swearing ends up being part of its charm. It brings back the rich storytelling I loved in *The Witcher 3*. Classic CD Projekt Red. [Full Playthrough Notes](/en/posts/cyberpunk-2077-hundred-hours-dream/)
 
 ## Books of the year
 
 I finished over 20 books this year, but only 5 truly stuck with me.
 
-- [*Country Driving*](/posts/country-driving-book-review/): A foreigner's account of China around the year 2000, written with warmth, nuance, and honesty. For the first time, I felt like an outsider could genuinely understand China this deeply, from the Great Wall to villages outside Beijing to Lishui in Zhejiang. It's the kind of book that makes you want to trace the route yourself.
+- [*Country Driving*](/en/posts/country-driving-book-review/): A foreigner's account of China around the year 2000, written with warmth, nuance, and honesty. For the first time, I felt like an outsider could genuinely understand China this deeply, from the Great Wall to villages outside Beijing to Lishui in Zhejiang. It's the kind of book that makes you want to trace the route yourself.
 - *Taibai Jinxing Is a Bit Stressed* (《太白金星有点烦》): Don't mistake this for a simple *Journey to the West* parody. By the time you finish, you realize every single word is really about our own society, office politics, and bureaucracy.
 - *How Apollo Flew to the Moon*: The story of the Apollo moon landing built from zero to one. Just reading about it gets my blood pumping and fills me with awe.
 - *The Wright Brothers*: We usually say the Wright brothers invented the airplane, when their real breakthrough was inventing the flight control system. Even that summary barely scratches the surface of the grit and sacrifice it took to get there.

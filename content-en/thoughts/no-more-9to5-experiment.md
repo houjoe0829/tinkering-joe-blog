@@ -32,4 +32,4 @@ Before AI, I never would've imagined doing any of this. I really have to thank t
 
 That said, I know AI's limits, and I know my own. I don't want to end up just being a solo Vibe Coding indie developer. Working with other people is still my top priority. Tech is just a means to an end; the real goal is shipping products that everyday people can use right out of the box.
 
-As for what's next, the plan stays the same: keep exploring more product opportunities, hold off on full-time jobs for now, and look for like-minded teams or individuals. If you're interested, or just want to say hi, feel free to reach out through my [About](/about/) page.
+As for what's next, the plan stays the same: keep exploring more product opportunities, hold off on full-time jobs for now, and look for like-minded teams or individuals. If you're interested, or just want to say hi, feel free to reach out through my [About](/en/about/) page.

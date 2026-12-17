@@ -8,4 +8,4 @@ draft: false
 
 I just added a new section to my blog called "Thoughts."
 
-All sorts of interesting ideas have always popped into my head. They aren't long enough for a full post, nor are they particularly structured, yet they're complete enough on their own to be worth writing down. As I mentioned in [Why Start Blogging?](/posts/why-start-blogging/): "Writing is refined thinking," using output to push an idea into a complete thought.
+All sorts of interesting ideas have always popped into my head. They aren't long enough for a full post, nor are they particularly structured, yet they're complete enough on their own to be worth writing down. As I mentioned in [Why Start Blogging?](/en/posts/why-start-blogging/): "Writing is refined thinking," using output to push an idea into a complete thought.

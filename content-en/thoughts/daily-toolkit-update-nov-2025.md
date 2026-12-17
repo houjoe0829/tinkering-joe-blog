@@ -7,7 +7,7 @@ draft: false
 title: ""
 ---
 
-Updated my [daily toolkit](/posts/current-software-hardware-toolkit) today.
+Updated my [daily toolkit](/en/posts/current-software-hardware-toolkit) today.
 
 After trying out a whole round of AI browsers, including OpenAI's new ChatGPT Atlas, Dia is still the most polished in the details. It has a few harmless quirks here and there, sure, but it genuinely feels great to use. I'm especially fond of the recently added Hide Tabs feature: flip it on, and you can browse the web completely immersed.
 

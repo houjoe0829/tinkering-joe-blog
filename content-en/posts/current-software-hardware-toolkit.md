@@ -94,7 +94,7 @@ author: "Joe"
 <tbody>
 <tr>
 <td><strong><a href="https://houjoe.me">houjoe.me</a></strong></td>
-<td>My personal blog outside WeChat, with RSS and a Telegram channel. If you're wondering why bother having a personal site, see my earlier post <a href="/posts/why-start-blogging/">Why Start Blogging?</a>.</td>
+<td>My personal blog outside WeChat, with RSS and a Telegram channel. If you're wondering why bother having a personal site, see my earlier post <a href="/en/posts/why-start-blogging/">Why Start Blogging?</a>.</td>
 </tr>
 <tr>
 <td><strong><a href="/wechat">WeChat Official Account</a></strong></td>
@@ -105,7 +105,7 @@ author: "Joe"
 <td>A highly customizable personal note-taking app that serves as the shared context and workbench for all my AI agents. Notes can be published straight to the web (hosted on my NAS) or to Feishu (Lark) Docs.</td>
 </tr>
 <tr>
-<td><strong><a href="/posts/spark-memo-obsidian-diary-plugin/">Spark Memo</a></strong></td>
+<td><strong><a href="/en/posts/spark-memo-obsidian-diary-plugin/">Spark Memo</a></strong></td>
 <td>An Obsidian diary plugin I built myself. It takes the pressure off daily journaling and makes my entries much easier for AI agents to read and write.</td>
 </tr>
 </tbody>
@@ -282,7 +282,7 @@ author: "Joe"
 </tr>
 <tr>
 <td><strong><a href="https://www.doubao.com/chat/">Doubao</a></strong></td>
-<td>Great for quick "what is this?" questions, and I can wake it up instantly from my earbuds. See <a href="/posts/ola-friend-ai-earphone/">A New Companion for Road Trips and Cycling: AI Earbuds</a>.</td>
+<td>Great for quick "what is this?" questions, and I can wake it up instantly from my earbuds. See <a href="/en/posts/ola-friend-ai-earphone/">A New Companion for Road Trips and Cycling: AI Earbuds</a>.</td>
 </tr>
 <tr>
 <td><strong>Typeless</strong></td>
@@ -307,7 +307,7 @@ author: "Joe"
 <tbody>
 <tr>
 <td><strong>ZSpace Cinema</strong></td>
-<td>Thanks to ZSpace NAS's built-in remote access, I can stream directly from my home server anywhere. See my earlier post <a href="/posts/nas-private-cloud-guide/">NAS Private Cloud: A Must-Have for Watching Movies in China</a>.</td>
+<td>Thanks to ZSpace NAS's built-in remote access, I can stream directly from my home server anywhere. See my earlier post <a href="/en/posts/nas-private-cloud-guide/">NAS Private Cloud: A Must-Have for Watching Movies in China</a>.</td>
 </tr>
 </tbody>
 </table>
@@ -384,7 +384,7 @@ author: "Joe"
 <tbody>
 <tr>
 <td><strong>Quantumult X</strong></td>
-<td>See <a href="/posts/quantumult-x-guide/">The Minimalist Proxy Setup: Quantumult X</a>. My backup is Shadowrocket; see <a href="/posts/shadowrocket-guide/">The Best-Value Proxy Setup: Shadowrocket</a>.</td>
+<td>See <a href="/en/posts/quantumult-x-guide/">The Minimalist Proxy Setup: Quantumult X</a>. My backup is Shadowrocket; see <a href="/en/posts/shadowrocket-guide/">The Best-Value Proxy Setup: Shadowrocket</a>.</td>
 </tr>
 </tbody>
 </table>

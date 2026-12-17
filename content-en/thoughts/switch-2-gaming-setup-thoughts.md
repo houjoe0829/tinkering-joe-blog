@@ -7,7 +7,7 @@ draft: false
 
 The Switch 2 is coming out.
 
-I probably won't even think about upgrading my Switch for the next six months, unless Nintendo drops a new *Zelda*. I dug up [the post about my Steam Deck + PC setup](/posts/steam-deck-pc-gaming-setup/) from last year, which I originally put together for *Black Myth: Wukong*, and migrated it over here. Almost a year later, my take hasn't changed at all.
+I probably won't even think about upgrading my Switch for the next six months, unless Nintendo drops a new *Zelda*. I dug up [the post about my Steam Deck + PC setup](/en/posts/steam-deck-pc-gaming-setup/) from last year, which I originally put together for *Black Myth: Wukong*, and migrated it over here. Almost a year later, my take hasn't changed at all.
 
 - A Steam Deck + desktop PC is currently the most distraction-free gaming setup
 - With Steam Cloud, saves sync seamlessly across devices so I can pick up right where I left off, whether I'm at home or on the road

@@ -19,7 +19,7 @@ I also wrote an earlier edition back in 2019: [2019 Tech Picks: Software and Har
 
 ![Notion interface screenshot](/images/posts/2021-software-hardware-review/notion-screenshot.webp)
 
-At the start of last year, I was still deep into Craft (I wrote about it earlier in [Craft: A Niche and Unique Note-Taking App](/posts/craft-notes-app-review)). Even though I still think Craft is great, Notion still fits me best overall. If you're curious about how I actually use it, you can check out a recent piece I wrote: [What I Use Notion For (and What I Don't)](https://www.notion.so/Notion-792944f70f1641cebb1a924725b56486?pvs=21)
+At the start of last year, I was still deep into Craft (I wrote about it earlier in [Craft: A Niche and Unique Note-Taking App](/en/posts/craft-notes-app-review)). Even though I still think Craft is great, Notion still fits me best overall. If you're curious about how I actually use it, you can check out a recent piece I wrote: [What I Use Notion For (and What I Don't)](https://www.notion.so/Notion-792944f70f1641cebb1a924725b56486?pvs=21)
 
 As I got more comfortable with Notion, I ended up building my own "digital garden" inside it. My work wiki, reading notes, product case library, personal life wiki, blog, gaming log, software tinkering notes, and pointless little research projects all live there now.
 
@@ -112,9 +112,9 @@ I also put the monitor on a swinging monitor arm so it can move up, down, and sw
 
 I've already written plenty about this one, so I won't repeat myself, though it definitely deserves a spot on the list.
 
-[Thoughts on My New VR Headset: Oculus Quest 2](/posts/oculus-quest2-vr-review)
+[Thoughts on My New VR Headset: Oculus Quest 2](/en/posts/oculus-quest2-vr-review)
 
-[Notes from Trying Out Horizon Workrooms in VR](/posts/vr-workroom-experience)
+[Notes from Trying Out Horizon Workrooms in VR](/en/posts/vr-workroom-experience)
 
 ### Xbox: XGP and a supercharged TV box
 

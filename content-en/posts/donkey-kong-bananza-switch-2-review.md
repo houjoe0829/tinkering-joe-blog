@@ -11,7 +11,7 @@ title: "Wrapping Up Donkey Kong Bananza: My Switch 2 Debut"
 
 It's honestly hard to say whether I bought a Switch 2 because I wanted to play *Donkey Kong Bananza*, or bought *Donkey Kong Bananza* because I wanted an excuse to upgrade my Switch. Probably more of the latter.
 
-# The Game First, Then the Console
+## The game first, then the console
 
 I started playing on August 9 and officially wrapped it up yesterday, clocking in over 30 hours in total. Looking back, *Donkey Kong Bananza* is genuinely a good game. It's super cathartic. You just smash everything in sight, especially once you unlock your abilities. I basically turned into a wrecking machine, tearing through floors, walls, everything. It's the ideal palate cleanser if you've just come off a serious Soulslike and want to kick back and break stuff in your spare time.
 
@@ -29,11 +29,11 @@ Another thing worth complaining about: the camera swings wildly, sometimes even 
 
 In the end, I still strongly recommend playing it. Have a fun 30 hours, and then sell the cartridge when you're done. Don't buy the digital version...
 
-# Thoughts on the Switch 2
+## Thoughts on the Switch 2
 
 ![image.png](/images/posts/donkey-kong-bananza-switch-2-review/image%202.webp)
 
-My main setup is a Steam Deck plus a PC, which I've mentioned [before](/posts/steam-deck-pc-gaming-setup). Still, the Switch is a household staple for us, great for family games and Nintendo's steady stream of first-party titles. Plus, my wife loves wandering around Hyrule hunting for Koroks whenever she has free time, so upgrading to the Switch 2 was pretty much inevitable.
+My main setup is a Steam Deck plus a PC, which I've mentioned [before](/en/posts/steam-deck-pc-gaming-setup). Still, the Switch is a household staple for us, great for family games and Nintendo's steady stream of first-party titles. Plus, my wife loves wandering around Hyrule hunting for Koroks whenever she has free time, so upgrading to the Switch 2 was pretty much inevitable.
 
 The real trigger was finally getting a launch-window flagship that wasn't a racing game. Upgrading without one would've felt way too awkward. The day after it arrived, we quickly listed our original Switch on Xianyu (China's secondhand marketplace) to recoup some of the cost.
 
@@ -47,7 +47,7 @@ The second gripe is the physical chat button, which is way too easy to press by 
 
 I guess I'll just have to slowly get used to it...
 
-# Game Moments (Spoilers Ahead)
+## Game moments (spoilers ahead)
 
 Everything below is 100% spoiler territory. If you're planning to play *Donkey Kong Bananza*, read ahead at your own risk.
 

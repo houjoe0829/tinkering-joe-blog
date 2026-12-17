@@ -27,7 +27,7 @@ All it takes is a parking spot right on the cycling route. If it also happens to
 
 Our first destination checked every single box.
 
-# Northeast Qiandao Lake
+## Northeast Qiandao Lake
 
 The parking spot we picked at Qiandao Lake was practically textbook: right on the cycling route, lakeside views, free parking from 8 p.m. to 8 a.m., and a clean public restroom.
 
@@ -63,7 +63,7 @@ After finishing the ride, we didn't rush straight home. We had Qiandao Lake's si
 
 ![image4.png](/images/posts/camping-and-cycling-adventure/image4.webp)
 
-# Shipu Islands, Xiangshan
+## Shipu Islands, Xiangshan
 
 With a lake loop done, it was time to try somewhere farther: Shipu Town in Xiangshan County, Ningbo.
 

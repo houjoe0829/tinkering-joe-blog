@@ -28,7 +28,7 @@ That said, I didn't spend very long on it, close to ten hours in total, from mid
 
 Before this, I'd never really paid attention to the idea of "remote islands." Roughly speaking, it refers to small islands far from the mainland. In influencer travel essays, places like these (countryside villages, tiny islands, deep mountains) get painted as poetic escapes. In reality, it's mostly mundane daily life: groceries and chores, inconvenient transport, shrinking populations. Japan's remote islands in particular feel like an accelerated zone of its declining birthrate and aging population, far more intense than on the mainland.
 
-The author steps right into daily life on each island. Much like Peter Hessler in [*Country Driving*](/posts/country-driving-book-review/), she brings an outsider's eye paired with serious, investigative travel, which lets her peel back the layers of local life and actually make sense of it.
+The author steps right into daily life on each island. Much like Peter Hessler in [*Country Driving*](/en/posts/country-driving-book-review/), she brings an outsider's eye paired with serious, investigative travel, which lets her peel back the layers of local life and actually make sense of it.
 
 The book mentions plenty of tedious routines and real hardships. Just to get by, many islanders juggle several jobs at once. Yet even in these out-of-the-way places, ordinary people pursue all kinds of different paths: Kawamoto, who raises cattle while running a café on a small island in the Oki Islands; Tamoto, who spent years figuring out how to brew alcohol on the Goto Islands; Satomi, who runs a shop while studying Noh theater on Sado Island...
 

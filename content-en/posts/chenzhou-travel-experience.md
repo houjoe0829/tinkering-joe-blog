@@ -19,7 +19,7 @@ From that short visit, my rough takeaway is simple: Chenzhou definitely has its 
 
 To put it bluntly, very few places manage to be both fun to explore and great to eat in, and Chenzhou has plenty going for it.
 
-# Outside Downtown Chenzhou
+## Outside downtown Chenzhou
 
 As tourists, we aren't exactly the most dedicated. During the National Day rush, after weighing how much patience we actually had, we decisively skipped the area's most famous attraction: Dongjiang Lake. Even so, out beyond the main city in the lesser-known Wayaoping Historic Cultural District (a free riverside heritage quarter), sitting in a quiet coffee shop with a sweeping stretch of spring-green river right in front of us and the occasional boat drifting by, you really could idle away an entire afternoon.
 
@@ -33,7 +33,7 @@ On the drive back, we deliberately took the winding road along the river, weavin
 
 After filming this, I actually started buying into the hype around Dongjiang Lake. I quietly dropped a pin on Amap (China's go-to navigation app). It's probably worth passing through again in the off-season.
 
-# The Food Highlights
+## The food highlights
 
 Turning to another subjective point, Chenzhou's food is genuinely good. That's coming from someone from Hubei, mostly because the flavors hit close to home: numbing, spicy, savory, and aromatic, just like the tiny, no-frills hole-in-the-wall diners I grew up with, the kind of dishes made for going through bowls of rice. That said, because Liu Tong's recommendation had set our expectations way too high, when we went to Fangfang Tucaiguan (a local home-style restaurant he mentioned), it ended up feeling pretty homestyle, nothing mind-blowing, though honestly, that was good enough.
 
@@ -49,9 +49,9 @@ Still, out of all the dishes we tried, there was one I have to complain about: S
 
 Maybe it was just bad luck, or maybe it's a local quirk, but out of all the pork intestine dishes I've eaten across Hunan, Chenzhou's was the one that tripped me up. It was the first time I'd ever run into intestines I literally couldn't chew through. After chewing with all my might, I eventually had to just swallow it whole. It was the one blemish on the whole food trip. I'm hoping someone out there can redeem it for me.
 
-# Who Makes the Best Fish Noodles?
+## Who makes the best fish noodles?
 
-In my earlier [road trip journal driving to Sanya and back](/posts/time-machine-5000km-road-trip-hangzhou-to-sanya), Hengyang fish noodles (rice noodles in rich fish broth) were easily the highlight of the journey. After all, genuinely memorable food is getting harder to come by. When I found out that neighboring Yongzhou and Chenzhou have their own versions of fish noodles too, I got curious about how they compare.
+In my earlier [road trip journal driving to Sanya and back](/en/posts/time-machine-5000km-road-trip-hangzhou-to-sanya), Hengyang fish noodles (rice noodles in rich fish broth) were easily the highlight of the journey. After all, genuinely memorable food is getting harder to come by. When I found out that neighboring Yongzhou and Chenzhou have their own versions of fish noodles too, I got curious about how they compare.
 
 Conclusion first: Hengyang fish noodles are still number one in my book. That pure umami freshness is unmatched...
 
@@ -73,7 +73,7 @@ The other one was the Giant Fish Head Noodles at Fengchu Fish Noodles. The fish 
 
 That said, at this particular shop, I'd actually recommend their Shazhu Fen (literally "pig-slaughter noodles," a savory Hunan rice noodle soup loaded with fresh pork and offal) even more. Having that the day before was the whole reason I decided to come back the next morning to try the fish head noodles.
 
-# A Quick Vent Too
+## A quick vent too
 
 ![Busy downtown street traffic in Chenzhou](/images/posts/chenzhou-travel-experience/image5.webp)
 

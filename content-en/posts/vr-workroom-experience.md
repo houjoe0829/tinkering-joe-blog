@@ -18,15 +18,15 @@ Screenshot of the VR meeting
 
 The guy sitting bolt upright in the middle named Yang is me, hahahahaha, just ignore the name
 
-# First, what is VR Workroom?
+## First, what is VR Workroom?
 
 Its full name is Horizon Workrooms, Facebook's virtual reality meeting room app built for enterprise teams. The main idea is to let people scattered around the world communicate and collaborate as if they're sitting in the same room. Right now, it only supports their own Oculus Quest 2 headset.
 
 [Workrooms | Virtual Reality for Business Meetings](https://www.oculus.com/workrooms/?locale=zh_CN)
 
-# You need more than an Oculus Quest 2, and the initial setup is a hassle
+## You need more than an Oculus Quest 2, and the initial setup is a hassle
 
-Having an Oculus Quest 2 is the bare minimum to join, and honestly, owning one is just step one. If you're curious about the headset itself, I wrote about it in another post: [Talking About My New VR Headset: Oculus Quest 2](/posts/oculus-quest2-vr-review)
+Having an Oculus Quest 2 is the bare minimum to join, and honestly, owning one is just step one. If you're curious about the headset itself, I wrote about it in another post: [Talking About My New VR Headset: Oculus Quest 2](/en/posts/oculus-quest2-vr-review)
 
 The moment you pick up an Oculus device, you'll realize that logging in and activating it requires a Facebook account and a VPN configured outside the headset itself. That's probably the biggest roadblock keeping Oculus from taking off in China.
 
@@ -46,7 +46,7 @@ If you don't have a VR headset, you can still join through regular video chat. F
 
 How a webcam participant actually looks from inside VR
 
-# The Workroom experience is actually pretty good
+## The Workroom experience is actually pretty good
 
 ![High-fiving in Workrooms](/images/posts/vr-workroom-experience/Untitled-4.webp)
 
@@ -66,7 +66,7 @@ I have to admit, seeing a conference table expand infinitely at zero cost really
 
 Image from: [https://zh.freax.be/vr-desktop-mac-brings-macos-oculus-rift](https://zh.freax.be/vr-desktop-mac-brings-macos-oculus-rift)
 
-# Back to harsh reality
+## Back to harsh reality
 
 Would I actually hold meetings in Workrooms? Nope. At the very least, none of the people around me own a VR headset.
 
@@ -82,7 +82,7 @@ One more little complaint: the visual design for when someone disconnects or fre
 
 This person just left the room, though it looks more like they've "left us"
 
-# Looking forward to Horizon Worlds even more
+## Looking forward to Horizon Worlds even more
 
 Compared to Horizon Workrooms, which I tried this time, I'm actually more excited about another product, Horizon Worlds. I still don't have an invite code to sign up, though.
 
@@ -94,6 +94,6 @@ Horizon Worlds lets anyone use templates and assets to build their own "World" i
 
 So how is this different from [Gravity Sketch](https://www.gravitysketch.com)? Gravity Sketch feels more like a pro-level art and design tool. It demands way too much skill, and the things people share aren't very fun to play with either. Beyond poking around once out of initial curiosity, the steep learning curve quickly scared off an artistically challenged VR user like me.
 
-# One last thought
+## One last thought
 
 Honestly, I'm not all that sure whether the metaverse itself will succeed. For VR enthusiasts, though, it's good news. The "Year of VR" hype from a few years back fizzled out pretty fast, and now more companies are jumping back in and pushing it forward again. Even though people (myself included) constantly complain about the technical limitations of current VR hardware, from my own experience, tech is only part of the problem. The biggest bottleneck is still the incomplete ecosystem. Outside of gaming, there are practically zero genuinely useful services. Every tool feels like a toy, and even logging into other accounts is a chore. Gathering dust is really just a matter of time.

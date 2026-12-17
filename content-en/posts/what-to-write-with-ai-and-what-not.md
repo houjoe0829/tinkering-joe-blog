@@ -116,7 +116,7 @@ Just like what you're reading right now, I barely let AI touch my blog writing.
 
 Sure, AI can effortlessly churn out logically tight, polished, "correct" prose. But for expressive writing, being "correct" isn't the point. Honestly, "efficiency" isn't either.
 
-I mentioned an idea earlier in [Why Start a Blog?](/posts/why-start-blogging/): Writing is refined thinking. Putting words down is how implicit thoughts become explicit. Only by grinding them out onto the "page" do you actually untangle what's in your head.
+I mentioned an idea earlier in [Why Start a Blog?](/en/posts/why-start-blogging/): Writing is refined thinking. Putting words down is how implicit thoughts become explicit. Only by grinding them out onto the "page" do you actually untangle what's in your head.
 
 If you skip that painful but necessary process and jump straight to a spotless AI-generated result, you give up the chance to have a real conversation with yourself. On top of that, I don't want the texture of my thinking, my lived experiences, or even my personal biases to be standardized by an algorithm. Being yourself might be the rarest thing left these days. It used to be that you worried about parroting the crowd. Now it's parroting AI.
 

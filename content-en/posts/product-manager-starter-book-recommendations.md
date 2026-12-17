@@ -24,7 +24,7 @@ This is a reading list for getting started as a product manager. It's based pure
 
 ## User research basics
 
-[Reading Notes on *The Mom Test*](/posts/the-mom-test-reading-notes)
+[Reading Notes on *The Mom Test*](/en/posts/the-mom-test-reading-notes)
 
 ## Writing PRDs
 
@@ -52,7 +52,7 @@ Most of the general intro books above cover this already. Below are a few high-l
 
 ## Team collaboration and communication
 
-[How to Practice *Nonviolent Communication*](/posts/nonviolent-communication-reading-notes)
+[How to Practice *Nonviolent Communication*](/en/posts/nonviolent-communication-reading-notes)
 
 {{<link "https://book.douban.com/subject/25338822/" "The Five Dysfunctions of a Team">}}
 
@@ -68,6 +68,6 @@ Most of the general intro books above cover this already. Below are a few high-l
 
 ## Further reading
 
-[Lessons From Switching to Product Management From Scratch](/posts/from-customer-service-to-product-manager-insights)
+[Lessons From Switching to Product Management From Scratch](/en/posts/from-customer-service-to-product-manager-insights)
 
-[A Product Manager's Self-Cultivation](/posts/product-manager-self-cultivation)
+[A Product Manager's Self-Cultivation](/en/posts/product-manager-self-cultivation)

@@ -25,7 +25,7 @@ I checked my records on Strava: so far in 2024, I've ridden over 2,000 kilometer
 
 Starting from a time when 10 km in one go was my max, I've gotten a much better sense of my own limits. Anything under 50 km is my sweet spot. I finish feeling exhilarated, with no "aftereffects." Once I push past 50 km, though, the "aftereffects" kick in: total exhaustion, sometimes dragging into a full day of body fatigue. I'm still pretty weak, so I clearly need more miles in my legs.
 
-# How did this hobby start?
+## How did this hobby start?
 
 When cycling actually turned into a genuine hobby this year and became part of my daily routine, a question naturally popped up: why did cycling stick when everything else didn't? And why didn't cycling work for me before, yet suddenly clicked now?
 
@@ -45,7 +45,7 @@ Still, those are just the appealing parts. After all, I bought my bike two years
 
 ![Setup for storing the bike in the car](/images/posts/cycling-adventure/image-15268.webp)
 
-# It didn't come out of nowhere
+## It didn't come out of nowhere
 
 To be honest, cycling is a hobby I rediscovered, not some sudden impulse.
 
@@ -57,7 +57,7 @@ In 2022, when I rode a shared bike all the way around Jinyin Lake in Wuhan for t
 
 ![Cycling a full loop around Jinyin Lake in Wuhan in July 2022](/images/posts/cycling-adventure/image-12328.webp)
 
-# Becoming a real hobby
+## Becoming a real hobby
 
 I've actually been drafting this post for a long time, and the numbers in it kept changing as my mileage and city count grew: 1,000 km, 1,500 km, 2,000 km... The main reason I dragged my feet was that I worried this would turn out to be another three-minute craze, and finishing the post would feel like carving an epitaph for the hobby, officially declaring it over.
 
@@ -85,7 +85,7 @@ Before a ride, the second I open my eyes in the morning, my brain immediately as
 
 Yet once I actually get out there and my body warms up, I instantly feel like I'm riding on the wind, zooming along without ever wanting to stop.
 
-# Did cycling help me lose weight?
+## Did cycling help me lose weight?
 
 This is probably what most people care about most.
 

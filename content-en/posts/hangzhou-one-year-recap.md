@@ -11,7 +11,7 @@ As promised, it's time to sit down and write another update. The last post in th
 
 I'm writing this from a hotel by Bali Lake in Jiujiang, Jiangxi Province. I randomly started a Pomodoro timer, just one session, to put down some recent thoughts. Writing always has a way of quieting my mind fast.
 
-Looking back at August and now the end of September, whether planned or unplanned, long-distance driving has been the constant theme. There was [my 3,200 km South China road trip](/posts/south-china-road-trip-review), and right now I'm in the middle of my second long drive back to my hometown and back again. All told, the mileage is about to pass 10,000 kilometers.
+Looking back at August and now the end of September, whether planned or unplanned, long-distance driving has been the constant theme. There was [my 3,200 km South China road trip](/en/posts/south-china-road-trip-review), and right now I'm in the middle of my second long drive back to my hometown and back again. All told, the mileage is about to pass 10,000 kilometers.
 
 ![At a highway rest area in Anhui, just before crossing into Zhejiang](/images/posts/hangzhou-one-year-recap/Untitled.webp)
 

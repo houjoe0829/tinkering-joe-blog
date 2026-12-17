@@ -15,6 +15,6 @@ The idea is simple: complete but small thoughts go into Thoughts, with none of t
 
 Complete but longer ideas still go into Posts, with a proper title. Funny thing is, a lot of my Thoughts end up turning into full Posts as I write them, probably because without the pressure of format, the words just keep flowing.
 
-Sky Eye is a recent addition. Back when I was on [Dongji Island](/posts/dongji-island-tour-2022) off China's east coast, I happened to notice that the auto-panorama mode built into DJI drones is an awesome way to document a place. Day to day, though, it was pretty hard to share those panoramas anywhere outside the DJI app. Only after building my own blog did I realize how simple it actually is.
+Sky Eye is a recent addition. Back when I was on [Dongji Island](/en/posts/dongji-island-tour-2022) off China's east coast, I happened to notice that the auto-panorama mode built into DJI drones is an awesome way to document a place. Day to day, though, it was pretty hard to share those panoramas anywhere outside the DJI app. Only after building my own blog did I realize how simple it actually is.
 
 I guess that's the kind of freedom of expression Vibe Coding brings.

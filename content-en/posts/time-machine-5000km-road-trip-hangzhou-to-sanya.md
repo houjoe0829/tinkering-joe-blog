@@ -11,11 +11,11 @@ title: "Time Machine: A 5,000 km Road Trip from Hangzhou to Sanya"
 
 This started out as a regular travelogue, and somehow dragged on long enough to become part of my "Time Machine" series.
 
-It was actually a road trip we took last December, driving from Hangzhou all the way to Sanya and back. The whole loop came to 5,170 km and took about 15 full days, beating our previous [2,900 km Shandong Peninsula trip](/posts/shandong-peninsula-travel-notes) and [3,200 km South China road trip](/posts/south-china-road-trip-review). It also finally broke our 9-day road trip ceiling.
+It was actually a road trip we took last December, driving from Hangzhou all the way to Sanya and back. The whole loop came to 5,170 km and took about 15 full days, beating our previous [2,900 km Shandong Peninsula trip](/en/posts/shandong-peninsula-travel-notes) and [3,200 km South China road trip](/en/posts/south-china-road-trip-review). It also finally broke our 9-day road trip ceiling.
 
 Here's the rough route: starting from Hangzhou, we passed through Lishui, Dongshan Island, Shantou, Longjiang Town in Jieyang, Shuangyue Bay in Huizhou, Shunde, Maoming, Xuwen County in Zhanjiang, Haikou, Wanning, Sanya, Yangjiang, Guangzhou, Hengyang, Pingxiang, and Nanchang, before looping back to Hangzhou.
 
-# Why Drive to Sanya?
+## Why drive to Sanya?
 
 Road-trip nomading is a travel experiment we like to try out from time to time. Even so, actually hitting the road never involves a meticulous plan. It's more about piling up small excuses until they cross some invisible threshold, and then we just go.
 
@@ -29,19 +29,19 @@ Right after that, my wife started talking about how much she missed Guangzhou ch
 
 What finally tipped the scales was a friend inviting us to spend the winter in Sanya. That's when we actually started lining up dates for the trip. Funny enough, we didn't end up meeting them in Sanya at all. We only caught up on the drive back, after making a special detour to their hometown.
 
-# On the Road
+## On the road
 
 At the start, our route plan was just a few pinned dots. As the saying goes, "shoot on the move," basically figuring it out as you go. That's the real essence of a road trip.
 
 We locked in three stops: Dongshan Island on the southwestern tip of Fujian, Shunde (Guangdong's famous food capital), and our final destination, Sanya in Hainan. We left the return route completely blank.
 
-## Lighting up all of Zhejiang first
+### Lighting up all of Zhejiang first
 
 Our original first stop, Dongshan Island, was over 900 km from Hangzhou. Sure, we could've pushed through in one go, but to avoid burning ourselves out, we threw in a midpoint stop at the only prefecture-level city in Zhejiang we hadn't visited yet: Lishui (pronounced "Lí-shui"). Along the way, I lit up the entire Zhejiang map on Amap (China's go-to navigation app). It's a niche little joy, and honestly, pretty impressive if I do say so myself, haha.
 
 <img src="/images/posts/time-machine-5000km-road-trip-hangzhou-to-sanya/CleanShot_2025-08-03_at_14.58.292x.webp" alt="Amap footprint map with all of Zhejiang Province lit up" style="width: 50%;" />
 
-## Off-season on Dongshan Island
+### Off-season on Dongshan Island
 
 ![Coastal view of Dongshan Island](/images/posts/time-machine-5000km-road-trip-hangzhou-to-sanya/image.webp)
 
@@ -67,7 +67,7 @@ Even more common on the island are temples. There's the grand Guandi Temple (ded
 
 ![Close-up of temple roof decorations on Dongshan Island](/images/posts/time-machine-5000km-road-trip-hangzhou-to-sanya/image%204.webp)
 
-## Shuangyue Bay: one bay, two ocean views
+### Shuangyue Bay: one bay, two ocean views
 
 Shuangyue Bay (Double Moon Bay) in Huizhou was our stop before heading to Shunde. The whole bay juts out into the sea like a peninsula, letting you watch the sunrise on one side and the sunset on the other. It's one of the few places that actually kept us around for a full day.
 
@@ -81,7 +81,7 @@ To be completely honest, though, this is really just a weekend hangout spot. Wak
 
 The moment the sun went down, we packed up and left.
 
-## Taking an EV across the Qiongzhou Strait
+### Taking an EV across the Qiongzhou Strait
 
 Leaving Shunde and passing through Maoming, we entered the Leizhou Peninsula for the first time, a paradoxical place that both worships dogs and loves eating dog meat. The occasional palm trees already hinted that we were nearing the tropics. The terrain here is remarkably flat, looking a lot like the Jiangsu coastline we'd driven through before.
 
@@ -97,7 +97,7 @@ There are generally two ways to get your car onto the island. One is shipping it
 
 ![Cars lined up inside the Qiongzhou Strait ferry](/images/posts/time-machine-5000km-road-trip-hangzhou-to-sanya/image%207.webp)
 
-## Hainan Island's toll-free expressways
+### Hainan Island's toll-free expressways
 
 The first quirky thing we noticed on the island was that Hainan's expressways are toll-free. Or rather, the fees are rolled into the price of gasoline, which felt like a small consolation prize for us long-suffering EV owners. The second quirk is that Hainan's county-level cities are administered directly by the provincial government, just like prefecture-level cities, unlike on the mainland.
 
@@ -105,11 +105,11 @@ Unfortunately, luck wasn't on our side with the weather. Hainan didn't give us m
 
 There's also one downside to road-tripping on Hainan. Everywhere else, we usually just drive wherever we feel like and book a hotel the same day. On the island, though, we had to check hotels ahead of time, and the nicer the weather, the more you feel the tourist heat. That made driving around Hainan feel a bit constrained, like we were constantly racing the clock.
 
-# Food Deserves Its Own Chapter
+## Food deserves its own chapter
 
 When it comes to traveling, food easily beats scenery for me. Pretty mountains and waters all start to look the same after a while, but good food has its own distinct personality everywhere you go. Half the time we drive into a city, we don't visit a single attraction first. We just open Dianping (China's Yelp) and Xiaohongshu (RedNote) to see what's good to eat locally. So I've decided to give food its own section, ranked by how much I loved it.
 
-## Hengyang fish noodles
+### Hengyang fish noodles
 
 ![A bowl of Hengyang fish noodles](/images/posts/time-machine-5000km-road-trip-hangzhou-to-sanya/image%208.webp)
 
@@ -119,13 +119,13 @@ The shop is called "Xihu Yufen" (West Lake Fish Noodles), right in the city cent
 
 Actually, Hengyang as a whole is a great eating city. Hunan cuisine hits the exact right spot for a Hubei palate like mine. Our friends went all out hosting us, and we tried dish after dish, though we still couldn't finish everything. Next time.
 
-## The unassuming Lishui paojingrou
+### The unassuming Lishui paojingrou
 
 ![Lishui Paojingrou fried pork strips](/images/posts/time-machine-5000km-road-trip-hangzhou-to-sanya/CleanShot_2025-08-21_at_23.13.092x.webp)
 
 Both the name and the appearance do Lishui's Paojingrou (deep-fried crispy pork strips) terribly dirty. Even though Xiaohongshu had hyped it up for us, seeing it in person didn't inspire much confidence. Still, after just one or two bites, we immediately turned right back around and bought another portion. It's nothing like the deep-fried pork strips you'd expect. There's a subtle, flavor-lifting sweetness to it, delicious and not greasy at all. I'm genuinely curious how they make it. Back home we fry up all kinds of snacks for Lunar New Year too, but this is on a completely different level.
 
-## Yangjiang zhuchanglu
+### Yangjiang zhuchanglu
 
 ![Yangjiang Zhuchanglu rolled rice noodles](/images/posts/time-machine-5000km-road-trip-hangzhou-to-sanya/image%209.webp)
 
@@ -135,7 +135,7 @@ That said, Yangjiang (a coastal city in Guangdong) is actually much more famous 
 
 ![The auntie chopping steamed goose in Yangjiang](/images/posts/time-machine-5000km-road-trip-hangzhou-to-sanya/image%2010.webp)
 
-## Longjiang pork trotter rice in Longjiang Town
+### Longjiang pork trotter rice in Longjiang Town
 
 ![A plate of Longjiang pork trotter rice](/images/posts/time-machine-5000km-road-trip-hangzhou-to-sanya/image%2011.webp)
 
@@ -149,13 +149,13 @@ Longjiang Town belongs to Jieyang. Driving into town, you immediately feel how s
 
 With that, on my quest for China's iconic fast-food classics at their birthplaces, I've now had Shaxian snacks in Shaxian, Longjiang pork trotter rice in Longjiang Town, and Nanchang clay pot soup in Nanchang on this very return trip. That just leaves Jinan braised chicken rice in Jinan and Lanzhou beef noodles in Lanzhou. Keep going.
 
-## A whole city of good food
+### A whole city of good food
 
 Shunde is often called China's food capital, but in our book, Shantou takes the crown. Every time we drive south, we make a detour here. Chaoshan beef hot pot, chicken hot pot, or even just a simple street-side bowl of beef kway teow soup (flat rice noodles in clear broth), every single one hits the spot. Shantou's food taught us a kind of "aggressive freshness." When beef or chicken goes into the pot, you have to pull it out to the exact second. You're not playing it safe for well-done; you're chasing peak freshness. As we always say, hesitation is defeat. And of course, if you're brave enough, you can try the local raw marinated seafood and Chaoshan-style sashimi, served completely raw.
 
 ![Chaoshan beef hot pot in Shantou](/images/posts/time-machine-5000km-road-trip-hangzhou-to-sanya/image%2014.webp)
 
-## Eating chicken all the way to Hainan
+### Eating chicken all the way to Hainan
 
 ![Chicken hot pot feast in Shantou](/images/posts/time-machine-5000km-road-trip-hangzhou-to-sanya/image%2015.webp)
 

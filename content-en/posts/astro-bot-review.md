@@ -9,7 +9,7 @@ author: "Joe"
 
 ![Astro Bot](/images/posts/astro-bot-review/image-1.webp)
 
-As I was getting ready to wrap up this game, I looked it up and realized Sony's *Astro Bot* was already the 2024 Game of the Year at The Game Awards. Time really flies. That year, it beat out my personal pick for GOTY, [*Black Myth: Wukong*](/posts/black-myth-wukong-review/), which still stings a little.
+As I was getting ready to wrap up this game, I looked it up and realized Sony's *Astro Bot* was already the 2024 Game of the Year at The Game Awards. Time really flies. That year, it beat out my personal pick for GOTY, [*Black Myth: Wukong*](/en/posts/black-myth-wukong-review/), which still stings a little.
 
 It took me 21 hours to beat, spread over a little under two weeks. Just a genuinely joyful game. Of course, part of that joy also came from buying a PS5 again (even if it's just the Slim model).
 
@@ -37,13 +37,13 @@ Coming back to the touchy subject of The Game Awards, everyone has their own tas
 
 ![PS5](/images/posts/astro-bot-review/image-4.webp)
 
-After about two years with my [PC + Steam Deck setup](/posts/steam-deck-pc-gaming-setup/), I decided to buy a PS5 again. Partly because *GTA 6* is around the corner, and more importantly, because PC's openness comes at a price: it just can't give you that out-of-the-box console experience.
+After about two years with my [PC + Steam Deck setup](/en/posts/steam-deck-pc-gaming-setup/), I decided to buy a PS5 again. Partly because *GTA 6* is around the corner, and more importantly, because PC's openness comes at a price: it just can't give you that out-of-the-box console experience.
 
 To make my PC feel more like a living room console, I set it to boot straight into Steam Big Picture Mode. Still, roughly a third of my games ran into some kind of trouble there: refusing to launch properly, or launching in the background so I had to grab a mouse to bring them to the front. Given how different everyone's hardware is, it's hard to say whether that's a universal issue.
 
 Another pain point was taking screenshots, which I never really got working smoothly. I tried plenty of third-party workarounds, bought a controller with macro buttons, and even relied on official Xbox controller support, but none of it was reliable. It was always a hassle and often needed per-game tweaking. Then one Steam update randomly changed where screenshots are stored, forcing me to redo my entire screenshot sync setup all over again.
 
-As for the [Steam Deck](/posts/steam-deck-review/), it has the same limitation as every handheld: great for pixel-art games, but for AAA titles I still end up turning on the PC, otherwise the visuals are just hard to stomach.
+As for the [Steam Deck](/en/posts/steam-deck-review/), it has the same limitation as every handheld: great for pixel-art games, but for AAA titles I still end up turning on the PC, otherwise the visuals are just hard to stomach.
 
 Of course, after two years with it, the upsides of PC gaming are obvious too: a massive library, cheaper games, free online multiplayer, and cross-device saves.
 

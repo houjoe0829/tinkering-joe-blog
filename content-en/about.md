@@ -126,7 +126,7 @@ Whether it's a job opportunity, a collaboration idea, or just saying hi, feel fr
 <p class="toolkit-description">I periodically catalog the software and hardware I rely on—great for decluttering and cutting down unnecessary distractions.</p>
 
 <div class="bento-container toolkit-cards">
-  <a href="/posts/current-software-hardware-toolkit/" class="bento-card software toolkit-card">
+  <a href="/en/posts/current-software-hardware-toolkit/" class="bento-card software toolkit-card">
     <div class="card-content">
       <div class="card-icon">📱</div>
       <h3>Software Tools</h3>
@@ -135,7 +135,7 @@ Whether it's a job opportunity, a collaboration idea, or just saying hi, feel fr
     </div>
   </a>
 
-  <a href="/posts/current-software-hardware-toolkit/#硬件部分" class="bento-card hardware toolkit-card">
+  <a href="/en/posts/current-software-hardware-toolkit/#硬件部分" class="bento-card hardware toolkit-card">
     <div class="card-content">
       <div class="card-icon">💻</div>
       <h3>Hardware Gear</h3>

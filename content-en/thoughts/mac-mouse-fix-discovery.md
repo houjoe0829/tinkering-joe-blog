@@ -13,4 +13,4 @@ What makes it better than LinearMouse (also free) is that it recognizes more lay
 
 Download: https://github.com/noah-nuebling/mac-mouse-fix/
 
-Also added it to my toolkit: [current-software-hardware-toolkit](/posts/current-software-hardware-toolkit/)
+Also added it to my toolkit: [current-software-hardware-toolkit](/en/posts/current-software-hardware-toolkit/)

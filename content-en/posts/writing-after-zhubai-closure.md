@@ -16,7 +16,7 @@ I've tried writing on all sorts of platforms before: Toutiao, Zhihu, NetEase Blo
 
 I originally picked Zhubai because its editor was much simpler and easier to use than WeChat Official Accounts. Plus, it supported both WeChat delivery (via a Mini Program) and email subscriptions, with plans on the roadmap for RSS and Feishu (Lark) delivery as well.
 
-Once I noticed last year that Zhubai had completely stopped updating, I started looking for a new home. I still need a place online. After all, writing has basically become a daily habit for me, a kind of public small talk. If you're curious, I wrote about it before: [Why Start a Blog?](/posts/why-start-blogging)
+Once I noticed last year that Zhubai had completely stopped updating, I started looking for a new home. I still need a place online. After all, writing has basically become a daily habit for me, a kind of public small talk. If you're curious, I wrote about it before: [Why Start a Blog?](/en/posts/why-start-blogging)
 
 Right now, my general setup is simple: WeChat Official Accounts for readers inside WeChat, and an independent personal site for everything outside it.
 
@@ -34,7 +34,7 @@ Still, the biggest reason is this: after publishing across so many platforms, We
 
 Mostly because life isn't just WeChat. There's a bigger world out there. On top of that, WeChat Official Accounts come with heavy moderation and tight limits on editing after publishing. Having my own little corner of the internet means I can write whatever I want, however I want.
 
-For a while, I kept a lot of my writing in Notion, which is another viable route (see my earlier post: [What I Use Notion For, and What I Don't](/posts/how-i-use-notion-2022)). The downside is limited customization and no real subscription support. A personal site, on the other hand, lets you tweak things down to the pixel. I used to avoid it because it felt like too much hassle, but AI cleared away all those barriers. Building a website is pretty much the easiest programming project there is.
+For a while, I kept a lot of my writing in Notion, which is another viable route (see my earlier post: [What I Use Notion For, and What I Don't](/en/posts/how-i-use-notion-2022)). The downside is limited customization and no real subscription support. A personal site, on the other hand, lets you tweak things down to the pixel. I used to avoid it because it felt like too much hassle, but AI cleared away all those barriers. Building a website is pretty much the easiest programming project there is.
 
 Cost-wise, aside from buying a personal domain, there's almost zero extra expense.
 

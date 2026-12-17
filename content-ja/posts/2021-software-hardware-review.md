@@ -19,7 +19,7 @@ title: "2021年のお気に入り：今年手放せなかったソフトとハ�
 
 ![Notionの画面スクリーンショット](/images/posts/2021-software-hardware-review/notion-screenshot.webp)
 
-昨年の初め頃はまだCraftというノートアプリに夢中でした（以前に書いた記事：[Craft：ニッチで個性的なノートアプリ](/posts/craft-notes-app-review)）。今もCraftは使いやすいと思いますが、総合力で見るとやっぱりNotionが一番自分に合っています。Notionの具体的な使い方については、最近まとめたこちらもどうぞ：[拿 Notion 做什么？不做什么？](https://www.notion.so/Notion-792944f70f1641cebb1a924725b56486?pvs=21)
+昨年の初め頃はまだCraftというノートアプリに夢中でした（以前に書いた記事：[Craft：ニッチで個性的なノートアプリ](/ja/posts/craft-notes-app-review)）。今もCraftは使いやすいと思いますが、総合力で見るとやっぱりNotionが一番自分に合っています。Notionの具体的な使い方については、最近まとめたこちらもどうぞ：[拿 Notion 做什么？不做什么？](https://www.notion.so/Notion-792944f70f1641cebb1a924725b56486?pvs=21)
 
 Notionを使いこなせるようになるにつれて、自分なりの「デジタルガーデン」がすっかり出来上がりました。仕事のWiki、読書メモ、プロダクト事例集、生活のWiki、個人ブログ、ゲーム記録、ソフトいじりのログ、何の役にも立たない小さな調べものまで、全部ここに置いています。
 
@@ -112,9 +112,9 @@ Miroの難点は、とにかく料金が高いこと。それと中国国内か�
 
 これについては以前たっぷり書いたので詳しくは省きますが、今年のリストに席は用意しておく価値があります。
 
-[最近買ったVR機器「Oculus Quest 2」について語ってみる](/posts/oculus-quest2-vr-review)
+[最近買ったVR機器「Oculus Quest 2」について語ってみる](/ja/posts/oculus-quest2-vr-review)
 
-[VR Workroomを体験してみた記録](/posts/vr-workroom-experience)
+[VR Workroomを体験してみた記録](/ja/posts/vr-workroom-experience)
 
 ### Xbox：XGPと最強のテレビボックス
 

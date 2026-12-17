@@ -14,9 +14,9 @@ title: "ゼロからイチへ：プロダクトマネージャーへの職種転
 
 以前、カスタマーサポート時代の経験をまとめた記事を2本書いています。順番に読んでいただけますし、私が経歴を詐称していない証明にもなります。
 
-[実は、私はカスタマーサポートです](/posts/my-life-as-customer-service)
+[実は、私はカスタマーサポートです](/ja/posts/my-life-as-customer-service)
 
-[実は、私はカスタマーサポートです（完結編）](/posts/my-life-as-customer-service-final)
+[実は、私はカスタマーサポートです（完結編）](/ja/posts/my-life-as-customer-service-final)
 
 ## なぜ職種転換したのか？
 

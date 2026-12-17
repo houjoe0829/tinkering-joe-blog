@@ -9,7 +9,7 @@ title: ""
 
 Back to *God of War III*
 
-I didn't expect the main story to be this short. I beat it in just 11 hours, and I was playing it while writing [Ghost of Tsushima: A 23-Day Journey](/posts/ghost-of-tsushima-23-day-journey/). I'm giving up on writing a full play log for this one.
+I didn't expect the main story to be this short. I beat it in just 11 hours, and I was playing it while writing [Ghost of Tsushima: A 23-Day Journey](/en/posts/ghost-of-tsushima-23-day-journey/). I'm giving up on writing a full play log for this one.
 
 Actually, this was my second attempt at the game. The first time was on the strong recommendation of a friend who's a longtime *God of War* fan. After buying it, I just couldn't get used to the controls, even X and O were swapped, so I dropped it. What pulled me back in this time was a clip someone shared on Twitter of Kratos fighting on top of a giant (whom I later learned is Cronos, the Titan banished to the underworld). That surreal sense of scale was just too jaw-dropping, and it turns out the game is packed with moments like that from start to finish.
 

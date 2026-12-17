@@ -19,7 +19,7 @@ Friends around me know I've been writing for a long time. I wouldn't really call
 
 It wasn't until Zhihu (China's Quora-like platform) that I actually started publishing in public. More recently, I've mostly been updating a WeChat Official Account and a Notion site. Then a couple of days ago, I bought a new domain, [houjoe.me](http://houjoe.me), and decided to publish only on my WeChat Official Account and my own site from now on. Let this post be the beginning of the new site...
 
-# Starting With Keeping a Record
+## Starting with keeping a record
 
 > WeChat Moments and Weibo are the best training grounds for writing.
 
@@ -41,7 +41,7 @@ Beyond helping me remember, these everyday notes also make great things to share
 
 When I'm writing to keep a record, I ask myself two questions: Will my future self still understand what I wrote? And what do I find myself explaining over and over that I should just write down once?
 
-# Talking to Myself
+## Talking to myself
 
 I've reached a point where, whenever I open my notes app, whether on my phone or laptop, whether I'm traveling, home for Chinese New Year, or just lounging around the house, I can throw on my headphones, curl up in a corner, and slip straight into a conversation with myself as I write.
 
@@ -53,7 +53,7 @@ For instance, when I read back things I wrote a few years ago, I can clearly see
 
 With AI moving so fast these days, talking to yourself doesn't even feel that lonely anymore. Laying out your thoughts clearly can get you surprisingly good feedback from AI. Sometimes I wonder, if AI is already this smart, where does that leave us humans? The thing is, AI is more like a thought amplifier. If your head is a mess, it just amplifies the chaos. If you've already sorted your thinking out by putting it into words, AI can act like a particle collider and accelerate your thoughts.
 
-# Writing as Public Participation
+## Writing as public participation
 
 The internet isn't just an extension of the physical world; it's a space where ideas can travel freely without physical limits. Personally, I don't want to exist online only as an "anonymous" reader.
 
@@ -69,7 +69,7 @@ Keeping up the habit of expressing yourself is a lot like working out. Stay sile
 
 Now that I've written a fair amount, even if the quality is nothing special, sheer volume means I get likes and reactions from around the web every day. And that, in turn, nudges me to participate even more.
 
-# Writing is refined thinking
+## Writing is refined thinking
 
 Ideas are cheap, especially unexamined ones. They're like wildflowers in spring, blooming everywhere, looking lush, yet most of them never bear fruit.
 
@@ -89,7 +89,7 @@ From another angle, writing doesn't just help you think straight; it also makes 
 
 Written ideas are simply easier to discuss. Words draw clear boundaries around what we're talking about and what we mean. Spoken conversations, by comparison, drift all over the place and leave no trace once they're over.
 
-# Becoming a Better Observer
+## Becoming a better observer
 
 None of us are great historical figures who can conjure up epic stories on our own, but at the very least, we can become better observers.
 
@@ -103,7 +103,7 @@ It's hard to say which comes first, loving to express yourself or loving to obse
 
 As for whether our stories are useful to others or resonate with anyone, I leave that up to search engines and social media. All we can do is focus on telling the story well and weaving richer connections into it.
 
-# Writing for Yourself, or Writing for Others?
+## Writing for yourself, or writing for others?
 
 On a Reddit thread I came across earlier, someone asked: I've always wanted to write, yet I've never started because I feel like nobody would care about what I have to say. How do you actually begin?
 

@@ -9,7 +9,7 @@ title: "NieR: Automata Playthrough: A Story I Still Can't Shake"
 
 ![Game title screen](/images/posts/nier-automata-game-review/524220_20250602184102_1_1.webp)
 
-Hard to believe this game came out back in 2016, nearly ten years ago. Right after finishing [*Clair Obscur: Expedition 33*](/posts/expedition-33-cleared), it finally made its way to the top of my backlog.
+Hard to believe this game came out back in 2016, nearly ten years ago. Right after finishing [*Clair Obscur: Expedition 33*](/en/posts/expedition-33-cleared), it finally made its way to the top of my backlog.
 
 Finished it, and the takeaway is simple: it's a genuinely great story, the kind that hits hard after the fact and leaves a bit of an ache...
 

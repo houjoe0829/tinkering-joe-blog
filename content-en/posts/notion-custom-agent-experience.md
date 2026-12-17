@@ -9,7 +9,7 @@ author: "Joe"
 
 I'm not sure if it's because I recently searched for Notion Custom Agent and clicked into the official docs, but the very next day I got rolled into the beta.
 
-These days I use Notion AI heavily, pretty much every day. I wrote more about my use cases and why in an earlier post, [What to Write with AI, and What Not To](/posts/what-to-write-with-ai-and-what-not). Its biggest advantage is still the context itself: all my past notes are already there, and all the new stuff lands there too, ready to be referenced freely.
+These days I use Notion AI heavily, pretty much every day. I wrote more about my use cases and why in an earlier post, [What to Write with AI, and What Not To](/en/posts/what-to-write-with-ai-and-what-not). Its biggest advantage is still the context itself: all my past notes are already there, and all the new stuff lands there too, ready to be referenced freely.
 
 That said, Notion AI itself still feels a bit stiff. You can customize its persona, sure, but only one at a time, and there's no way to set up reusable slash commands or shortcuts. It just isn't very flexible.
 

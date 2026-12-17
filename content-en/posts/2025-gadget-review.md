@@ -43,7 +43,7 @@ And the only thing this site actually costs me is the domain name. The data is h
 
 Today is day 174 of learning Japanese.
 
-Learning Japanese was also on my 2025 plan, sparked by [my first-ever trip to Japan](/posts/first-time-in-japan).
+Learning Japanese was also on my 2025 plan, sparked by [my first-ever trip to Japan](/en/posts/first-time-in-japan).
 
 At first I was super ambitious, followed a study plan, barely dragged myself through hiragana and katakana, and went straight from "getting started" to "giving up." Once I switched to Duolingo, the upside was obvious right away. Its rigor might be questionable, sure, but the emotional payoff is spot on: daily streaks, friend leagues. At the very least, in 2025 I actually got past the basics of listening, speaking, and reading Japanese.
 
@@ -69,7 +69,7 @@ On Mac, I use another app called Shandianshuo, a free local voice-to-text tool. 
 
 ![Screenshot of Notion AI](/images/posts/2025-gadget-review/CleanShot_2026-01-01_at_2336562x.webp)
 
-I already wrote in detail about this AI writing partner in [What to Write with AI, and What Not To](/posts/what-to-write-with-ai-and-what-not), covering both proposals and blog posts.
+I already wrote in detail about this AI writing partner in [What to Write with AI, and What Not To](/en/posts/what-to-write-with-ai-and-what-not), covering both proposals and blog posts.
 
 The use case I've come to love even more is writing READMEs for different parts of my life. For the questions that confuse me or make me feel lost, I talk them through with AI first, then distill them into a working set of rules. Whenever I feel adrift, I come back, reread them, and update them as I go. It doesn't necessarily solve the problem outright, but at least it helps me face things more calmly.
 

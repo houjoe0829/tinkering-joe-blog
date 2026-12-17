@@ -16,7 +16,7 @@ When I first sat down to start typing, Hangzhou had just switched into heatwave 
 
 For me, 4+2 is actually 4+2+1: a four-wheeled car, a two-wheeled bike, and a DJI drone. It's my favorite combo for exploring.
 
-# Why 4+2
+## Why 4+2
 
 I've mentioned this over and over in past posts: when it comes to exercise, boredom is my biggest enemy. If I'm just repeating the exact same route day after day, willpower is the only thing keeping me going, and that runs out sooner or later.
 
@@ -30,9 +30,9 @@ Here's my ranking of the best routes I've ridden over the last year or two.
 
 ![CleanShot 2025-07-24 at 11.28.47@2x.jpg](/images/posts/best-4plus2-cycling-recommendations/CleanShot_2025-07-24_at_11.28.472x.webp)
 
-# Best Practices for 4+2
+## Best practices for 4+2
 
-## Step 1: get the bike in the car
+### Step 1: get the bike in the car
 
 Pulling off 4+2 is both simple and not so simple.
 
@@ -68,7 +68,7 @@ In the end, a custom storage box made for Dahon folding bikes saved me. Search f
 
 ![image.png](/images/posts/best-4plus2-cycling-recommendations/image%202.webp)
 
-## Step 2: keep your riding setup minimal
+### Step 2: keep your riding setup minimal
 
 My go-to riding outfit is a quick-dry tee and Crocs. It keeps cycling casual, spontaneous, and simple. Grab a bottle of water, and you're basically good to go.
 
@@ -86,9 +86,9 @@ Since cycling is an outdoor exploration hobby for me, making it easy to snap pho
 
 On top of that, I'd recommend keeping a Xiaomi portable electric air pump and a multi-tool screwdriver in the trunk. The pump handles both bike tires and car tires, and the multi-tool works like a Swiss Army knife with different bits, making quick pre-ride tune-ups and adjustments super easy.
 
-# Common Questions About Folding Bikes and Riding
+## Common questions about folding bikes and riding
 
-## ★ Aren't folding bikes slow?
+### ★ Aren't folding bikes slow?
 
 ![image.png](/images/posts/best-4plus2-cycling-recommendations/image%203.webp)
 
@@ -98,7 +98,7 @@ They are a bit slower than road bikes, by roughly 5 km/h. But that's only compar
 
 It really comes down to riding more. Once you build up some leg strength and do a few simple upgrades, averaging 25 km/h is no problem. And if you go deep down the rabbit hole with heavy mods, even averaging 35 km/h isn't out of reach.
 
-## ★ What about sun protection?
+### ★ What about sun protection?
 
 The "brave souls" I've seen out there all sport a noble, deeply tanned look... though that's hardly practical advice, even if darker tones are slimming.
 
@@ -106,7 +106,7 @@ I recommend a sun-protection hoodie with a built-in brim. Once you put your helm
 
 ![CleanShot 2025-07-24 at 11.38.25@2x.jpg](/images/posts/best-4plus2-cycling-recommendations/CleanShot_2025-07-24_at_11.38.252x.webp)
 
-## ★ How do you ride in cold weather?
+### ★ How do you ride in cold weather?
 
 As an athletic friend of mine once put it: when it's cold, no workout really feels great.
 
@@ -118,6 +118,6 @@ Honestly, once you get moving, the cold isn't that bad. The hardest part is just
 
 And if that all sounds like too much trouble, you can do what I do and use an indoor spin bike to fill the gap in winter.
 
-# One Last Thing
+## One last thing
 
 I originally wanted to talk about my slow, bit-by-bit light mods on the P8 at the end here, too. But this post is already getting pretty long, so I'll save that for another article.

@@ -24,7 +24,7 @@ title: "プロダクトマネージャー入門のおすすめ書籍"
 
 ## 要件調査の入門
 
-[『The Mom Test』読書メモ](/posts/the-mom-test-reading-notes)
+[『The Mom Test』読書メモ](/ja/posts/the-mom-test-reading-notes)
 
 ## 要件定義書（PRD）の書き方
 
@@ -52,7 +52,7 @@ title: "プロダクトマネージャー入門のおすすめ書籍"
 
 ## チーム協働とコミュニケーション
 
-[『非暴力コミュニケーション（NVC）』を実践するには](/posts/nonviolent-communication-reading-notes)
+[『非暴力コミュニケーション（NVC）』を実践するには](/ja/posts/nonviolent-communication-reading-notes)
 
 {{<link "https://book.douban.com/subject/25338822/" "あなたのチームは機能してますか？（チームの5つの機能不全）">}}
 
@@ -68,6 +68,6 @@ title: "プロダクトマネージャー入門のおすすめ書籍"
 
 ## その他
 
-[未経験からプロダクトマネージャーへ転向して感じたこと](/posts/from-customer-service-to-product-manager-insights)
+[未経験からプロダクトマネージャーへ転向して感じたこと](/ja/posts/from-customer-service-to-product-manager-insights)
 
-[プロダクトマネージャーとしての自己研鑽](/posts/product-manager-self-cultivation)
+[プロダクトマネージャーとしての自己研鑽](/ja/posts/product-manager-self-cultivation)

@@ -14,9 +14,9 @@ With the pandemic restrictions gradually lifting, I've been catching up with fri
 
 I've written two earlier recaps based on my customer service days. You can read them in order if you'd like, and they also serve as proof that I didn't just make up my background.
 
-[Actually, I'm a Customer Support Rep](/posts/my-life-as-customer-service)
+[Actually, I'm a Customer Support Rep](/en/posts/my-life-as-customer-service)
 
-[Actually, I'm a Customer Support Rep (Final Part)](/posts/my-life-as-customer-service-final)
+[Actually, I'm a Customer Support Rep (Final Part)](/en/posts/my-life-as-customer-service-final)
 
 ## Why switch careers?
 

@@ -24,4 +24,4 @@ Tagging along on the author's "trip" also turned up quite a few fun bits of Yunn
 - The Yuan Dynasty conquered Yunnan, and even after the dynasty fell, a group of Mongols stayed behind and settled there for good
 - ...
 
-Beyond the book itself, my biggest takeaway was discovering a new writer. I still really enjoy this kind of outsider's perspective on China, just like Peter Hessler (known in China as He Wei), author of [*River Town*](/posts/river-town-book-review/), and Fuchsia Dunlop, who wrote *Shark's Fin and Sichuan Pepper*. Bill Porter writes with a dry humor that quietly makes you chuckle. Feels like my reading world just opened up a little wider.
+Beyond the book itself, my biggest takeaway was discovering a new writer. I still really enjoy this kind of outsider's perspective on China, just like Peter Hessler (known in China as He Wei), author of [*River Town*](/en/posts/river-town-book-review/), and Fuchsia Dunlop, who wrote *Shark's Fin and Sichuan Pepper*. Bill Porter writes with a dry humor that quietly makes you chuckle. Feels like my reading world just opened up a little wider.

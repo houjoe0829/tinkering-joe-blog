@@ -94,7 +94,7 @@ author: "Joe"
 <tbody>
 <tr>
 <td><strong><a href="https://houjoe.me">houjoe.me</a></strong></td>
-<td>WeChat 外で運営している個人ブログです。RSS と Telegram チャンネルに対応しています。個人サイトを持つ理由については、以前書いた<a href="/posts/why-start-blogging/">『なぜブログを書くのか？』</a>をご覧ください。</td>
+<td>WeChat 外で運営している個人ブログです。RSS と Telegram チャンネルに対応しています。個人サイトを持つ理由については、以前書いた<a href="/ja/posts/why-start-blogging/">『なぜブログを書くのか？』</a>をご覧ください。</td>
 </tr>
 <tr>
 <td><strong><a href="/wechat">WeChat 公式アカウント</a></strong></td>
@@ -105,7 +105,7 @@ author: "Joe"
 <td>カスタマイズ性の高い個人向けノートアプリで、すべての Agent にとってのコンテキスト兼ワークベンチです。最終的には Web（自宅の NAS 上にデプロイ）や Feishu（Lark）ドキュメントへ公開できます。</td>
 </tr>
 <tr>
-<td><strong><a href="/posts/spark-memo-obsidian-diary-plugin/">Spark Memo</a></strong></td>
+<td><strong><a href="/ja/posts/spark-memo-obsidian-diary-plugin/">Spark Memo</a></strong></td>
 <td>自作の Obsidian 用日記プラグインです。記録するときの心理的ハードルを下げつつ、Agent からも読み書きしやすくしています。</td>
 </tr>
 </tbody>
@@ -282,7 +282,7 @@ author: "Joe"
 </tr>
 <tr>
 <td><strong><a href="https://www.doubao.com/chat/">豆包（Doubao）</a></strong></td>
-<td>「これって何？」といった質問にぴったりで、イヤホンからすぐ呼び出せます。詳しくは<a href="/posts/ola-friend-ai-earphone/">『ドライブとサイクリングの新しい相棒：AI イヤホン』</a>をどうぞ。</td>
+<td>「これって何？」といった質問にぴったりで、イヤホンからすぐ呼び出せます。詳しくは<a href="/ja/posts/ola-friend-ai-earphone/">『ドライブとサイクリングの新しい相棒：AI イヤホン』</a>をどうぞ。</td>
 </tr>
 <tr>
 <td><strong>Typeless</strong></td>
@@ -307,7 +307,7 @@ author: "Joe"
 <tbody>
 <tr>
 <td><strong>極空間影視（ZSpace Cinema）</strong></td>
-<td>極空間 NAS に標準で付いているリモートアクセス機能のおかげで、外出先からでも自宅の NAS に直接つないで映画を観られます。以前書いた<a href="/posts/nas-private-cloud-guide/">『NAS プライベートクラウド：中国で映画を観るなら本当に必須』</a>も参考にしてみてください。</td>
+<td>極空間 NAS に標準で付いているリモートアクセス機能のおかげで、外出先からでも自宅の NAS に直接つないで映画を観られます。以前書いた<a href="/ja/posts/nas-private-cloud-guide/">『NAS プライベートクラウド：中国で映画を観るなら本当に必須』</a>も参考にしてみてください。</td>
 </tr>
 </tbody>
 </table>
@@ -384,7 +384,7 @@ author: "Joe"
 <tbody>
 <tr>
 <td><strong>Quantumult X</strong></td>
-<td>詳しくは<a href="/posts/quantumult-x-guide/">『もっともシンプルなプロキシ環境：Quantumult X』</a>をご覧ください。予備として Shadowrocket も入れていて、こちらは<a href="/posts/shadowrocket-guide/">『コスパ最強のプロキシ環境：Shadowrocket』</a>にまとめています。</td>
+<td>詳しくは<a href="/ja/posts/quantumult-x-guide/">『もっともシンプルなプロキシ環境：Quantumult X』</a>をご覧ください。予備として Shadowrocket も入れていて、こちらは<a href="/ja/posts/shadowrocket-guide/">『コスパ最強のプロキシ環境：Shadowrocket』</a>にまとめています。</td>
 </tr>
 </tbody>
 </table>

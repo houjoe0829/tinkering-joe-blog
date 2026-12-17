@@ -9,7 +9,7 @@ title: "『ニーア オートマタ』プレイ記：どうにも割り切れ�
 
 ![ゲームのタイトル画面](/images/posts/nier-automata-game-review/524220_20250602184102_1_1.webp)
 
-まさか 2016 年発売のゲームだったとは、もう十年近く前になりますね。[『Clair Obscur: Expedition 33』](/posts/expedition-33-cleared)を終えたあと、積みゲーリストの中でようやく順番が回ってきました。
+まさか 2016 年発売のゲームだったとは、もう十年近く前になりますね。[『Clair Obscur: Expedition 33』](/ja/posts/expedition-33-cleared)を終えたあと、積みゲーリストの中でようやく順番が回ってきました。
 
 遊び終えた感想としては、とてもとてもいい物語なのですが、あとからじわじわ効いてきて、ちょっと苦しい……
 

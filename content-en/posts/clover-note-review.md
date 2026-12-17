@@ -11,7 +11,7 @@ Note: Clover shut down in August 2023, and its founders joined Figma. Below is a
 
 ![Clover Note interface showcase](/images/posts/clover-note-review/v2-e2f8e441ef422f56be893d98fc505c50_1440w.webp)
 
-I started writing this after putting Clover through some heavy daily use. Much like when I first stumbled upon [Craft](/posts/craft-notes-app-review), Clover is a niche note-taking app with a ton of potential. Since I first discovered it back in 2020, it's gone through a major phase of growth over the past year or so. As the saying goes, great products are all great in their own distinct ways. Clover definitely has its own unmistakable personality, along with, of course, a few rough edges.
+I started writing this after putting Clover through some heavy daily use. Much like when I first stumbled upon [Craft](/en/posts/craft-notes-app-review), Clover is a niche note-taking app with a ton of potential. Since I first discovered it back in 2020, it's gone through a major phase of growth over the past year or so. As the saying goes, great products are all great in their own distinct ways. Clover definitely has its own unmistakable personality, along with, of course, a few rough edges.
 
 ## First, what is Clover?
 

@@ -13,4 +13,4 @@ title: ""
 
 ダウンロード：https://github.com/noah-nuebling/mac-mouse-fix/
 
-自分のツールキットにも追記しておいた：[current-software-hardware-toolkit](/posts/current-software-hardware-toolkit/)
+自分のツールキットにも追記しておいた：[current-software-hardware-toolkit](/ja/posts/current-software-hardware-toolkit/)

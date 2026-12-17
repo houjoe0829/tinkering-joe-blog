@@ -15,7 +15,7 @@ My PS5 shows 45 hours logged, with around 90% completion. Still, I have a feelin
 
 Looking back now, I can revise what I thought during the prologue and give it a much higher score. Let's call it an 88 out of 100. Flawed, sure, yet the strengths easily outweigh the rough spots.
 
-For anyone on the fence about trying it, I think it's much easier to stick with than [*Black Myth: Wukong*](/posts/black-myth-wukong-review/). It has difficulty settings, so you don't have to suffer through every single wall. Looking back, I can barely remember what it felt like being stuck on Tiger Vanguard back then.
+For anyone on the fence about trying it, I think it's much easier to stick with than [*Black Myth: Wukong*](/en/posts/black-myth-wukong-review/). It has difficulty settings, so you don't have to suffer through every single wall. Looking back, I can barely remember what it felt like being stuck on Tiger Vanguard back then.
 
 Better yet, once you reach the mid-game map Pang Town, the difficulty eases up while the urge to explore shoots way up. The map is big and the details actually make sense, the kind of place that makes you slow down and poke into every corner. I even ended up asking on Xiaohongshu: which real-life ancient town in China does Pang Town remind you of most?
 

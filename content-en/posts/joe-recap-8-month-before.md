@@ -17,7 +17,7 @@ Still, I'd like to stick with why I started writing in the first place: making s
 
 I was reminded of something I said to my parents recently: nothing is certain, and uncertainty is the norm.
 
-Since abruptly changing jobs and cities last year, my time and location have become much more flexible, which also means dealing with a lot more uncertainty. Just looking at where I work, sometimes I'm at the office, sometimes at home, sometimes in the car, sometimes at a cafe, sometimes even at a bar... Just like I wrote earlier in [A Product Manager's Self-Cultivation](/posts/product-manager-self-cultivation) when dealing with constant project pivots, change and noise are always the main theme of life. So you need a few things that stay constant. Abstractly, that's your mindset and your principles. Concretely, it's a laptop or handheld console you can open anytime, anywhere, to pick up unfinished work or a game, keep writing a half-done article, or continue exploring a topic, no matter where you happen to be.
+Since abruptly changing jobs and cities last year, my time and location have become much more flexible, which also means dealing with a lot more uncertainty. Just looking at where I work, sometimes I'm at the office, sometimes at home, sometimes in the car, sometimes at a cafe, sometimes even at a bar... Just like I wrote earlier in [A Product Manager's Self-Cultivation](/en/posts/product-manager-self-cultivation) when dealing with constant project pivots, change and noise are always the main theme of life. So you need a few things that stay constant. Abstractly, that's your mindset and your principles. Concretely, it's a laptop or handheld console you can open anytime, anywhere, to pick up unfinished work or a game, keep writing a half-done article, or continue exploring a topic, no matter where you happen to be.
 
 ![Working remotely by the beach in Bali on July 3](/images/posts/joe-recap-8-month-before/image-1.webp)
 
@@ -27,7 +27,7 @@ Working remotely by the beach in Bali on July 3
 
 This is actually something I mentioned in an earlier post and have been actively practicing: for tasks of the same type, do one at a time, stay fully immersed, and only move on to the next after it's done. Counterintuitively, you actually get more finished this way than by starting several things at once, whether it's games, books, or TV shows. All you really need to set up is a list, a playlist, and an app for running quick 30-minute countdowns.
 
-[Finishing One Thing Matters](/posts/importance-of-task-completion)
+[Finishing One Thing Matters](/en/posts/importance-of-task-completion)
 
 ### → Embracing the messy middle
 
@@ -51,11 +51,11 @@ One more big thing: I didn't expect AI to actually weave its way into my work an
 
 Ever since moving to Hangzhou last year, "Jiangsu-Zhejiang-Shanghai road trips" (a play on China's classic "free shipping in Jiangsu, Zhejiang, and Shanghai" phrase) has been my main theme. So far I've driven out from Hangzhou to Zhoushan, Ningbo, Huzhou, Taizhou, Jinhua, Qiandao Lake, Nanjing, Shanghai, Shaoxing, and more. Not every trip ends up with a travelogue, though I'd love to jot down my thoughts for all of them. Next time for sure.
 
-[Overcast Days on Dongji Island](/posts/dongji-island-tour-2022)
+[Overcast Days on Dongji Island](/en/posts/dongji-island-tour-2022)
 
-[A Day Trip to Shaoxing](/posts/shaoxing-one-day-trip-2023)
+[A Day Trip to Shaoxing](/en/posts/shaoxing-one-day-trip-2023)
 
-[Travel Notes from Taizhou](/posts/taizhou-travel-notes)
+[Travel Notes from Taizhou](/en/posts/taizhou-travel-notes)
 
 ## 4. Making my personal game library public
 
@@ -63,7 +63,7 @@ I recently made my [game library](https://houjoe.notion.site/d34dd37c78ba44c5abb
 
 Most of my gaming time over the past half year definitely went to *Tears of the Kingdom*, and even now it's only a temporary pause. I'm pretty sure I'll head back into Hyrule at some point in the second half of the year. That sense of satisfaction from pure exploration is hard to find in any other game.
 
-[*The Legend of Zelda: Tears of the Kingdom* Travelogue (Spoilers Ahead)](/posts/tears-of-the-kingdom-review)
+[*The Legend of Zelda: Tears of the Kingdom* Travelogue (Spoilers Ahead)](/en/posts/tears-of-the-kingdom-review)
 
 [God of War Ragnarök](https://houjoe.notion.site/59e08de7e95b4b2fa76e30d0c2a66a15?pvs=4)
 
@@ -81,6 +81,6 @@ I read way too few books in the first half of the year, mostly sticking to artic
 
 Not much more to say here: hard on the wallet, sure, but I'd still recommend them. I also have a post about my NAS sitting on my writing list. Consider that my promise.
 
-[Why I Don't Recommend Buying a Tesla](/posts/why-not-recommend-tesla)
+[Why I Don't Recommend Buying a Tesla](/en/posts/why-not-recommend-tesla)
 
-[Over a Year After Launch, I Finally Bought a Steam Deck](/posts/steam-deck-review)
+[Over a Year After Launch, I Finally Bought a Steam Deck](/en/posts/steam-deck-review)

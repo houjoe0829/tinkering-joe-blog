@@ -92,6 +92,6 @@ Even with all these rough edges, I'm still grateful for the shift AI has brought
 
 At this point, I can calmly face an AI that apologizes to me dozens of times a day. Alright, let's adjust the strategy and try again. Damn it.
 
-> By the way, I wrote the first draft of this post in Obsidian, then opened it directly in Cursor to let AI review it and suggest edits. After revising based on its feedback, I polished the final version right inside Cursor. I strongly recommend this combo. See [The Best Local AI Note-Taking Setup: Obsidian + Cursor](/posts/best-local-ai-note-taking-tools) for more.
+> By the way, I wrote the first draft of this post in Obsidian, then opened it directly in Cursor to let AI review it and suggest edits. After revising based on its feedback, I polished the final version right inside Cursor. I strongly recommend this combo. See [The Best Local AI Note-Taking Setup: Obsidian + Cursor](/en/posts/best-local-ai-note-taking-tools) for more.
 
 ![Diagram of the writing workflow for this post](/images/posts/ai-programming-the-hardest-20-percent/writing-process.webp)

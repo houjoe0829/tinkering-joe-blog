@@ -33,7 +33,7 @@ In reality, Chinese New Year in my hometown still runs on the exact same schedul
 
 I even added a line to my bucket list: one of these years, I want to stay back home all the way from the 20th day of the 12th lunar month to the Lantern Festival on the 15th day of the first lunar month.
 
-Actually, my hometown used to have its own special tradition on the 15th. Once the older kids (high schoolers) stopped getting that day off, the tradition died out. I wrote about it before in [**Memories: The Forgotten 15th-Day Tradition of Chasing the "Hairy Dog"**](/posts/memories-of-forgotten-mao-gou).
+Actually, my hometown used to have its own special tradition on the 15th. Once the older kids (high schoolers) stopped getting that day off, the tradition died out. I wrote about it before in [**Memories: The Forgotten 15th-Day Tradition of Chasing the "Hairy Dog"**](/en/posts/memories-of-forgotten-mao-gou).
 
 That the New Year spirit has faded is an undeniable fact. What's actually missing, though? That question had been nagging at me ever since I got home.
 

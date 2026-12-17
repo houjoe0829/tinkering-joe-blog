@@ -48,7 +48,7 @@ The other is "Writing is thinking." Plenty of ideas really are strokes of luck, 
 
 For gaming, 2023 was genuinely a year worth cheering for. Big titles kept dropping one after another, and the competition went through the roof. Even as a casual player, I could feel how much heart developers put into their games. The only problem is I can't clone myself, so I just have to play them one by one.
 
-- [**The Legend of Zelda: Tears of the Kingdom Travelogue (Spoilers)**](/posts/tears-of-the-kingdom-review): Even though plenty of people moved on to *Baldur's Gate 3*, *Tears of the Kingdom* is still my favorite. Hands down the freest open-world game out there. Every now and then I still get the itch to drop back into Hyrule and wander around.
+- [**The Legend of Zelda: Tears of the Kingdom Travelogue (Spoilers)**](/en/posts/tears-of-the-kingdom-review): Even though plenty of people moved on to *Baldur's Gate 3*, *Tears of the Kingdom* is still my favorite. Hands down the freest open-world game out there. Every now and then I still get the itch to drop back into Hyrule and wander around.
 - [Marvel's Spider-Man 2](https://www.notion.so/2-35aafb890fa64d08b5e1b8cde2fe5940?pvs=21): Never expected this to overtake *The Witcher 3* in my book, but the action is just too cool. A 28-hour cinematic ride that kept my adrenaline pumping.
 - [The Witcher 3](https://www.notion.so/3-2c04f670002241049611f6582cf6c6ba?pvs=21): An older game that I finally finished on my Steam Deck this year after dropping it twice before. Both the main story and side quests across the base game and DLCs left me wanting more.
 - [God of War Ragnarök](https://www.notion.so/59e08de7e95b4b2fa76e30d0c2a66a15?pvs=21): A rock-solid sequel. Not packed with huge surprises, sure, but its consistently high quality is more than enough, and it lands a great ending.
@@ -69,7 +69,7 @@ For gaming, 2023 was genuinely a year worth cheering for. Big titles kept droppi
 
 ### Trips of the year
 
-- [Thoughts on a 3,200+ km Road Trip Across South China](/posts/south-china-road-trip-review): That South China drive gave me the confidence to take on even longer road trips.
+- [Thoughts on a 3,200+ km Road Trip Across South China](/en/posts/south-china-road-trip-review): That South China drive gave me the confidence to take on even longer road trips.
 - An unexpected stop at Qiandao Lake: A spot I never shared on Twitter. After finishing a cycling trip around Qiandao Lake in April, I drove around aimlessly and stumbled onto a stretch of riverbed. It was exactly the kind of riverbed you picture in your head: lush green, quiet, and peaceful. Completely nameless, yet unforgettable.
 
 ![Qiandao Lake riverbed](/images/posts/2023-toys-recap/Untitled-5.webp)
@@ -84,7 +84,7 @@ For gaming, 2023 was genuinely a year worth cheering for. Big titles kept droppi
 
 - [Immersive Translate](https://immersivetranslate.com/): A browser extension that works with Google Translate, Microsoft Translator, or ChatGPT. It completely blows Caiyun Xiaoyi (the translation tool I mentioned before) out of the water. Whether it's reading English web pages, YouTube subtitles, or EPUB files, the results are fantastic. Made me believe all over again that the world is flat.
 
-- Quantumult X: There are plenty of tools for getting onto the open internet, and I just picked one to learn inside out. Quantumult X is one of the best-value options out there, and a core piece of my infrastructure for mental freedom. [The Simplest Proxy Setup: Quantumult X](/posts/quantumult-x-guide)
+- Quantumult X: There are plenty of tools for getting onto the open internet, and I just picked one to learn inside out. Quantumult X is one of the best-value options out there, and a core piece of my infrastructure for mental freedom. [The Simplest Proxy Setup: Quantumult X](/en/posts/quantumult-x-guide)
 
 ![Software of the year](/images/posts/2023-toys-recap/Untitled-6.webp)
 
@@ -92,11 +92,11 @@ For gaming, 2023 was genuinely a year worth cheering for. Big titles kept droppi
 
 - **Sony WH-1000XM5 Headphones**: At home, in the office, or on the road, the moment I put these on, the workday begins. The ultimate productivity companion.
 
-- **Steam Deck**: With the Steam Deck, a whole bunch of games suddenly became playable. You can jump into a game anytime, anywhere: *The Witcher 3* in the car, in a hotel room, even at a bar. [**Finally Got a Steam Deck More Than a Year After Launch**](/posts/steam-deck-review)
+- **Steam Deck**: With the Steam Deck, a whole bunch of games suddenly became playable. You can jump into a game anytime, anywhere: *The Witcher 3* in the car, in a hotel room, even at a bar. [**Finally Got a Steam Deck More Than a Year After Launch**](/en/posts/steam-deck-review)
 
 - **Xiaomi Mijia Robot Vacuum-Mop 1S**: I actually forgot to include this one at first, purely because it just quietly gets the job done. It has already cleaned our place more than 130 times; all I do is swap the water and empty the dirty tank once a week. Sure, it can't reach every single corner, but it has made a massive difference in keeping the place tidy, especially with floor dust and cat hair.
 
-- **ZSpace NAS**: I already mentioned this Chinese consumer NAS in last year's roundup, but it's showing up in my daily life more and more. Pretty much all the shows and movies I watch are downloaded locally now, especially after getting a 4K TV. My collection of 4K Blu-ray rips keeps growing, and I never have to worry if the internet goes down. Recently, I moved my music listening over to the NAS too. The online environment keeps getting worse, with more and more things disappearing or songs suddenly vanishing overnight. [NAS Private Cloud: A Must-Have for Watching Movies in China](/posts/nas-private-cloud-guide)
+- **ZSpace NAS**: I already mentioned this Chinese consumer NAS in last year's roundup, but it's showing up in my daily life more and more. Pretty much all the shows and movies I watch are downloaded locally now, especially after getting a 4K TV. My collection of 4K Blu-ray rips keeps growing, and I never have to worry if the internet goes down. Recently, I moved my music listening over to the NAS too. The online environment keeps getting worse, with more and more things disappearing or songs suddenly vanishing overnight. [NAS Private Cloud: A Must-Have for Watching Movies in China](/en/posts/nas-private-cloud-guide)
 
 ![Hardware of the year](/images/posts/2023-toys-recap/Untitled-7.webp)
 

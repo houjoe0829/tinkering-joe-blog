@@ -7,7 +7,7 @@ draft: false
 title: ""
 ---
 
-今日は自分の[日常ツールキット](/posts/current-software-hardware-toolkit)を更新した。
+今日は自分の[日常ツールキット](/ja/posts/current-software-hardware-toolkit)を更新した。
 
 OpenAI が新しく出した ChatGPT Atlas も含めて、AI ブラウザを一通り試してみたけれど、やっぱり細部の作り込みが一番丁寧なのは Dia だった。どうでもいい小さな粗はいくつかあるものの、使い心地が本当にいい。特に最近追加された Hide Tabs 機能が気に入っていて、オンにすると没入感たっぷりにウェブを見られる。
 

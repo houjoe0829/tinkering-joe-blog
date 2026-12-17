@@ -92,6 +92,6 @@ AI のブラックボックスな生成方式も修正を不安定にしてい�
 
 今では、一日に何十回も謝ってくる AI にも動じなくなりました。よし、作戦を立て直してもう一回やりましょう。ちくしょう。
 
-> ちなみに、この記事はまず Obsidian で下書きを書き上げ、そのまま Cursor で開いて AI にレビューと修正案を出してもらい、それを参考に手直ししながら Cursor 上で最終版まで仕上げました。この組み合わせは本当におすすめです。詳しくは[『最高のローカル AI ノート環境：Obsidian + Cursor』](/posts/best-local-ai-note-taking-tools)をご覧ください。
+> ちなみに、この記事はまず Obsidian で下書きを書き上げ、そのまま Cursor で開いて AI にレビューと修正案を出してもらい、それを参考に手直ししながら Cursor 上で最終版まで仕上げました。この組み合わせは本当におすすめです。詳しくは[『最高のローカル AI ノート環境：Obsidian + Cursor』](/ja/posts/best-local-ai-note-taking-tools)をご覧ください。
 
 ![この記事の執筆フロー図](/images/posts/ai-programming-the-hardest-20-percent/writing-process.webp)

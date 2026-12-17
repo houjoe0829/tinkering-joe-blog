@@ -14,7 +14,7 @@ author: "Joe"
 > - Apple devices only. No Windows or Android support.
 > - The whole setup boils down to two parts: a proxy client (Shadowrocket) + overseas proxy servers.
 > - The best insurance is still subscribing to two different providers so you have a fallback. Of course, the more the better.
-> - If you already use Quantumult X, check out [The Minimalist Proxy Setup: Quantumult X](/posts/quantumult-x-guide).
+> - If you already use Quantumult X, check out [The Minimalist Proxy Setup: Quantumult X](/en/posts/quantumult-x-guide).
 
 ![Shadowrocket running on Mac](/images/posts/shadowrocket-guide/image1.webp)
 

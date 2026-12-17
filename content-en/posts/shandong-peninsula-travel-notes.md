@@ -11,7 +11,7 @@ It's been quite a while since our trip to the Shandong Peninsula at the end of M
 
 Then again, Hangzhou recently hit its deeply annoying plum rain season. Outdoor plans dropped off a cliff, which forced me to finally clear out my inbox of lingering to-dos, including writing up this Shandong trip.
 
-This Shandong Peninsula loop was our second regional road trip. If you've been following my updates, you might remember the last one through South China: [Over 3,200 Kilometers Driving Through South China: Some Reflections](/posts/south-china-road-trip-review)
+This Shandong Peninsula loop was our second regional road trip. If you've been following my updates, you might remember the last one through South China: [Over 3,200 Kilometers Driving Through South China: Some Reflections](/en/posts/south-china-road-trip-review)
 
 Same duration as last time, nine days. It was originally meant to be a bit of desensitization training for longer trips, until my wife said she was tired partway through, so we skipped Jinan, Tai'an, and Zaozhuang and headed straight south.
 

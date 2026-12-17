@@ -126,7 +126,7 @@ hideMeta: true
 <p class="toolkit-description">日々使っているソフトウェアとハードウェアを定期的に棚卸しして、断捨離と余計なノイズ削減に役立てています。</p>
 
 <div class="bento-container toolkit-cards">
-  <a href="/posts/current-software-hardware-toolkit/" class="bento-card software toolkit-card">
+  <a href="/ja/posts/current-software-hardware-toolkit/" class="bento-card software toolkit-card">
     <div class="card-content">
       <div class="card-icon">📱</div>
       <h3>ソフトウェア</h3>
@@ -135,7 +135,7 @@ hideMeta: true
     </div>
   </a>
 
-  <a href="/posts/current-software-hardware-toolkit/#硬件部分" class="bento-card hardware toolkit-card">
+  <a href="/ja/posts/current-software-hardware-toolkit/#硬件部分" class="bento-card hardware toolkit-card">
     <div class="card-content">
       <div class="card-icon">💻</div>
       <h3>ハードウェア</h3>

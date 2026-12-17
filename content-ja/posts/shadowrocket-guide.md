@@ -14,7 +14,7 @@ author: "Joe"
 > - Apple 製品専用の方法です。Windows や Android には対応していません
 > - プロキシ環境 ＝ プロキシアプリ（Shadowrocket）＋ 海外サーバー回線
 > - 一番確実な保険は、やはり 2 社以上の回線を契約しておくことです。リスク分散になりますし、もちろん多ければ多いほど安心です
-> - Quantumult X をお持ちの方は [もっともシンプルなプロキシ環境：Quantumult X](/posts/quantumult-x-guide) もあわせてご覧ください
+> - Quantumult X をお持ちの方は [もっともシンプルなプロキシ環境：Quantumult X](/ja/posts/quantumult-x-guide) もあわせてご覧ください
 
 ![Mac での画面表示](/images/posts/shadowrocket-guide/image1.webp)
 
