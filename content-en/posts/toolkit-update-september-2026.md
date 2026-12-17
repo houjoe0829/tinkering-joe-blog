@@ -15,7 +15,7 @@ Toolkit page →: https://houjoe.me/posts/current-software-hardware-toolkit/
 
 If I had to sum it up in one line, Obsidian is the backbone of all these changes.
 
-## How I Use AI Has Changed
+## How I use AI has changed
 
 I barely touch the official desktop apps from any of the AI agent vendors anymore.
 
@@ -43,7 +43,7 @@ Over time, my phone has actually become a more interesting place to use AI. A lo
 
 Right now, my AI chats are probably split about 40/60 between phone and computer.
 
-## How I Take Notes Has Changed
+## How I take notes has changed
 
 I used to juggle a whole stack of note-taking tools: Notion + Day One + Whimsical. Now I've moved everything to Obsidian. Honestly, all I really care about is that folder of plain, universal Markdown files sitting locally on my machine.
 
@@ -55,7 +55,7 @@ Journaling is also part of my daily routine, so I built a plugin called [Spark M
 
 Even diagramming happens right inside my notes now. Drawing flowcharts by hand is pretty much a thing of the past. I have AI generate them in Mermaid, and use ASCII for wireframes. Both can be edited as plain text and rendered directly in Markdown, with no need to open a separate drawing app.
 
-## Hooked on DIYing My Own Little Tools
+## Hooked on DIYing my own little tools
 
 Beyond AI agents and notes, building small everyday tools has become part of the fun. Some grow slowly on my own machine, a few eventually ship as real products, and most just live inside my Obsidian as plugins.
 
@@ -83,11 +83,11 @@ Outside of Obsidian plugins, I've also shipped a few DIY tools publicly:
 - [Copy URL](https://copyurl.houjoe.me/), a Chrome extension for copying browser links in different formats.
 - [OmniAudio](https://omniaudio.info/), a tool that turns articles into a private podcast feed in one click, handy for listening on the go.
 
-## Other Tools
+## Other tools
 
 Of course, the updates to my toolkit aren't just about Obsidian, and they aren't just software either.
 
-### The King of Voice Input: Typeless
+### The king of voice input: Typeless
 
 Every few days on Twitter, some new open-source project or "budget alternative" pops up, yet none of them have come close to knocking Typeless off its throne for me.
 
@@ -143,7 +143,7 @@ On my recent road trip, I brought the PS5 Slim along with a portable monitor, al
 <em>Playing PS5 in a hotel room</em>
 </div>
 
-### Travel Coffee Tumbler: Black+Blum
+### Travel coffee tumbler: Black+Blum
 
 Ever since getting back from my road trip in Yunnan, a homemade iced Americano every day has become a habit. And whenever a drinking habit changes, the gear inevitably changes with it, so I went hunting for the right insulated travel tumbler.
 
@@ -153,7 +153,7 @@ In the end, I tracked down this cup from a fairly niche UK brand. My daily routi
 
 <img src="/images/posts/toolkit-update-september-2026/coffee-travel-cup.webp" alt="Travel coffee tumbler" style="width: 290px; max-width: 100%; margin: 1rem auto;" />
 
-### Xiaomi Magnetic Speaker
+### Xiaomi magnetic speaker
 
 I buy speakers almost as often as I buy water cups, mostly because I listen to podcasts all the time.
 

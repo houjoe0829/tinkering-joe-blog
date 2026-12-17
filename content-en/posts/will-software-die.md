@@ -15,7 +15,7 @@ Let's not reduce ourselves to binary creatures...
 
 The tide really is going out. The impact of Agents and AI Coding on software is very real. I also want to figure out for myself: once the water recedes, what's actually disappearing or getting replaced, and what's simply surviving in a different form?
 
-## Software Is Being Deconstructed
+## Software is being deconstructed
 
 The needs are still the same needs, but software no longer has to take the shape we're used to.
 
@@ -31,7 +31,7 @@ The other is evolutionary: existing software steadily absorbing model capabiliti
 
 Whether native or evolutionary, both paths push toward the same question: does the closed product shell around software still need to exist?
 
-## Code Has Gotten Cheap
+## Code has gotten cheap
 
 This is probably the most direct shockwave from AI Coding.
 
@@ -47,7 +47,7 @@ The way we used to use software was like buying furniture: you pick one piece, p
 
 The supply side is shifting too. A specialized tool for a niche profession, or "personal software" tailored to one person's exact workflow, used to have an audience too small to support a team, so nobody bothered building it. Today a solo developer can put it together in a few days and keep iterating on it. Maybe, for the first time, needs that were long ignored for being "not big enough" finally have a chance to be served properly.
 
-## Which Software Will Disappear First?
+## Which software will disappear first?
 
 Here's a hot take: the easier something is to describe accurately in natural language, the easier it is for AI to replace.
 
@@ -63,7 +63,7 @@ Probably the kind where even practitioners themselves can't clearly explain how 
 
 There's another type too, not hard to explain, just impossible to finish explaining. Filing taxes looks rule-based on paper, yet tax laws change every year, local rules vary everywhere, and there's a huge gray area of policy interpretation. The moat for software like this isn't feature complexity. It's that the underlying knowledge keeps shifting and depends heavily on context, where a tiny slip leads to real mistakes.
 
-## Tools and Products Are Two Different Things
+## Tools and products are two different things
 
 People have been confusing tools and products for a long time.
 
@@ -81,7 +81,7 @@ AI Coding really has lowered the cost of going from zero to something that runs,
 - By the Nth iteration, can the system still stay understandable?
 - Once user scale takes off, can the data and experience still stay consistent?
 
-## After the Tide Goes Out, the Ocean Is Still There
+## After the tide goes out, the ocean is still there
 
 Software won't die. What's dying is a certain way of building software, and a certain logic of making money from it. Products that rely on piling up features for a competitive edge, and tools with no data accumulation, no relationship network, and no tacit judgment, are sooner or later losing their reason to exist. That's not a tragedy. It's just an accelerated shakeout.
 

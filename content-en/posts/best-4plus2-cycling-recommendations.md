@@ -32,7 +32,7 @@ Here's my ranking of the best routes I've ridden over the last year or two.
 
 # Best Practices for 4+2
 
-## Step 1: Get the Bike in the Car
+## Step 1: get the bike in the car
 
 Pulling off 4+2 is both simple and not so simple.
 
@@ -68,7 +68,7 @@ In the end, a custom storage box made for Dahon folding bikes saved me. Search f
 
 ![image.png](/images/posts/best-4plus2-cycling-recommendations/image%202.webp)
 
-## Step 2: Keep Your Riding Setup Minimal
+## Step 2: keep your riding setup minimal
 
 My go-to riding outfit is a quick-dry tee and Crocs. It keeps cycling casual, spontaneous, and simple. Grab a bottle of water, and you're basically good to go.
 

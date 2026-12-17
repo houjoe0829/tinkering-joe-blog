@@ -21,7 +21,7 @@ Between those two states lies a wide gap.
 
 Vibe Coding has dramatically lowered the cost of going from zero to a working prototype. But it also introduces a subtle blind spot: the moment a demo runs, it's way too easy to underestimate the time and systematic work that still lie ahead.
 
-## Time Spent in the Long Tail
+## Time spent in the long tail
 
 Because of my job, I've been forced to pay close attention to note-taking and document editors for years. Here's a hot take: a document editor, even a simple Markdown one, can't really serve a large user base without at least a year and a half of polish. Before that, it's just a toy. In other words, if you're thinking about building a note-taking or document product, the best time to start was a year and a half ago. The second best time is now.
 
@@ -35,7 +35,7 @@ I used to think turning a demo into a product meant layering things on top of wh
 
 A demo answers: can this flow work? A product answers: in most real, messy, unpredictable situations, can it reliably help users get their job done, and keep evolving? On the surface, those two things look one step apart. In reality, they're two completely different battlefields.
 
-## What Happens Between 60 and 95?
+## What happens between 60 and 95?
 
 I like using a 100-point scale to think about this.
 
@@ -49,7 +49,7 @@ Intuitively, the way to keep things under control is subtraction. Yet that's the
 
 Between 80 and 95, visible improvements get rarer, and more effort goes into things nobody notices until they're missing. Smooth cross-device sync, staying light and snappy even with huge amounts of data: users can't always articulate these things, but they can feel them. Usually you have to break them down into fine-grained dimensions and polish them layer by layer. Work like this is hard to spot and rarely brings a rush of accomplishment. You're just taking something that already looks fine and making it far more solid.
 
-## The Minimum MVP to Cross the Gap
+## The minimum MVP to cross the gap
 
 To be honest, staring at a battered, half-broken product is pretty much daily life at work. Sometimes you even run into a mess so rough you don't know where to start.
 
@@ -65,7 +65,7 @@ Now, with AI Coding, that pace has gotten a little wild. Before, even if you not
 
 By the time it actually reaches outside users, at the very least, it's no longer a raw, freshly bolted-together prototype.
 
-## A Final Thought
+## A final thought
 
 Here's an even bleaker truth. Everything I just wrote, from grinding through the long tail to dog fooding to AI-accelerated iteration loops, really only answers one question: how to build a good product. And building a good product is only the ticket to get on the field.
 

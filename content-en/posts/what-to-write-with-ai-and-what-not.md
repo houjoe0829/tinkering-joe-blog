@@ -15,7 +15,7 @@ Honestly, AI does a pretty good job at every single one. So good, in fact, that 
 
 To figure out where the boundary sits between what I let AI do and what I don't, I had to start by splitting text work into two buckets: solution-oriented writing and expressive writing. Their goals are completely different, and that's what decides how far AI gets to step in.
 
-## Letting AI Write Product Specs
+## Letting AI write product specs
 
 The goal of solution-oriented writing is thorough thinking and airtight logic. It's also the place where personal voice matters the least.
 
@@ -48,7 +48,7 @@ Better yet, it finally lets you pick your own model instead of forcing you to us
 
 Another nice bonus with Notion AI is that it works well on both phone and iPad, with a very consistent experience. Tedious formatting chores I used to avoid on my phone can now be handled quickly just by talking to it.
 
-### Step 1: Using Past Accumulation as Starting Context
+### Step 1: using past accumulation as starting context
 
 With Notion AI, all my past accumulation feels like it's been woken back up.
 
@@ -56,7 +56,7 @@ Previously, templates, research notes, and half-baked drafts sitting in folders 
 
 Just by referencing that context, AI quickly aligns with my standards and mental models, turning a fuzzy initial idea into a well-structured first draft that still carries my personal imprint.
 
-### Step 2: Cutting Down on Avoidable Mistakes
+### Step 2: cutting down on avoidable mistakes
 
 To be frank, if you just ask AI to generate content outright, it doesn't just make mistakes; it'll make stuff up with a completely straight face.
 
@@ -68,7 +68,7 @@ There is one practical trick here, though: work on one section at a time.
 
 You really can't expect to dump an entire document on it and get back spotless feedback. The smaller the chunk, the sharper its eyes get. Checking for gaps means going section by section, paragraph by paragraph.
 
-### Step 3: Offloading the Grunt Work of Formatting
+### Step 3: offloading the grunt work of formatting
 
 Looking through Notion AI's deep thinking logs, I noticed it seems to wrap each formatting action as its own standalone "tool." That means the old Format Painter from Word is basically history. Now I can just say what layout I want and batch-adjust formatting across the board.
 
@@ -76,7 +76,7 @@ In my own docs, my favorite structured formats are simple tables and Databases. 
 
 After a final round of fine-tuning together with AI, the spec is pretty much ready to ship.
 
-### Step 4: Creating Even More Accumulation
+### Step 4: creating even more accumulation
 
 And that closes the loop nicely.
 
@@ -88,7 +88,7 @@ AI really has gotten this compounding flywheel spinning. As the backlog grows, e
 
 ![Flywheel effect diagram](/images/posts/what-to-write-with-ai-and-what-not/flywheel-effect.webp)
 
-## Letting AI Write Code
+## Letting AI write code
 
 AI has basically become my 3D printer for software.
 
@@ -110,7 +110,7 @@ Things like the browser extension [CopyURL](https://copyurl.houjoe.me/zh-CN/), b
 
 In the coding world, even though AI generates 100% of the characters, I still stick to a product manager's workflow: write a clear spec first, then break it into steps for AI to execute. That "build an app from a single prompt" claim is pure nonsense too, honestly.
 
-## Not Letting AI Write Blog Posts
+## Not letting AI write blog posts
 
 Just like what you're reading right now, I barely let AI touch my blog writing.
 
@@ -122,7 +122,7 @@ If you skip that painful but necessary process and jump straight to a spotless A
 
 Of course, that doesn't mean I reject AI's input altogether. Every now and then I'll ask AI to suggest better phrasing, treating it like a writing coach to help me step outside my usual vocabulary bubble.
 
-## Closing Thoughts
+## Closing thoughts
 
 So what should our attitude toward AI be? I don't really know. It's changing by the day, and it varies from person to person anyway.
 

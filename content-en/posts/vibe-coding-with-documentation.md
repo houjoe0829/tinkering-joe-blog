@@ -18,7 +18,7 @@ These days, keeping docs right inside the repo is a no-brainer. Even for private
 
 Based on what I've learned recently, I redesigned how README and docs split the work. It's just my own experiment and probably won't fit everyone, though it might give you a few ideas.
 
-## Splitting the Work: README vs. docs
+## Splitting the work: README vs. docs
 
 - **README.md**: The repo's front door, covering the overview, environment setup, directory map, and doc rules. It's the public face of the project and a quick-start guide for your future self.
 - **docs/**: The repo's knowledge base, holding product vision, settled requirements, work-in-progress plans, and bug logs. It's the internal archive for every decision and lesson tied to the product and its implementation.
@@ -47,9 +47,9 @@ How they relate:
 - `bugs/` → Bug logs (with status tags)
 - Clear naming convention: `[status] short-description.md`
 
-## Designing the docs Knowledge Base
+## Designing the docs knowledge base
 
-### 📂 Directory Layout
+### 📂 Directory layout
 
 ```
 docs/
@@ -59,7 +59,7 @@ docs/
 ├── bugs/        # Tricky bug logs and their solutions
 ```
 
-### 📝 Naming Convention
+### 📝 Naming convention
 
 ```
 [status] short-description.md
@@ -77,7 +77,7 @@ docs/
 - staging/[solved]data-cleaning-logic.md
 - bugs/[abandoned]proxy-auth-bug.md
 
-### 🔄 Document Lifecycle
+### 🔄 Document lifecycle
 
 1. New requirement → Write to `staging/[open] xxx.md`
 2. Plan finished and settled → Move / merge into `specs/`, mark original file `[solved]` or delete it

@@ -508,6 +508,15 @@ pre code {
   vertical-align: -0.12em;
 }
 
+/* Sky Eye list page thumbnail spacing */
+.post-entry .entry-thumbnail {
+  margin-bottom: 16px;
+}
+
+.post-entry .entry-thumbnail img {
+  display: block;
+}
+
 @media screen and (max-width: 767px) {
   .content-nav {
     flex-direction: column;

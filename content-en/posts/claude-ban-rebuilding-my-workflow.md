@@ -23,17 +23,17 @@ What I really wanted, however, wasn't just plugging in a few more LLMs. I wanted
 
 From how it feels in practice right now, I'm basically back to where I was before, and I no longer have to worry about one or two providers going down and halting my ability to ship work.
 
-## Everyday AI Chat Feels Pretty Much the Same
+## Everyday AI chat feels pretty much the same
 
 I barely use standalone chat-only AI apps anymore. Lots of products like splitting chatting, coding, and working into separate entry points, whereas I just route everything through my agent. The replies are a bit slower, sure, but the quality is higher. Plus, cutting down on pointless choices brings its own little relief, since I'm tired of making decisions that don't really matter. To me, chatting and getting work done don't need a hard wall between them. Sometimes a casual chat turns straight into doing the work, and talking an idea through before jumping in is a pretty good habit anyway.
 
-## Coding Still Has a Bit of a Gap
+## Coding still has a bit of a gap
 
 Claude really is more effortless here.
 
 Whether I'm tinkering with my own tools or shipping a product, I don't know how to code myself, and previously I relied entirely on Claude to turn those ideas into working software. Comparing them side by side, Codex isn't far behind at all; it just takes a few more back-and-forth turns and a bit more time. And if I ever genuinely get stuck, I can still call in Claude via Cursor as backup. Conveniently, Grok bot worked so well recently that I ended up signing up for Cursor's lowest starter tier anyway.
 
-## The Hardest Part Is Design.
+## The hardest part is design.
 
 Even though I'm only a PM, my deliverables often involve design, sometimes interactive prototypes and sometimes the final design output itself. Even when something will eventually be coded, I'd much rather iterate on a prototype first. Tweaking directly in code is slow and expensive; trying a few rounds in a prototype first saves both tokens and time.
 

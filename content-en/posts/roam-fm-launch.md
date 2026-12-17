@@ -21,13 +21,13 @@ To me, that's a pretty concrete picture of what roaming the world feels like.
 
 As a small milestone, I figured I'd document how this tool went from zero to one. You know, the kind nobody asked for, where I just go ahead and share it anyway, haha.
 
-## Outdated Radio, Still Close to My Heart
+## Outdated radio, still close to my heart
 
 It's a cliché story, I know, but I really do love radio. Back in 2014, I left my old radio at my parents' place because I couldn't stand how traditional late-night broadcasts were getting taken over by awkward medicine ads. Then a couple of years ago, I stumbled upon Radio Garden, a website where you can tune in to radio stations all over the planet on a spinning globe. That was the earliest inspiration for Roam FM. Even though you had to click around manually in a browser, the joy of exploring the world's sounds was genuinely captivating.
 
 ![Screenshot of the Radio Garden website showing global radio stations on a 3D globe](/images/posts/roam-fm-launch/CleanShot_2026-01-16_at_2158422x.webp)
 
-## An Accidental Byproduct on My NAS
+## An accidental byproduct on my NAS
 
 ![Early prototype interface of the focus timer and radio tool running in a NAS Docker container](/images/posts/roam-fm-launch/159f0000-541e-4758-a920-2c4f7c29bf0b.webp)
 
@@ -39,7 +39,7 @@ To my surprise, I ended up liking this "side feature" way more than the focus ti
 
 So I kept "beta testing" it on my NAS for a month or two. During that time, I kept tweaking those deceptively simple randomization rules and adding more stations. Bit by bit, it grew from a bare-bones script into something with real life to it, until I finally decided to hatch it out of my NAS for good.
 
-## 100% AI Coding
+## 100% AI coding
 
 To be honest, as a product manager who can't code, it takes a bit of courage to publicly admit, "This was built with AI coding." In a lot of people's eyes, AI-written code basically equals a "toy." Luckily, Roam FM really is a "toy" meant for company and atmosphere, which took a lot of the pressure off.
 
@@ -57,7 +57,7 @@ Looking back now, version one really was ugly.
 
 ![Screenshot of the first version of Roam FM](/images/posts/roam-fm-launch/CleanShot_2026-01-13_at_2340282x.webp)
 
-## An Unfinished "App Store Launch"
+## An unfinished "App Store launch"
 
 Once the code was done, the real challenge began.
 
@@ -71,7 +71,7 @@ Thankfully, there's always another way out. Among the backup options, I landed o
 
 Even without the App Store, notarizing and packaging a Mac app still requires an Apple Developer account anyway, so it didn't feel like a waste.
 
-## Wrapping Up
+## Wrapping up
 
 Either way, this little toy is finally out in the world.
 

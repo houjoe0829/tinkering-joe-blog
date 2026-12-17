@@ -19,7 +19,7 @@ Once an organization is no longer handing you "certainty," you have to build you
 
 ## Software
 
-### Life Management: TickTick
+### Life management: TickTick
 
 TickTick makes this list every single year, because it's basically the backbone of my daily life.
 
@@ -27,7 +27,7 @@ It's not that I have too many tasks to manage. It's that distractions keep multi
 
 Then I start a focus timer and work for thirty minutes...
 
-### Personal Site: houjoe.me
+### Personal site: houjoe.me
 
 ![Screenshot of my personal site](/images/posts/2025-gadget-review/CleanShot_2026-01-01_at_1916382x.webp)
 
@@ -37,7 +37,7 @@ Having my own site helped a ton. Because the output format is completely customi
 
 And the only thing this site actually costs me is the domain name. The data is hosted on GitHub for free, and it's deployed on Cloudflare, also free. If you don't care about a custom domain, you can even skip that cost.
 
-### Breaking the Ice with Japanese: Duolingo
+### Breaking the ice with Japanese: Duolingo
 
 ![Screenshot of Duolingo Japanese streak](/images/posts/2025-gadget-review/IMG_3196.webp)
 
@@ -47,7 +47,7 @@ Learning Japanese was also on my 2025 plan, sparked by [my first-ever trip to Ja
 
 At first I was super ambitious, followed a study plan, barely dragged myself through hiragana and katakana, and went straight from "getting started" to "giving up." Once I switched to Duolingo, the upside was obvious right away. Its rigor might be questionable, sure, but the emotional payoff is spot on: daily streaks, friend leagues. At the very least, in 2025 I actually got past the basics of listening, speaking, and reading Japanese.
 
-### More Than Just Meetings: Tencent Meeting
+### More than just meetings: Tencent Meeting
 
 Working from home obviously requires an online meeting tool, yet what made me like Tencent Meeting was actually how I used it outside of work.
 
@@ -57,7 +57,7 @@ Voice also carries way more bandwidth than text. You exchange more information, 
 
 Plenty of friends who know me well have received my Tencent Meeting invites. I don't just hit them with a WeChat voice call, mainly because of scheduling and reminders. Calling someone out of the blue basically feels rude these days, yet most people don't really use calendars. A scheduled invite acts as a small commitment and sends an automatic reminder right before it starts. Just right.
 
-### Faster Communication: Voice Input
+### Faster communication: voice input
 
 ![Screenshot of voice input tool](/images/posts/2025-gadget-review/CleanShot_2026-01-01_at_2323052x.webp)
 
@@ -65,7 +65,7 @@ Doubao Input (ByteDance's AI keyboard) genuinely raised voice typing to a level 
 
 On Mac, I use another app called Shandianshuo, a free local voice-to-text tool. I used to make fun of Smartisan TNT (that famously mocked voice-first workstation demo from years ago), and now here I am dictating everything every single day. Typing is just too slow. I don't want output bandwidth to be the bottleneck in how I communicate.
 
-### Writing Partner: Notion AI
+### Writing partner: Notion AI
 
 ![Screenshot of Notion AI](/images/posts/2025-gadget-review/CleanShot_2026-01-01_at_2336562x.webp)
 
@@ -77,7 +77,7 @@ I have a README specifically for "anxiety." Whenever my mood goes sideways, I go
 
 Here's another example from just today. In my personal finance README, I had Notion AI organize my housing provident fund loan and commercial mortgage details from screenshots into a single note. Later I got a text message about an interest rate change on the provident fund loan. In the past, I couldn't make heads or tails of it, had no idea what it meant, and didn't even know who to ask. Now I just paste the text into Notion AI, and with all that saved context, it tells me roughly how much less I'll pay each month and why.
 
-### AI Coding: Moving to Claude Code
+### AI coding: moving to Claude Code
 
 ![Screenshot of Claude Code](/images/posts/2025-gadget-review/CleanShot_2025-12-31_at_1958192x.webp)
 
@@ -91,7 +91,7 @@ On top of that, tools like Cursor are mainly about coding, which makes them grea
 
 ![Screenshot of the Claude Code interface](/images/posts/2025-gadget-review/CleanShot_2026-01-01_at_1621212x.webp)
 
-### Witness to My 4+2 Cycling: Strava
+### Witness to my 4+2 cycling: Strava
 
 <img src="/images/posts/2025-gadget-review/IMG_3322.webp" alt="Cycling photo" style="width: 50%; display: block; margin: 0 auto;" />
 
@@ -101,7 +101,7 @@ After refining my 4+2 cycling setup (driving out with the bike in the car) and p
 
 That said, Strava has its quirks here: it's a bit of a hassle to download in China and takes some extra effort to set up.
 
-### Wandering Through Radio Stations: Roam FM
+### Wandering through radio stations: Roam FM
 
 ![Screenshot of Roam FM](/images/posts/2025-gadget-review/image.webp)
 
@@ -113,13 +113,13 @@ The website is [https://roamfm.app/](https://roamfm.app/), free to use.
 
 ## Hardware
 
-### Mobile Office: M4 MacBook Air
+### Mobile office: M4 MacBook Air
 
 When it comes to upgrading gear, I don't skimp on the machine I work on every single day. Even a small upgrade adds up when you feel it daily. Switching my main laptop from a MacBook Pro to the M4 MacBook Air made my backpack feel a full pound lighter right away, and the battery life holds up even better. Working from anywhere feels noticeably easier now.
 
 Plus, it has more than enough power to handle medium-intensity development without breaking a sweat.
 
-### Eye in the Sky: DJI Mini 5 Pro
+### Eye in the sky: DJI Mini 5 Pro
 
 ![Screenshot of Eye in the Sky panoramic view](/images/posts/2025-gadget-review/CleanShot_2026-01-01_at_2345022x.webp)
 
@@ -133,7 +133,7 @@ After my DJI Mavic Air 2 of five years flew away and got lost, I replaced it wit
 
 You feel the leap in tech the second you pick it up. While outperforming the Mavic Air 2 in image quality, the Mini 5 Pro weighs about the same as a single Mavic battery. That difference in hand feels almost unreal. Add Type-C charging on top, and on 4+2 cycling trips, tossing a power bank in my bag means I barely have to worry about battery life.
 
-### Solving Battery Anxiety: Anker Power Bank
+### Solving battery anxiety: Anker power bank
 
 Again, this one is for working on the go.
 
@@ -141,13 +141,13 @@ As I started heading out more often, a 10,000 mAh power bank just couldn't keep 
 
 This time I went straight for the 25,000 mAh Anker power bank. Big capacity, fast recharge, and high output (100W). Carrying it around immediately gives me a carefree, bring-it-on feeling whenever I'm out and about.
 
-## One Complaint
+## One complaint
 
 If this were all praise, it wouldn't feel real. Truth is, I also bought plenty of useless stuff this year. Some I returned right away, some I later resold on Xianyu (China's secondhand marketplace). Still, there's one thing sitting at home steadily collecting dust: the Nintendo Switch 2.
 
 This is probably the most useless thing I bought in 2025. We all trust Nintendo's game-making chops, yet aside from *Donkey Kong*, everything else this year felt pretty boring. In what plenty of people are calling a banner year for gaming, the only game I actually loved was *Clair Obscur: Expedition 33*.
 
-## Wrapping Up
+## Wrapping up
 
 Going through this list, it just hit me: what these tools really gave me wasn't efficiency, it was a sense of order. In a daily life where uncertainty and complexity keep piling up, they let me keep both life and work moving along, a little calmer, and a little more fearless.
 

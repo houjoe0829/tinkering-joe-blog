@@ -37,7 +37,7 @@ The melodramatic, chuunibyou-style story was another real hurdle for me. I've bo
 
 One more quirk: in most conversations, characters just stand stiffly in place. That leads to a pretty "amusing" routine where, before every single chat, the protagonist awkwardly walks step by step onto a fixed spot on the floor before speaking...
 
-## Finally, a Few Favorite Moments From the Game:
+## Finally, a few favorite moments from the game:
 
 What got my blood pumping the most were the giant banyan tree gauntlets, clearing three straight rounds of combat to Buddhist-sutra rap. Right behind that was the three-round duel against the young master of the Order before entering Pang Town. And of course the lion-dance boss fight from the trailers: the moment the Cantonese vocals kick in, it feels straight out of an old *Once Upon a Time in China* Wong Fei-hung movie.
 

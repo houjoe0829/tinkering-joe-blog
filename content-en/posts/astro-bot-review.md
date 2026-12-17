@@ -13,7 +13,7 @@ As I was getting ready to wrap up this game, I looked it up and realized Sony's 
 
 It took me 21 hours to beat, spread over a little under two weeks. Just a genuinely joyful game. Of course, part of that joy also came from buying a PS5 again (even if it's just the Slim model).
 
-## The Game Itself
+## The game itself
 
 In one sentence, it's "Sony's *Super Mario Odyssey*." It's a sandbox-style 3D platformer, super chill in the early stages, with every level having its own distinct vibe and barely any penalty for dying. The reason it feels like *Odyssey* is that you keep picking up different character abilities throughout the stages. Both the abilities and the levels themselves are full of tributes to Sony exclusives, so if you happen to be a fan of those games, you'll have an even better time.
 
@@ -33,7 +33,7 @@ Even though I eventually gave up on my pipe dream of getting the Platinum trophy
 
 Coming back to the touchy subject of The Game Awards, everyone has their own taste. My personal bias is that this game is plenty of fun, it just doesn't quite have that Game of the Year aura... I guess.
 
-## Buying a PS5 Again
+## Buying a PS5 again
 
 ![PS5](/images/posts/astro-bot-review/image-4.webp)
 

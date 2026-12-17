@@ -9,7 +9,7 @@ title: "Maybe I'm a Buddhist, the Atheist Kind"
 
 ![Reading notes illustration for What Makes You Not a Buddhist](/images/posts/maybe-i-am-a-buddhist-the-atheist-kind/正见读书笔记配图.webp)
 
-## How It Started
+## How it started
 
 I started writing this on a flight to Chiang Mai. I didn't feel like reading anymore, so I pulled out my notes on *What Makes You Not a Buddhist* (published in Chinese as *Right View*) and chipped away at a draft. By the time I picked it back up, more than seven months had gone by.
 
@@ -27,7 +27,7 @@ I doubt I'm the only one who feels that awkwardness. Most of our misconceptions 
 
 By the time I finished the book, though, I realized I might have been a Buddhist of sorts all along, just the atheist kind. The mental freedom I've been chasing for years: accepting uncertainty, making peace with all kinds of emotions, avoiding getting boxed into a fixed label. It turns out Buddhism has been talking about all of that. It was just written in a different language, tucked inside a system I didn't really know and had mostly misunderstood.
 
-## Right View
+## Right view
 
 If I had to compress the whole book down to its bare bones, it comes down to the Four Seals of Buddhism: all compounded things are impermanent, all emotions are pain, all things have no inherent existence, and nirvana is beyond concepts. Okay, even writing that sentence out, I'm already starting to sound a bit woo-woo.
 
@@ -73,7 +73,7 @@ The nirvana in this book isn't a phoenix rising from the ashes, nor some ultimat
 
 Could it be that you're actually a Buddhist too?
 
-## Detached from the World?
+## Detached from the world?
 
 Honestly, I used to think that's what it meant.
 
@@ -87,7 +87,7 @@ So if you really take the Four Seals to heart, you should actually be able to th
 
 "Detaching from the world" always sounds like quitting, like refusing to play the game. That's not what Buddhism is offering. In the world, but not trapped by it. That's the part I'm much more willing to believe in.
 
-## A Modern Way Across
+## A modern way across
 
 My sense is that a lot of "sudden awakenings" in Buddhism are really just a reorganization of how you see things. Going from stuck on a problem to seeing through it, from drowning in an emotion to looking at it clearly. There's nothing mystical about that process.
 

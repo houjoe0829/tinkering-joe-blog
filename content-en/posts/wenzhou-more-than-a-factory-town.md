@@ -19,7 +19,7 @@ Yet once we actually stepped into the city, almost none of those preconceived im
 
 ![Wenzhou street view](/images/posts/wenzhou-more-than-a-factory-town/image.webp)
 
-## It Was the Food That Pulled Us In
+## It was the food that pulled us in
 
 Food was the real reason we finally decided to visit Wenzhou. Starting a trip while carrying prejudices isn't easy, honestly. The fact that we put Wenzhou dead last on our Zhejiang list pretty much says it all: we really didn't feel like visiting a factory town.
 
@@ -65,7 +65,7 @@ Actually, one dish most people wouldn't miss in Wenzhou is sticky rice (*nuomifa
 
 Of course, this is only a small slice of what we had. We ate way more than this, which is also why we never figured out which dish was the culprit.
 
-## Turns Out Wenzhou Has Real History
+## Turns out Wenzhou has real history
 
 Food wasn't the only thing buried under the "factory town" label. Its history was too.
 

@@ -19,7 +19,7 @@ I almost just closed the tab and moved on, but I felt like jotting a few thought
 
 The first half of the essay compares AI to an "apex parasite" and "Cthulhu." Reading it leaves you with a heavy sense of helplessness and doom, as if we're already standing right on the eve of that collapse. After letting it sit for a bit, though, something felt off. As piercing as that line of reasoning sounds, the premise behind it doesn't really hold up. And that paralyzing pressure we feel? Some of it comes from what AI can actually do, sure, but more of it may just come from our own panic over not knowing where the boundary sits anymore.
 
-## Is AI Really an Apex Parasite?
+## Is AI really an apex parasite?
 
 Usually, when we think of parasites, we picture something feeding off us and making us miserable. Yet AI is clearly helping us get work done and saving us time, and somehow it still gets cast as a parasite.
 
@@ -49,7 +49,7 @@ The Cthulhu metaphor Feng Ji brings up pokes at the exact same nerve. What makes
 
 The trouble is, metaphors like "parasite" and "Cthulhu" smuggle in a subtle nudge: they make it sound as if an alien species with a mind of its own has arrived and is quietly taking over humanity. Look closer, though, and what drives everyone to build power plants, race for compute, and fear falling behind isn't some visitor from outer space. It's ordinary commercial competition and rivalry among humans ourselves. Framing internal competition as an external invasion naturally leaves people feeling as powerless as if they were staring down a natural disaster, convinced there's nothing left to do but wait for the end.
 
-## What Part of the Shock Is Real?
+## What part of the shock is real?
 
 Even after stripping away the Cthulhu filter, there is one reality right in front of us that we can't dodge: AI's hit on jobs and livelihoods may genuinely be faster and broader than the Industrial Revolution.
 
@@ -73,7 +73,7 @@ And things that look inevitable on paper often take sharp turns in real life. Re
 
 The real world isn't a blank sheet of paper. When new technology walks in, it usually gets folded into old rules rather than tearing everything down to start from scratch.
 
-## Is There a Limit to AI Replacing Intelligence?
+## Is there a limit to AI replacing intelligence?
 
 Truth be told, nobody knows the exact answer right now. Even the scientists are still arguing about it.
 
@@ -89,7 +89,7 @@ Put another way, it's great at doing things right, but not so great at deciding 
 
 Moments like that pull me right out of the daze of wondering whether I'm about to become useless. Problem-solving and execution can safely be handed off to it, yet deciding what to leave out and what's worth keeping still seems to belong to living people.
 
-## Stepping Out of Fatalism
+## Stepping out of fatalism
 
 Looking back at *Dune*, the reason humanity had to wage a war and smash every thinking machine wasn't that the machines got too smart. It was that while technology sprinted ahead, people let a small group monopolize power and distribution, driving the majority into a dead end.
 

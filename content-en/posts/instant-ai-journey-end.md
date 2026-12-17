@@ -13,7 +13,7 @@ Instant AI was a minimalist AI client I built on Electron, with a single-column 
 
 ![Screenshot of Instant AI](/images/posts/instant-ai-journey-end/CleanShot_2026-02-12_at_2129182x.webp)
 
-## A Story Older Than Instant AI
+## A story older than Instant AI
 
 Actually, the idea behind this product goes back much further than Instant AI itself. Back when AI was just getting started, I wanted to build a minimalist AI client. Together with a friend who did Swift development, I designed the very first version and called it Quick AI.
 
@@ -25,7 +25,7 @@ Back then, AI coding was still pretty rough, so we had to collaborate the tradit
 <em>Quick AI design mockups</em>
 </div>
 
-## The Right Timing
+## The right timing
 
 The idea came back to life when DeepSeek launched. Compute was tight, and third-party API tokens from major cloud providers suddenly took off.
 
@@ -41,13 +41,13 @@ To be honest, though, my main goal with this product was to go through the whole
 
 And just like that, Instant AI went live as my very first Mac app. After launch, plenty of folks on X helped out with likes and reposts, which felt like pretty solid feedback.
 
-## The Cost of Free
+## The cost of free
 
 Instant AI was completely free from day one. The reason was simple: I didn't have enough AI coding experience yet, had no idea how long I could maintain it, and figured I'd rather make no promises to users at all. That's definitely not the textbook way to build a product, but at the time it felt like the most honest one.
 
 As it turned out, it really was hard to maintain. Even bugs that looked simple took a huge amount of effort to fix. And being free also meant there wasn't much motivation to keep maintaining it. Once the official Claude and ChatGPT desktop apps got better and better, I stopped opening Instant AI myself. There's no point keeping a product alive when even I don't use it anymore.
 
-## A Proper Ending
+## A proper ending
 
 So, I'll let it end nicely right here...
 

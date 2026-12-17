@@ -17,7 +17,7 @@ As for why people call it "Little California," it's probably because from the pa
 
 ![The "Little California" parking lot by Dongqian Lake](/images/posts/ningbo-dongqianhu-cycling/CleanShot_2025-12-10_at_223914.webp)
 
-### Teenage Street Bikers in the Night
+### Teenage street bikers in the night
 
 They huddled together on the lakeside greenway and proceeded to tear up the street in the most stereotypical way imaginable: smoking, doing donuts and burning rubber, popping wheelies, blasting off at full throttle, over and over again. At first, we were parked right along the edge facing the greenway, and later we moved our car toward the middle of the lot.
 
@@ -25,7 +25,7 @@ With the commotion going nonstop, my mood slowly shifted from initial amusement 
 
 And the roar of their bikes kept going well past midnight.
 
-### Dongqian Lake in the Morning Mist
+### Dongqian Lake in the morning mist
 
 I overslept and didn't wake up until eight. Meanwhile, the friends traveling with us had already caught the sunrise and the morning mist over Dongqian Lake. By the time I stepped out to take photos, the lingering mist had a slight hint of haze mixed in, though you could still see Hanling Old Street dimly across the water to the east. Us on this side, them on the other.
 
@@ -37,7 +37,7 @@ Also, unlike all the sightseeing boats you see on West Lake, Dongqian Lake is mo
 
 ![Fishing boats drifting on Dongqian Lake](/images/posts/ningbo-dongqianhu-cycling/image1.webp)
 
-### Never Skip Breakfast
+### Never skip breakfast
 
 The most important prep before a ride: eat your fill first.
 
@@ -47,7 +47,7 @@ The beef tasted like it had been flash-poached raw in hot broth, while the soup 
 
 ![A bowl of Zhenghao Beef Vermicelli](/images/posts/ningbo-dongqianhu-cycling/image2.webp)
 
-### One Loop Around the Lake
+### One loop around the lake
 
 Just before ten, another couple of friends arrived. We got our gear sorted and rolled out.
 

@@ -23,7 +23,7 @@ I was confused. [Radio Browser](https://www.radio-browser.info/) is an open-sour
 
 Apple didn't see it that way.
 
-### Going Back and Forth With App Review
+### Going back and forth with App Review
 
 Over the next two weeks, I tried again and again to convince the review team.
 
@@ -37,7 +37,7 @@ By that point, things were crystal clear. Apple wasn't looking for a technical e
 
 Actually, this isn't a new problem. Back in 2020, an Apple TV internet radio app called [The Bat Player](https://gabekangas.com/blog/2020/08/apple-has-shut-down-the-bat-player/) went through almost the exact same thing: same guideline, same demand for licensing proof, same Radio Browser data source, and it was eventually forced off the store. Six years later, Apple's stance on apps like this hasn't changed at all.
 
-### Reaching Out to Fellow Developers
+### Reaching out to fellow developers
 
 Strict review standards are understandable. What really leaves you scratching your head is how much of a black box the whole process feels. Same data source, same technical approach: some apps sail right through, while others get rejected over and over.
 
@@ -55,7 +55,7 @@ Those replies gave me some peace of mind, and confirmed one plain fact: with the
 
 Huge thanks to Rob, Ian, and the other developers who replied to my emails. The indie developer community really does look out for each other.
 
-### Walking Away From the App Store
+### Walking away from the App Store
 
 After a few rounds of this, I decided to stop fighting it. If the App Store door won't open, I'll take another route.
 
@@ -67,7 +67,7 @@ For payments, I went with [Gumroad](https://houjoe.gumroad.com/l/roamfm). After 
 
 Discovery is the biggest shift. Without App Store search and featuring, I have to find every user myself. That means taking full ownership of traffic and thinking seriously about how people actually hear about the product. In a way, that's actually a good thing. It keeps me from just tossing the app onto the store and hoping for the best.
 
-### Looking Back
+### Looking back
 
 Walking away from the App Store wasn't an easy call. For a brand-new app, the App Store means built-in trust. People can find you organically, pay with one click, and never have to hesitate about whether a download source is safe. Independent distribution can't easily replace that.
 

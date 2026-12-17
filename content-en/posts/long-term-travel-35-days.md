@@ -23,7 +23,7 @@ First up is your relationship. There's a classic joke that couples should take t
 
 Luckily, my wife and I have already cleared the relationship hurdle, so we only had to focus on the rest of the challenges.
 
-## Keeping Costs Under Control
+## Keeping costs under control
 
 Travel expenses are impossible to ignore. If you're a trust-fund kid, feel free to skip this section.
 
@@ -43,7 +43,7 @@ We also took expense tracking much more seriously this time. It was my wife's id
 
 Sometimes my wife tells me I'm being too stingy, and I'll admit it. Frugality is a double-edged sword that requires trade-offs, but our goal is the same: slow and steady is the only way this lasts. This isn't a short vacation; it's closer to long-term slow living on the road.
 
-## Being Able to Work Anywhere
+## Being able to work anywhere
 
 Cutting costs only handles the saving side. You still have to show up for work on the road, because money still needs to be made.
 
@@ -63,7 +63,7 @@ Out of all the places I've worked, my favorite is actually neither a guesthouse 
 
 ![Working in the car with a portable desk tray](/images/posts/long-term-travel-35-days/working-in-car.webp)
 
-## Making Your Own Fun Is a Must-Have Skill
+## Making your own fun is a must-have skill
 
 Here's something that might sound counterintuitive: once you've been on the road long enough, your daily rhythm starts looking more and more like life at home. Three meals, work, wandering around, driving to the next stop... The scenery outside changes every day, yet somehow it all settles back into a familiar routine. And the novelty wears off faster than you'd expect.
 
@@ -89,7 +89,7 @@ Of course, all of this only works if you stay in one place long enough. Weishan 
 
 <img src="/images/posts/long-term-travel-35-days/weishan-ancient-town-aerial.webp" alt="Aerial drone panorama of Weishan Ancient Town" style="width: 1745px; max-width: 100%; margin: 1rem auto;" />
 
-## Learning How to Rest
+## Learning how to rest
 
 The most important thing on a long trip is resting without guilt and not running yourself into the ground. Pacing yourself isn't just about money; it applies to your energy too.
 
@@ -107,6 +107,6 @@ Another big one: ditch the must-see checklist. There's no such thing as a sight 
 
 Checklists have a sneaky way of turning into a measuring stick. They whisper, "You're already here, it'd be a waste not to go." Yet you can't really explain what you're losing out on. You didn't spend money on a ticket, and you saved yourself the time. It feels more like a shackle someone slapped on you at some point, though you're not even sure who. Once you see through it, nothing is mandatory anymore. Just follow your own curiosity.
 
-## In the End
+## In the end
 
 Going back to that fantasy from the beginning: after 35 days, working while traveling really can work, just not in the way I originally pictured. It's not about pushing farther and seeing more every single day. It's about bringing your everyday rhythm from home onto the road, watching what you spend, showing up for work as usual, finding your own fun, and resting plenty when you're tired.

@@ -27,7 +27,7 @@ Given all the mountains, it makes sense. Highways that would normally run straig
 
 Still, when it comes to food and things to see, we'd seriously underrated Guizhou. So much so that we kept accidentally stuffing ourselves. Blame the endless good food, or blame our own lack of self-control. Either way, Guizhou just gives you way too much.
 
-## A Whole Spectrum of Sour
+## A whole spectrum of sour
 
 Before this trip, my impression of Guizhou's sour-and-spicy food was pretty vague, basically just "sour." You really have to come here to realize how much range sits behind that one word.
 
@@ -83,7 +83,7 @@ Or later at night, sitting out on the balcony in the breeze, just watching the b
 
 Of course, Guizhou's ethnic diversity goes well beyond the Miao and this one village. All along the drive, you run into Miao, Dong, Buyi, and more. You can tell just by reading the place names.
 
-## Bridges Over the Canyons
+## Bridges over the canyons
 
 Guizhou has no shortage of massive bridges, and because the canyons run so deep, every bridge you pass feels dramatic, casually towering one or two hundred stories high. Outside the window of our guesthouse in Anshun stood the nearly 400-meter-high Baling River Bridge, complete with a wild waterfall right next to it.
 
@@ -95,7 +95,7 @@ There are villages tucked deep down in the canyon too. I kind of envy their dail
 
 ![Huajiang Grand Canyon Bridge emerging from the clouds](/images/posts/southwest-drive-underrated-guizhou/image-10.webp)
 
-## The Karst Peaks of Wanfenglin
+## The karst peaks of Wanfenglin
 
 Like I mentioned earlier, once you reach Anshun, the mountains settle into that textbook steamed-bun shape, rolling on and on into classic karst peak clusters.
 
@@ -107,7 +107,7 @@ Xingyi is a fairly popular long-stay spot in Guizhou since it ticks so many boxe
 
 ![Wanfenglin karst peaks](/images/posts/southwest-drive-underrated-guizhou/image-11.webp)
 
-## Moving South
+## Moving south
 
 By the time I'm wrapping this up, we've already made it to Kunming. Since arriving in Yunnan, we've slowed the pace down a bit. Not because we're trying to act all zen, just hoping to make this sustainable, so being on the road feels as relaxed as being at home.
 
