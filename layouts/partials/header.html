@@ -70,22 +70,6 @@
 {{- end -}}
 
 <header class="header{{ if $showContactSidebar }} has-contact-sidebar{{ end }}">
-    {{- if gt (len $suggestLinks) 0 }}
-    <div id="lang-suggest-banner"
-         class="lang-suggest-banner"
-         role="region"
-         aria-label="Language suggestion"
-         data-current-lang="{{ $currentLang }}"
-         data-is-home="{{ if .IsHome }}1{{ else }}0{{ end }}"
-         data-translations="{{ $suggestLinks | jsonify }}"
-         hidden>
-        <div class="lang-suggest-inner">
-            <span class="lang-suggest-text"></span>
-            <a class="lang-suggest-link"></a>
-        </div>
-        <button type="button" class="lang-suggest-close" aria-label="Dismiss">&times;</button>
-    </div>
-    {{- end }}
     <nav class="nav">
         <div class="logo">
             {{- $label_text := site.Title }}
@@ -297,6 +281,44 @@
         </ul>
     </nav>
 </header>
+{{- if gt (len $suggestLinks) 0 }}
+<div id="lang-suggest-modal"
+     class="lang-suggest-modal"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="lang-suggest-title"
+     aria-describedby="lang-suggest-desc"
+     data-current-lang="{{ $currentLang }}"
+     data-is-home="{{ if .IsHome }}1{{ else }}0{{ end }}"
+     data-translations="{{ $suggestLinks | jsonify }}"
+     hidden>
+    <div class="lang-suggest-backdrop" data-lang-dismiss="1"></div>
+    <div class="lang-suggest-dialog" tabindex="-1">
+        <button type="button" class="lang-suggest-close" data-lang-dismiss="1" aria-label="Dismiss">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <div class="lang-suggest-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m5 8 6 6"></path>
+                <path d="m4 14 6-6 2-3"></path>
+                <path d="M2 5h12"></path>
+                <path d="M7 2h1"></path>
+                <path d="m22 22-5-10-5 10"></path>
+                <path d="M14 18h6"></path>
+            </svg>
+        </div>
+        <h2 id="lang-suggest-title" class="lang-suggest-title"></h2>
+        <p id="lang-suggest-desc" class="lang-suggest-desc"></p>
+        <div class="lang-suggest-actions">
+            <a class="lang-suggest-primary"></a>
+            <button type="button" class="lang-suggest-secondary" data-lang-dismiss="1"></button>
+        </div>
+    </div>
+</div>
+{{- end }}
 {{- if $showContactSidebar }}
 <aside class="contact-sidebar" aria-label="{{ i18n "subscribe_and_contact" | default "订阅与联系" }}">
     <div class="toc-sidebar-inner">

@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
 
-    // 手动通过语言菜单切换时，记录偏好，不再弹出自动语言提示条
+    // 手动通过语言菜单切换时，记录偏好，不再弹出自动语言提示弹窗
     const DISMISS_KEY = 'lang-banner-dismissed';
     function markBannerDismissed() {
         try {
@@ -60,20 +60,20 @@ document.addEventListener('DOMContentLoaded', function() {
         link.addEventListener('click', markBannerDismissed);
     });
 
-    // 根据浏览器语言展示顶部轻提示条（不强制跳转）
-    const banner = document.getElementById('lang-suggest-banner');
-    if (banner) {
+    // 根据浏览器语言展示居中轻弹窗（不强制跳转，选择一次后记住偏好）
+    const modal = document.getElementById('lang-suggest-modal');
+    if (modal) {
         let dismissed = false;
         try {
             dismissed = localStorage.getItem(DISMISS_KEY) === '1';
         } catch (e) {}
 
         if (!dismissed) {
-            const currentLang = banner.dataset.currentLang || '';
-            const isHome = banner.dataset.isHome === '1';
+            const currentLang = modal.dataset.currentLang || '';
+            const isHome = modal.dataset.isHome === '1';
             let translations = {};
             try {
-                translations = JSON.parse(banner.dataset.translations || '{}');
+                translations = JSON.parse(modal.dataset.translations || '{}');
             } catch (e) {}
 
             const browserLangs = (navigator.languages && navigator.languages.length)
@@ -101,51 +101,91 @@ document.addEventListener('DOMContentLoaded', function() {
                 ? translations[preferredLang]
                 : null;
 
+            const LANG_NAMES = {
+                'zh-cn': '中文',
+                'en': 'English',
+                'ja': '日本語'
+            };
+
+            const currentLangName = LANG_NAMES[currentLang] || currentLang;
+
             const COPY = {
                 'en': {
-                    home: 'This blog is also available in English.',
-                    page: 'This page is also available in English.',
-                    cta: 'Switch to English \u2192',
-                    dismiss: 'Dismiss language suggestion'
+                    title: 'English Version Available',
+                    home: 'This blog is also available in English. Would you like to switch?',
+                    page: 'This page is also available in English. Would you like to switch?',
+                    cta: 'Switch to English',
+                    stay: 'Stay in ' + currentLangName,
+                    dismiss: 'Close language suggestion'
                 },
                 'ja': {
-                    home: 'このブログは日本語でもご覧いただけます。',
-                    page: 'このページは日本語でもご覧いただけます。',
-                    cta: '日本語に切り替え \u2192',
+                    title: '日本語版があります',
+                    home: 'このブログは日本語でもご覧いただけます。切り替えますか？',
+                    page: 'このページは日本語でもご覧いただけます。切り替えますか？',
+                    cta: '日本語に切り替える',
+                    stay: currentLangName + 'のまま読む',
                     dismiss: '言語の案内を閉じる'
                 },
                 'zh-cn': {
-                    home: '本博客提供中文版本。',
-                    page: '本文提供中文版本。',
-                    cta: '切换到中文 \u2192',
+                    title: '提供中文版本',
+                    home: '本博客提供中文版本，是否切换到中文阅读？',
+                    page: '本文提供中文版本，是否切换到中文阅读？',
+                    cta: '切换到中文',
+                    stay: '继续阅读 ' + currentLangName,
                     dismiss: '关闭语言提示'
                 }
             };
 
             if (targetUrl && COPY[preferredLang]) {
-                const textEl = banner.querySelector('.lang-suggest-text');
-                const linkEl = banner.querySelector('.lang-suggest-link');
-                const closeBtn = banner.querySelector('.lang-suggest-close');
+                const dialogEl = modal.querySelector('.lang-suggest-dialog');
+                const titleEl = modal.querySelector('.lang-suggest-title');
+                const descEl = modal.querySelector('.lang-suggest-desc');
+                const primaryLink = modal.querySelector('.lang-suggest-primary');
+                const secondaryBtn = modal.querySelector('.lang-suggest-secondary');
+                const closeBtn = modal.querySelector('.lang-suggest-close');
                 const copy = COPY[preferredLang];
 
-                banner.setAttribute('lang', preferredLang);
-                if (textEl) {
-                    textEl.textContent = isHome ? copy.home : copy.page;
+                function closeModal() {
+                    modal.hidden = true;
+                    document.body.classList.remove('lang-modal-open');
+                    markBannerDismissed();
                 }
-                if (linkEl) {
-                    linkEl.textContent = copy.cta;
-                    linkEl.setAttribute('href', targetUrl);
-                    linkEl.setAttribute('hreflang', preferredLang);
+
+                modal.setAttribute('lang', preferredLang);
+                if (titleEl) {
+                    titleEl.textContent = copy.title;
+                }
+                if (descEl) {
+                    descEl.textContent = isHome ? copy.home : copy.page;
+                }
+                if (primaryLink) {
+                    primaryLink.textContent = copy.cta;
+                    primaryLink.setAttribute('href', targetUrl);
+                    primaryLink.setAttribute('hreflang', preferredLang);
+                    primaryLink.addEventListener('click', markBannerDismissed);
+                }
+                if (secondaryBtn) {
+                    secondaryBtn.textContent = copy.stay;
                 }
                 if (closeBtn) {
                     closeBtn.setAttribute('aria-label', copy.dismiss);
-                    closeBtn.addEventListener('click', function() {
-                        banner.hidden = true;
-                        markBannerDismissed();
-                    });
                 }
 
-                banner.hidden = false;
+                modal.querySelectorAll('[data-lang-dismiss="1"]').forEach(function(el) {
+                    el.addEventListener('click', closeModal);
+                });
+
+                document.addEventListener('keydown', function(event) {
+                    if (event.key === 'Escape' && !modal.hidden) {
+                        closeModal();
+                    }
+                });
+
+                modal.hidden = false;
+                document.body.classList.add('lang-modal-open');
+                if (dialogEl) {
+                    dialogEl.focus();
+                }
             }
         }
     }
