@@ -78,7 +78,7 @@ Hi，我是 Joe，一个不知名的产品经理，暂居武汉。主业与兴�
   <a href="https://roamfm.app" class="bento-card audio-project">
     <div class="card-content">
       <div class="card-header">
-        <div class="card-icon"><img src="/images/projects/roamfm.png" alt="Roam FM" loading="lazy"></div>
+        <div class="card-icon"><img src="/images/projects/roamfm.webp" alt="Roam FM" width="128" height="128" decoding="async" loading="lazy"></div>
         <h3>Roam FM</h3>
         <span class="card-arrow">→</span>
       </div>
@@ -89,7 +89,7 @@ Hi，我是 Joe，一个不知名的产品经理，暂居武汉。主业与兴�
   <a href="https://omniaudio.info/" class="bento-card audio-project">
     <div class="card-content">
       <div class="card-header">
-        <div class="card-icon"><img src="/images/projects/omniaudio.png" alt="OmniAudio" loading="lazy"></div>
+        <div class="card-icon"><img src="/images/projects/omniaudio.webp" alt="OmniAudio" width="128" height="128" decoding="async" loading="lazy"></div>
         <h3>OmniAudio</h3>
         <span class="card-arrow">→</span>
       </div>
@@ -100,7 +100,7 @@ Hi，我是 Joe，一个不知名的产品经理，暂居武汉。主业与兴�
   <a href="https://copyurl.houjoe.me/" class="bento-card software">
     <div class="card-content">
       <div class="card-header">
-        <div class="card-icon"><img src="/images/projects/copyurl.png" alt="CopyURL" loading="lazy"></div>
+        <div class="card-icon"><img src="/images/projects/copyurl.webp" alt="CopyURL" width="128" height="128" decoding="async" loading="lazy"></div>
         <h3>CopyURL</h3>
         <span class="card-arrow">→</span>
       </div>

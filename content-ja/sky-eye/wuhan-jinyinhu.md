@@ -2,7 +2,7 @@
 title: "武漢・金銀湖"
 date: 2025-06-14T08:51:28+08:00
 description: "ここは武漢でいちばん湖畔サイクリングに向いている場所だと思います。細かな制限が少なく、一周は約 15 キロ。気をつけるべき信号もほとんどありません。昼間に行くなら、湖の真ん中を通る二本の道がいちばんおすすめです。特に鳥島のあたりの緑道はとても心地よく、散策やウォーキングにぴったりです。"
-thumbnail: "/images/sky-eye/wuhan-jinyinhu-thumb.jpg"
+thumbnail: "/images/sky-eye/wuhan-jinyinhu-thumb.webp"
 panorama_image: "/images/sky-eye/optimized/wuhan-jinyinhu.webp"
 location: "中国湖北省武漢市金銀湖"
 coordinates: "30.652514,114.180463"

@@ -1,29 +1,27 @@
-<!-- Google Fonts - Per-Language Serif -->
+<!-- Google Fonts - Per-Language Serif (non-blocking) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{{- $fontHref := "" -}}
 {{- if eq .Lang "ja" }}
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  {{- $fontHref = "https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400..700&display=swap" -}}
 {{- else if eq .Lang "en" }}
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+  {{- $fontHref = "https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" -}}
 {{- else }}
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  {{- $fontHref = "https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400..700&display=swap" -}}
 {{- end }}
-
-<!-- PhotoSwipe：正文图片点击放大，支持移动端双指捏合缩放 -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/photoswipe.css">
-<script defer src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe.umd.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/photoswipe@5.4.4/dist/umd/photoswipe-lightbox.umd.min.js"></script>
+<link rel="stylesheet" href="{{ $fontHref }}" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="{{ $fontHref }}"></noscript>
 
 <!-- 自定义 JavaScript 文件 -->
 {{- $relativeDate := resources.Get "js/relative-date.js" | resources.Minify | resources.Fingerprint "sha512" }}
-<script src="{{ $relativeDate.RelPermalink }}" integrity="{{ $relativeDate.Data.Integrity }}" crossorigin="anonymous"></script>
+<script defer src="{{ $relativeDate.RelPermalink }}" integrity="{{ $relativeDate.Data.Integrity }}" crossorigin="anonymous"></script>
 
 <!-- Thoughts 展开/收起功能 -->
 {{- $thoughtExpand := resources.Get "js/thought-expand.js" | resources.Minify | resources.Fingerprint "sha512" }}
-<script src="{{ $thoughtExpand.RelPermalink }}" integrity="{{ $thoughtExpand.Data.Integrity }}" crossorigin="anonymous"></script>
+<script defer src="{{ $thoughtExpand.RelPermalink }}" integrity="{{ $thoughtExpand.Data.Integrity }}" crossorigin="anonymous"></script>
 
-<!-- 加载更多文章功能 -->
-{{- if .IsHome }}
+<!-- 加载更多文章功能（首页、博文列表、随思录列表、标签页按需加载；排除天空之眼与搜索页） -->
+{{- if and (in (slice "home" "section" "term") .Kind) (ne .Section "sky-eye") (ne .Layout "search") }}
   {{- $loadMore := resources.Get "js/load-more.js" | resources.Minify | resources.Fingerprint "sha512" }}
-  <script src="{{ $loadMore.RelPermalink }}" integrity="{{ $loadMore.Data.Integrity }}" crossorigin="anonymous"></script>
+  <script defer src="{{ $loadMore.RelPermalink }}" integrity="{{ $loadMore.Data.Integrity }}" crossorigin="anonymous"></script>
 {{- end }}

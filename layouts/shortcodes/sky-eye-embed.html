@@ -5,7 +5,7 @@
 <div class="sky-eye-embed">
   <a href="{{ $skyEyePage.RelPermalink }}" title="{{ $title | default $skyEyePage.Title }}">
     <div class="sky-eye-embed-thumbnail">
-      <img src="{{ $skyEyePage.Params.thumbnail }}" alt="{{ $title | default $skyEyePage.Title }}" loading="lazy">
+      <img src="{{ $skyEyePage.Params.thumbnail }}" alt="{{ $title | default $skyEyePage.Title }}" width="800" height="400" loading="lazy" decoding="async">
       <div class="sky-eye-embed-prompt">
         <div class="prompt-icon">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle></svg>
@@ -30,6 +30,7 @@
   
   .sky-eye-embed-thumbnail img {
     width: 100%;
+    height: auto;
     display: block;
     transition: transform 0.5s ease;
   }

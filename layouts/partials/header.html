@@ -100,7 +100,7 @@
                     {{ site.Params.label.iconSVG | safeHTML }}
                 {{- end -}}
                 {{- $label_text -}}
-                <img src="/android-chrome-192x192.png" alt="" aria-hidden="true" class="site-favicon">
+                <img src="/images/site-logo-64.webp" alt="" aria-hidden="true" width="64" height="64" decoding="async" class="site-favicon">
             </a>
             {{- end }}
             <div class="logo-switches">
@@ -332,4 +332,4 @@
 
 <!-- 添加菜单 JavaScript -->
 {{- $menuJs := resources.Get "js/menu.js" | resources.Minify | resources.Fingerprint "sha512" }}
-<script src="{{ $menuJs.RelPermalink }}" integrity="{{ $menuJs.Data.Integrity }}" crossorigin="anonymous"></script>
+<script defer src="{{ $menuJs.RelPermalink }}" integrity="{{ $menuJs.Data.Integrity }}" crossorigin="anonymous"></script>

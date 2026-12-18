@@ -86,7 +86,7 @@
     {{- with .Params.thumbnail }}
       <div class="entry-thumbnail-wrapper" style="flex: 0 0 180px; height: 120px; border-radius: 5px; overflow: hidden; margin-top: 10px;">
         <a href="{{ $.Permalink }}" aria-label="post link to {{ $.Title | plainify }}">
-          <img src="{{ . | absURL }}" alt="{{ $.Title }} Sky Eye Thumbnail" loading="lazy" class="entry-thumbnail" style="width: 100%; height: 100%; object-fit: cover;">
+          <img src="{{ . | absURL }}" alt="{{ $.Title }} Sky Eye Thumbnail" width="800" height="400" loading="lazy" decoding="async" class="entry-thumbnail" style="width: 100%; height: 100%; object-fit: cover;">
         </a>
       </div>
     {{- end }}

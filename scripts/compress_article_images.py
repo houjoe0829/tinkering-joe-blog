@@ -6,14 +6,16 @@ import piexif
 from pathlib import Path
 import shutil
 
-def compress_image(input_path, output_path, max_size=(1920, 1920), quality=85):
+LOSSLESS_THRESHOLD_BYTES = 150 * 1024  # 无损结果超过 150 KB 时自动改用有损 WebP
+
+def compress_image(input_path, output_path, max_size=(1600, 1600), quality=82):
     """压缩单张图片并转换为 WebP 格式
     
     Args:
         input_path: 输入图片路径
         output_path: 输出图片路径
-        max_size: 最大尺寸，默认 1920x1920
-        quality: 压缩质量，默认 85%
+        max_size: 最大尺寸，默认 1600x1600
+        quality: 压缩质量，默认 82%
     """
     try:
         # 读取图片
@@ -50,11 +52,13 @@ def compress_image(input_path, output_path, max_size=(1920, 1920), quality=85):
         # 判断原图格式
         is_png = input_path.lower().endswith('.png')
         
-        # PNG 使用无损压缩，JPG 使用有损压缩
+        # PNG 先尝试无损压缩，若体积超过 150 KB 则自动覆盖为有损 WebP
         if is_png:
-            img.save(output_path, 'WEBP', lossless=True, quality=100)
+            img.save(output_path, 'WEBP', lossless=True, method=6, quality=100)
+            if os.path.getsize(output_path) > LOSSLESS_THRESHOLD_BYTES:
+                img.save(output_path, 'WEBP', quality=quality, method=6)
         else:
-            img.save(output_path, 'WEBP', quality=quality)
+            img.save(output_path, 'WEBP', quality=quality, method=6)
         
         # 计算压缩率
         original_size = os.path.getsize(input_path)

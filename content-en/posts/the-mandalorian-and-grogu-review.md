@@ -9,11 +9,11 @@ title: "I Love The Mandalorian and Grogu, Even Though I'm Not a Star Wars Fan"
 
 The Mandalorian movie, *The Mandalorian and Grogu*, is finally out in theaters.
 
-![Movie poster](/images/posts/the-mandalorian-and-grogu/cover.png)
+![Movie poster](/images/posts/the-mandalorian-and-grogu/cover.webp)
 
 It's a bit hard to explain, honestly. I'm not a *Star Wars* fan at all, yet I got hooked on *The Mandalorian* pretty early on. Or maybe it's just that I've never really cared for Jedi swinging buzzing lightsabers around, and I'm way more drawn to Din Djarin in his metallic, dark-knight-style Mandalorian armor.
 
-![Din Djarin](/images/posts/the-mandalorian-and-grogu/din-djarin.png)
+![Din Djarin](/images/posts/the-mandalorian-and-grogu/din-djarin.webp)
 
 Funny enough, this protagonist has never even appeared in the main *Star Wars* films. Meanwhile, Boba Fett, the Mandalorian from the other spin-off series, actually had proper appearances in the movies.
 
@@ -25,7 +25,7 @@ Once Grogu shows up and starts tagging along, the whole tone of the story change
 
 The Master Chief comparison still holds, only now it's Master Chief and Cortana, or Kratos and his son Atreus in *God of War*. Even Capcom's "raise-a-daughter" game *Pragmata* follows a similar playbook.
 
-![Grogu](/images/posts/the-mandalorian-and-grogu/grogu.png)
+![Grogu](/images/posts/the-mandalorian-and-grogu/grogu.webp)
 
 Back to the movie. Speaking purely as a Mandalorian fan, without reading a single review beforehand, I'd give it a 9 out of 10. The TV show always held back on the action, almost stingy with it. The movie goes in the opposite direction: it's practically nonstop combat from start to finish, switching locations and tactics, one set piece right after another, as if worried you might not get your fill. The bigger budget really shows too. The spaceships have way more detail, and even the reflections on the glass look noticeably more realistic. I didn't have high expectations for the plot anyway. Just let the characters fight and fly their way through the main story, keep it fun and punchy, and that's more than enough for me.
 
@@ -35,7 +35,7 @@ The biggest surprise, though, was Jabba's son. His dad in *Star Wars: Return of 
 
 Working out really is cosmetic surgery for men. I wonder if this will reignite middle-aged guys' motivation to hit the gym...
 
-![Jabba's son](/images/posts/the-mandalorian-and-grogu/jabba-son.png)
+![Jabba's son](/images/posts/the-mandalorian-and-grogu/jabba-son.webp)
 
 If there's one flaw, it's that the movie leans pretty heavily on backstory. If you haven't watched *The Mandalorian* and *The Book of Boba Fett* first, a lot of the callbacks and emotional payoff between characters will probably just feel like loud spectacle, without landing the weight behind them.
 

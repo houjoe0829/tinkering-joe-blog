@@ -7,7 +7,7 @@ description: |
   酒店靠近两江交汇口，也就是新安江和寿昌江，全景的焦点是新安江中心的月亮岛，以及更远一些的新安江大桥，右侧是寿昌江的汇入口，运货的火车不时会在这里刷新，有时是完整的火车，有时仅仅是个车头。
 
   作为饮用水源的新安江，最大的特色就是水质清澈，高空看去，几乎是碧绿色。
-thumbnail: "/images/sky-eye/hangzhou-jiande-xinanjiang-thumb.jpg"
+thumbnail: "/images/sky-eye/hangzhou-jiande-xinanjiang-thumb.webp"
 panorama_image: "/images/sky-eye/optimized/hangzhou-jiande-xinanjiang.webp"
 location: "浙江省杭州市建德市新安江街道"
 coordinates: "29.472872,119.259386"

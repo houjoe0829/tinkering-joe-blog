@@ -9,11 +9,11 @@ title: "超爱曼达洛人与古古，但我不是星战粉"
 
 曼达洛人的大电影，《曼达洛人与古古》，终于上映了。
 
-![电影海报](/images/posts/the-mandalorian-and-grogu/cover.png)
+![电影海报](/images/posts/the-mandalorian-and-grogu/cover.webp)
 
 说起来有点难解释，我自己并不是星球大战的粉丝，但较早之前入坑了《曼达洛人》，或者说，喜欢不来挥着光剑滋滋响的绝地武士，更喜欢一身黑武士金属光泽盔甲的曼达洛人：丁·贾伦（Din Djarin）。
 
-![丁·贾伦](/images/posts/the-mandalorian-and-grogu/din-djarin.png)
+![丁·贾伦](/images/posts/the-mandalorian-and-grogu/din-djarin.webp)
 
 有意思的是，这个主角，在星球大战主线里都没有出现过，反倒是另一部衍生剧的曼达洛人波巴费特，正经亮相过星战电影。
 
@@ -25,7 +25,7 @@ title: "超爱曼达洛人与古古，但我不是星战粉"
 
 士官长的类比还是成立，只是变成了士官长与 Cortana，或者是战神里的奎托斯与儿子阿特柔斯。还有最近那个卡普空的养女儿游戏《识质存在》，也是这个路子。
 
-![古古](/images/posts/the-mandalorian-and-grogu/grogu.png)
+![古古](/images/posts/the-mandalorian-and-grogu/grogu.webp)
 
 说回这部电影，作为曼达洛人粉丝，没看任何评价的情况下，我给的是 9 分。电视剧里，总是扣扣搜搜的打戏，到了电影，几乎从头战斗到尾，换场景，换策略，一场接一场，生怕不过瘾。预算明显更高了，飞船上的细节也多了，连玻璃上的反光都更逼真了。剧情我倒没什么期待，带着角色在主线上一路打，一路飞，爽快就够了。
 
@@ -35,7 +35,7 @@ title: "超爱曼达洛人与古古，但我不是星战粉"
 
 健身真的是男人的医美呀，不知道这个能不能重新点燃中年男人们的健身热情呢……
 
-![贾巴的儿子](/images/posts/the-mandalorian-and-grogu/jabba-son.png)
+![贾巴的儿子](/images/posts/the-mandalorian-and-grogu/jabba-son.webp)
 
 要说不完美的地方，这部电影对前情的依赖还是挺重的。如果没有先看过两部剧《曼达洛人》和《波巴费特之书》，很多场景里角色之间的呼应和情感积累，可能就只是热闹，感受不到背后的分量。
 

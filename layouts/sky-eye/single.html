@@ -22,7 +22,7 @@
         <div class="sky-eye-thumbnail">
           <!-- 点击跳转到全景查看页面 -->
           <a href="{{ printf "/sky-eye-viewer.html?%s" (querify "p" .File.ContentBaseName "lang" .Lang) | safeURL }}" title="{{ i18n "sky_eye_view_prompt" | default "点击进入沉浸式360度查看" }}">
-            <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}" loading="lazy" class="no-zoom">
+            <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}" width="800" height="400" loading="lazy" decoding="async" class="no-zoom">
             <div class="sky-eye-thumbnail-prompt">
               <div class="prompt-icon">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle></svg>
@@ -185,6 +185,7 @@
 
   .sky-eye-thumbnail img {
     width: 100%;
+    height: auto;
     display: block;
     transition: transform 0.5s ease;
   }

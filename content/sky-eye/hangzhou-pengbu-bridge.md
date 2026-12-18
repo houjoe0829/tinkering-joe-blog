@@ -13,7 +13,7 @@ description: |
   喜欢的原因之二：经典骑行起点。
   
   桥下有一个特别适合 4+2 骑行的免费停车点，位置在大桥东南角，观澜路上。如果没有特别想走的路线，就骑钱塘江吧。从这里出发，根据体力状态，可以选择 20、40 或 60 公里不同的环线。等到骑累了，就在桥上歇一歇，看看来来往往的高铁和绿皮火车，也可以走到桥下夜市，买一杯绿豆沙，犒劳自己。
-thumbnail: "/images/sky-eye/hangzhou-pengbu-bridge-thumb.jpg"
+thumbnail: "/images/sky-eye/hangzhou-pengbu-bridge-thumb.webp"
 panorama_image: "/images/sky-eye/optimized/hangzhou-pengbu-bridge.webp"
 location: "杭州彭埠大桥"
 coordinates: "30.267356,120.244181"

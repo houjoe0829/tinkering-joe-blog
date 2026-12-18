@@ -1269,6 +1269,10 @@ pre code {
     cursor: zoom-in;
 }
 
+.post-content a.post-image-zoom img {
+    height: auto;
+}
+
 /* PhotoSwipe 灯箱极简视觉优化（使用双类名提升优先级，覆盖后加载的 photoswipe.css） */
 .pswp .pswp__bg {
     background: rgba(14, 16, 20, 0.92);

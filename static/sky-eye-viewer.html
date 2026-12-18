@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>天空之眼全景查看器</title>
   
-  <!-- 使用 Pannellum 作为全景查看器替代方案 -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css"/>
-  <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+  <!-- 使用自托管 Pannellum 作为全景查看器 -->
+  <link rel="stylesheet" href="/vendor/pannellum-2.5.6/pannellum.css"/>
+  <script src="/vendor/pannellum-2.5.6/pannellum.js"></script>
   
   <style>
     body, html {
@@ -511,71 +511,61 @@
       const defaultHfov = isMobileDevice() ? 60 : 100;
       console.log('设备类型:', isMobileDevice() ? '移动设备' : 'PC设备', '视场角:', defaultHfov);
       
-      // 创建图片预加载并显示动画
-      const img = new Image();
-      let loadingContainer = document.getElementById('loading-container');
-      
-      // 图片加载完成后隐藏加载提示
-      img.onload = function() {
-        // 给用户一个短暂的动画完成时间，然后隐藏加载提示
-        setTimeout(function() {
-          loadingContainer.style.display = 'none';
-        }, 500);
-        
-        initPannellum();
-      };
-      
-      // 图片加载失败处理
-      img.onerror = function() {
-        showError(t.errImgLoad);
-        loadingContainer.style.display = 'none';
-      };
-      
-      // 开始加载图片
-      img.src = panoramaUrl;
-      
+      const loadingContainer = document.getElementById('loading-container');
+
+      // 直接使用 Pannellum 加载全景图并监听事件，避免与无 crossOrigin 的预加载重复请求图片
+      initPannellum();
+
       // 使用 Pannellum 创建全景查看器
       function initPannellum() {
         try {
-          pannellum.viewer('panorama', {
-          type: 'equirectangular',
-          panorama: panoramaUrl,
-          autoLoad: true,
-          title: decodeURIComponent(pageTitle),
-          showFullscreenCtrl: true,
-          showZoomCtrl: true,
-          keyboardZoom: true,
-          mouseZoom: true,
-          draggable: true,
-          disableKeyboardCtrl: false,
-          showControls: true,
-          hfov: defaultHfov, // 使用根据设备类型确定的视场角
-          compass: false,
-          northOffset: 0,
-          preview: '',
-          previewTitle: '',
-          previewAuthor: '',
-          horizonPitch: 0,
-          horizonRoll: 0,
-          minHfov: 30,
-          maxHfov: 120,
-          escapeHTML: true,
-          crossOrigin: 'anonymous',
-          hotSpotDebug: false,
-          autoRotate: 0,
-          author: '',
-          // 自定义字符串，去除 by 文字
-          strings: {
-            loadButtonLabel: t.pannellumLoad,
-            loadingLabel: t.pannellumLoading,
-            bylineLabel: '%s'  // 将 "by %s" 改为只显示作者名，不显示 "by"
-          }
-        });
-      } catch (error) {
-        console.error('创建查看器失败:', error);
-        showError(`${t.errCreateViewer}${error.message}`);
-        loadingContainer.style.display = 'none';
-      }
+          const viewer = pannellum.viewer('panorama', {
+            type: 'equirectangular',
+            panorama: panoramaUrl,
+            autoLoad: true,
+            title: decodeURIComponent(pageTitle),
+            showFullscreenCtrl: true,
+            showZoomCtrl: true,
+            keyboardZoom: true,
+            mouseZoom: true,
+            draggable: true,
+            disableKeyboardCtrl: false,
+            showControls: true,
+            hfov: defaultHfov, // 使用根据设备类型确定的视场角
+            compass: false,
+            northOffset: 0,
+            preview: '',
+            previewTitle: '',
+            previewAuthor: '',
+            horizonPitch: 0,
+            horizonRoll: 0,
+            minHfov: 30,
+            maxHfov: 120,
+            escapeHTML: true,
+            crossOrigin: 'anonymous',
+            hotSpotDebug: false,
+            autoRotate: 0,
+            author: '',
+            // 自定义字符串，去除 by 文字
+            strings: {
+              loadButtonLabel: t.pannellumLoad,
+              loadingLabel: t.pannellumLoading,
+              bylineLabel: '%s'  // 将 "by %s" 改为只显示作者名，不显示 "by"
+            }
+          });
+          viewer.on('load', function() {
+            if (loadingContainer) loadingContainer.style.display = 'none';
+          });
+          viewer.on('error', function(err) {
+            console.error('全景图片加载失败:', err);
+            showError(t.errImgLoad);
+            if (loadingContainer) loadingContainer.style.display = 'none';
+          });
+        } catch (error) {
+          console.error('创建查看器失败:', error);
+          showError(`${t.errCreateViewer}${error.message}`);
+          if (loadingContainer) loadingContainer.style.display = 'none';
+        }
       }
     });
   </script>

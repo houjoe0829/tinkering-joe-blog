@@ -22,8 +22,8 @@
 
 ### 缩略图规格
 - **分辨率**：800x400 像素
-- **格式**：JPG
-- **质量**：85%
+- **格式**：WebP
+- **质量**：82%
 - **存储位置**：`static/images/sky-eye/`
 
 ### 文件命名规范
@@ -128,8 +128,8 @@ magick your-panorama-image.JPG \
   -resize 800x400^ \
   -gravity center \
   -extent 800x400 \
-  -quality 85 \
-  ../static/images/sky-eye/your-file-name-thumb.jpg
+  -quality 82 \
+  ../static/images/sky-eye/your-file-name-thumb.webp
 ```
 
 **参数说明**：
@@ -157,7 +157,7 @@ hugo new sky-eye/your-file-name.md
 title: "浙江省湖州市德清县莫干山云海"
 date: 2024-03-15T10:30:00+08:00  # 使用从 EXIF 提取的拍摄时间
 description: "清晨时分，莫干山上云雾缭绕，形成壮观的云海景观"
-thumbnail: "/images/sky-eye/your-file-name-thumb.jpg"
+thumbnail: "/images/sky-eye/your-file-name-thumb.webp"
 panorama_image: "/images/sky-eye/optimized/your-file-name.webp"
 location: "浙江省湖州市德清县莫干山"  # 使用 Google Maps 查询的地点名称
 coordinates: "30.647444,119.820417"  # 从 EXIF 提取并转换的坐标
@@ -205,8 +205,8 @@ ls -lh static/images/sky-eye/optimized/your-file-name.webp
 # 预期：约 1-2MB
 
 # 检查缩略图
-ls -lh static/images/sky-eye/your-file-name-thumb.jpg
-# 预期：约 50-100KB
+ls -lh static/images/sky-eye/your-file-name-thumb.webp
+# 预期：约 20-60KB
 ```
 
 ## 高级功能

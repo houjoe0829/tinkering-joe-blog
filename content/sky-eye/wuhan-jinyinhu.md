@@ -2,7 +2,7 @@
 title: "武汉金银湖"
 date: 2025-06-14T08:51:28+08:00
 description: "这里应该是武汉最适合环湖骑行的地方，没有诸多限制，一圈 15 公里左右，需要留意的红绿灯也极少。如果在白天，最推荐湖中间的两条路，尤其是鸟岛附近，绿道很舒服，徒步最佳。"
-thumbnail: "/images/sky-eye/wuhan-jinyinhu-thumb.jpg"
+thumbnail: "/images/sky-eye/wuhan-jinyinhu-thumb.webp"
 panorama_image: "/images/sky-eye/optimized/wuhan-jinyinhu.webp"
 location: "武汉金银湖"
 coordinates: "30.652514,114.180463"

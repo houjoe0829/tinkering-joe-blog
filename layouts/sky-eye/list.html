@@ -40,7 +40,7 @@
   {{- with .Params.thumbnail }}
   <div class="entry-thumbnail">
     <a href="{{ $page.RelPermalink }}" title="{{ $page.Title }}">
-      <img src="{{ . | absURL }}" alt="{{ $page.Title }}" loading="lazy" width="800" style="border-radius: 8px;" /> {{/* Use absURL for correct path */}}
+      <img src="{{ . | absURL }}" alt="{{ $page.Title }}" width="800" height="400" loading="lazy" decoding="async" style="border-radius: 8px; height: auto;" /> {{/* Use absURL for correct path */}}
     </a>
   </div>
   {{- end }}

@@ -2,7 +2,7 @@
 title: "早朝の千戸苗寨"
 date: 2026-06-16T06:41:38+08:00
 description: "世界で最も規模の大きいミャオ族の集落だそうですが、過度な商業化のせいで最も賛否が分かれる苗寨でもあります。けれど今回のドライブ旅では、今のところ一番気に入った場所になりました。理由はシンプルで、とにかく圧巻だからです。夜に到着してシャトルバスに乗っていると、肉眼でもはっきりとわかるほど一面の灯りが輝いていて、思わず驚かされました。ちょうど前日に鳳凰古城にも立ち寄っていたのですが、比べてみるとあまりの差に、1 人 110 元の入場料も急に妥当な気がしてきました。村の一角には今も棚田が残っていて、朝には農作業へ向かう村人たちの姿を見ることができます。"
-thumbnail: "/images/sky-eye/xijiang-qianhu-miao-village-thumb.jpg"
+thumbnail: "/images/sky-eye/xijiang-qianhu-miao-village-thumb.webp"
 panorama_image: "/images/sky-eye/optimized/xijiang-qianhu-miao-village.webp"
 location: "中国貴州省黔東南ミャオ族トン族自治州雷山県西江千戸苗寨"
 coordinates: "26.486868,108.185758"

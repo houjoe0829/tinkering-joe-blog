@@ -2,7 +2,9 @@ import os
 import subprocess
 from pathlib import Path
 
-def compress_images(input_dir, output_dir, quality=85, convert_to_webp=False):
+LOSSLESS_THRESHOLD_BYTES = 150 * 1024  # 超过 150 KB 的无损图自动回退有损 WebP
+
+def compress_images(input_dir, output_dir, quality=82, convert_to_webp=False):
     """
     压缩指定目录下的所有图片
     
@@ -50,30 +52,32 @@ def compress_images(input_dir, output_dir, quality=85, convert_to_webp=False):
                 os.makedirs(os.path.dirname(output_path), exist_ok=True)
                 
                 # 使用 ImageMagick 压缩图片
-                cmd = [
+                base_cmd = [
                     'magick',
                     input_path,
                     '-auto-orient',  # 自动处理方向
                     '-strip',  # 移除元数据
-                    '-quality', str(quality),  # 设置压缩质量
-                    '-resize', '1920x1920>',  # 限制最大尺寸，保持比例
+                    '-resize', '1600x1600>',  # 限制最大尺寸，保持比例
                     '-sampling-factor', '4:2:0',  # 优化采样
                     '-interlace', 'Plane',  # 渐进式加载
                     '-colorspace', 'sRGB',  # 使用 sRGB 色彩空间
                 ]
-                
-                # 如果是 PNG 格式的图片，使用无损压缩
-                if file.lower().endswith('.png'):
-                    if should_convert:
-                        cmd.extend(['-define', 'webp:lossless=true'])
-                    else:
-                        cmd.extend(['-define', 'png:compression-level=9'])
-                
-                # 添加输出路径
-                cmd.append(output_path)
-                
+
+                is_png = file.lower().endswith('.png')
                 try:
-                    subprocess.run(cmd, check=True)
+                    if is_png and should_convert:
+                        # PNG 转 WebP 时先尝试无损，仅当不超过 150 KB 时保留无损，否则转为有损 WebP
+                        lossless_cmd = base_cmd + ['-define', 'webp:lossless=true', '-quality', '100', output_path]
+                        subprocess.run(lossless_cmd, check=True)
+                        if os.path.getsize(output_path) > LOSSLESS_THRESHOLD_BYTES:
+                            lossy_cmd = base_cmd + ['-quality', str(quality), output_path]
+                            subprocess.run(lossy_cmd, check=True)
+                    else:
+                        cmd = base_cmd + ['-quality', str(quality)]
+                        if is_png:
+                            cmd.extend(['-define', 'png:compression-level=9'])
+                        cmd.append(output_path)
+                        subprocess.run(cmd, check=True)
                     
                     # 获取压缩前后的文件大小
                     original_size = os.path.getsize(input_path)
@@ -102,7 +106,6 @@ if __name__ == '__main__':
     input_dir = 'static'  # 原始图片目录
     output_dir = 'static_compressed'  # 压缩后的图片目录
     
-    # 执行压缩
-    # 对于 PNG 使用无损压缩，对于 JPEG 使用 85 的质量
-    compress_images(input_dir, output_dir, quality=85, convert_to_webp=True)
+    # 执行压缩（PNG 无损不超过 150 KB 时保留无损，超过则自动转为有损 WebP）
+    compress_images(input_dir, output_dir, quality=82, convert_to_webp=True)
     print('所有图片处理完成！') 

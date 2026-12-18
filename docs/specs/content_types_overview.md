@@ -62,7 +62,7 @@ title: "完整的文章标题"
 - **图片要求**：必须是 360° 全景图片
 - **技术规格**：
   - 优化版本：6000x3000 像素，WebP 格式，85% 质量
-  - 缩略图：800x400 像素，JPG 格式，85% 质量
+  - 缩略图：800x400 像素，WebP 格式，82% 质量
 - **元数据丰富**：包含拍摄时间、地点、坐标等信息
 - **交互展示**：支持鼠标拖拽和触摸操作的全景浏览
 
@@ -78,7 +78,7 @@ title: "完整的文章标题"
 title: "黄山云海全景"
 date: 2024-03-15T10:30:00+08:00
 description: "黄山日出时分的壮观云海全景图"
-thumbnail: "/images/sky-eye/huangshan-yunhai-thumb.jpg"
+thumbnail: "/images/sky-eye/huangshan-yunhai-thumb.webp"
 panorama_image: "/images/sky-eye/optimized/huangshan-yunhai.webp"
 location: "黄山风景区"
 coordinates: "30.1347,118.1566"

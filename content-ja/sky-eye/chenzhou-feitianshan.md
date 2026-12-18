@@ -2,7 +2,7 @@
 title: "郴州・飛天山を見下ろす"
 date: 2025-10-05T12:04:12+08:00
 description: "湖南ドライブの続きです。コントローラーでドローンの高度120メートル制限を解除し、郴州の東江沿いにある瓦窯坪歴史文化街区から対岸の飛天山を「見下ろして」みました。水は鮮やかな翡翠色で、山と同じ色をしています。対岸にすっと突き出た飛天山のほか、すぐ近くの村の入口にはとても小さな水力発電所があって、うっかりすると普通の橋に見えてしまいます。ただ、秋口とはいえまだ暑すぎて、じっくり見て回る気にはまったくなれませんでした。いわゆる歴史文化街区もごく短くて、通りすがりに寄るにはよくても、長く散策するほどではありません。結局、川沿いの「対山珈琲」で腰を下ろし、コーヒーを一杯飲んで少しクールダウンしました。"
-thumbnail: "/images/sky-eye/chenzhou-feitianshan-thumb.jpg"
+thumbnail: "/images/sky-eye/chenzhou-feitianshan-thumb.webp"
 panorama_image: "/images/sky-eye/optimized/chenzhou-feitianshan.webp"
 location: "中国湖南省郴州市蘇仙区飛天山"
 coordinates: "25.940231,113.093336"

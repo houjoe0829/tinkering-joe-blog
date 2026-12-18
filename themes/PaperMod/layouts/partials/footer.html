@@ -33,14 +33,6 @@
 
 {{- partial "extend_footer.html" . }}
 
-{{- if not site.Params.assets.disableFingerprinting }}
-{{- $assets := resources.Get "js/load-more.js" | minify | fingerprint }}
-<script src="{{ $assets.Permalink }}" {{ if not site.Params.assets.disableIntegrity }}integrity="{{ $assets.Data.Integrity }}"{{ end }}></script>
-{{- else}}
-{{- $assets := resources.Get "js/load-more.js" | minify }}
-<script src="{{ $assets.Permalink }}"></script>
-{{- end }}
-
 <script>
     let menu = document.getElementById('menu')
     if (menu) {

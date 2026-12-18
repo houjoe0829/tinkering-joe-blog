@@ -1,11 +1,12 @@
-{{- /* 覆盖 PaperMod 默认的图片渲染，为正文图片包裹 PhotoSwipe 所需的 <a> 容器 */ -}}
+{{- /* 覆盖 PaperMod 默认的图片渲染，为正文图片包裹 PhotoSwipe 所需的 <a> 容器并补齐真实宽高 */ -}}
 {{- $u := urls.Parse .Destination -}}
 {{- $src := $u.String -}}
-{{- $width := "" -}}
-{{- $height := "" -}}
+{{- $width := 0 -}}
+{{- $height := 0 -}}
 {{- if not $u.IsAbs -}}
   {{- $path := strings.TrimPrefix "./" $u.Path }}
-  {{- with or (.PageInner.Resources.Get $path) (resources.Get $path) -}}
+  {{- $res := or (.PageInner.Resources.Get $path) (resources.Get $path) -}}
+  {{- with $res -}}
     {{- $src = .RelPermalink -}}
     {{- $width = .Width -}}
     {{- $height = .Height -}}
@@ -15,10 +16,22 @@
     {{- with $u.Fragment -}}
       {{- $src = printf "%s#%s" $src . -}}
     {{- end -}}
+  {{- else -}}
+    {{- $staticRel := strings.TrimPrefix "/" $path -}}
+    {{- $staticPath := printf "static/%s" $staticRel -}}
+    {{- $ext := lower (path.Ext $staticRel) -}}
+    {{- if and (in (slice ".webp" ".png" ".jpg" ".jpeg" ".gif") $ext) (fileExists $staticPath) -}}
+      {{- $cfg := imageConfig $staticPath -}}
+      {{- $width = $cfg.Width -}}
+      {{- $height = $cfg.Height -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}
-{{- $attributes := merge .Attributes (dict "alt" .Text "src" $src "title" (.Title | transform.HTMLEscape) "loading" "lazy") -}}
-<a href="{{ $src }}" class="post-image-zoom" target="_blank" rel="noopener"{{ if $width }} data-pswp-width="{{ $width }}"{{ end }}{{ if $height }} data-pswp-height="{{ $height }}"{{ end }}>
+{{- $attributes := merge .Attributes (dict "alt" .Text "src" $src "title" (.Title | transform.HTMLEscape) "loading" "lazy" "decoding" "async") -}}
+{{- if gt $width 0 -}}
+  {{- $attributes = merge $attributes (dict "width" (printf "%d" $width) "height" (printf "%d" $height)) -}}
+{{- end -}}
+<a href="{{ $src }}" class="post-image-zoom" target="_blank" rel="noopener"{{ if gt $width 0 }} data-pswp-width="{{ $width }}"{{ end }}{{ if gt $height 0 }} data-pswp-height="{{ $height }}"{{ end }}>
 <img
   {{- range $k, $v := $attributes -}}
     {{- if $v -}}
