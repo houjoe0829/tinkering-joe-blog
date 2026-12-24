@@ -1,26 +1,26 @@
 {
   "total": {
     "word_count_formatted": "30.6",
-    "word_count_raw": 305814,
-    "chinese_chars": 296949,
-    "english_words": 8865,
+    "word_count_raw": 305965,
+    "chinese_chars": 297098,
+    "english_words": 8867,
     "posts_count": 172,
     "thoughts_count": 42
   },
   "this_year": {
     "word_count_formatted": "7.0",
-    "word_count_raw": 70220,
-    "chinese_chars": 68644,
-    "english_words": 1576,
+    "word_count_raw": 70371,
+    "chinese_chars": 68793,
+    "english_words": 1578,
     "posts_count": 37,
     "thoughts_count": 13
   },
   "posts": {
     "count": 172,
     "word_count_formatted": "29.1",
-    "word_count_raw": 290569,
-    "chinese_chars": 282232,
-    "english_words": 8337
+    "word_count_raw": 290720,
+    "chinese_chars": 282381,
+    "english_words": 8339
   },
   "thoughts": {
     "count": 42,
